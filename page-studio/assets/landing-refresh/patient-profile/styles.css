@@ -1,8 +1,8 @@
 .patient-profile {
   --profile-green: #004940;
-  --profile-card: #f1f0dd;
+  --profile-card: #dbe9f3;
   color: #112830;
-  background: #faf7ef;
+  background: #eef6fb;
 }
 
 .profile-main {
@@ -60,7 +60,7 @@
 .profile-pack { display: grid; grid-template-columns: minmax(0, 60fr) minmax(0, 40fr); gap: 1.3rem; align-items: center; }
 .profile-pack p { font-size: .9rem; }
 .profile-checklist { display: grid; gap: .3rem; padding: 0; margin: 0 0 .55rem; list-style: none; }
-.profile-checklist li { display: flex; gap: .6rem; padding: .25rem .65rem; border-radius: 1rem; background: #e9efd8; font-weight: 700; }
+.profile-checklist li { display: flex; gap: .6rem; padding: .25rem .65rem; border-radius: 1rem; background: #d6e6f1; font-weight: 700; }
 .profile-checklist span { color: #226b35; }
 
 .profile-panel {
@@ -84,7 +84,7 @@
 .profile-situations img { height: 100%; aspect-ratio: auto; }
 .profile-enquiry { grid-template-columns: minmax(0, 1fr) auto; }
 .profile-enquiry p { margin-top: .45rem; }
-.profile-main .profile-call { background: #faf7ef; color: #073d3a; }
+.profile-main .profile-call { background: #eef6fb; color: #073d3a; }
 
 @media (max-width: 850px) {
   .profile-contents, .profile-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }

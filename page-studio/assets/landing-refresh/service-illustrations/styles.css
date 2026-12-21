@@ -1,9 +1,9 @@
 .illustrated-service {
   --detail-ink: #102c2a;
   --detail-green: #075446;
-  --detail-soft: #edf0d8;
+  --detail-soft: #d6e7f2;
   color: var(--detail-ink);
-  background: #faf6ed;
+  background: #ecf5fb;
 }
 
 .detail-main {
@@ -101,7 +101,7 @@ aside.detail-band { text-align: center; }
   border-radius: .85rem;
   background: var(--detail-soft);
 }
-.detail-grid li:nth-child(even) { background: #f2ebdb; }
+.detail-grid li:nth-child(even) { background: #d9e9f4; }
 .detail-topics { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .detail-modules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .detail-modules li:last-child { grid-column: 1 / -1; }

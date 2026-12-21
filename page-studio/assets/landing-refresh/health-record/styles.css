@@ -1,4 +1,4 @@
-.health-record { --record-green: #004940; --record-sage: #f0f1dd; background: #faf7ef; }
+.health-record { --record-green: #004940; --record-sage: #dbe9f3; background: #eef6fb; }
 .record-main { width: min(94%, 1024px); margin-inline: auto; padding-block: clamp(1.15rem, 2.8vw, 2rem); }
 .record-main img { display: block; width: 100%; height: auto; border-radius: .85rem; }
 .record-hero, .record-timeline, .record-split { display: grid; align-items: center; gap: 1rem; }
@@ -10,10 +10,10 @@
 .record-section h2 { font-size: clamp(1.65rem, 3vw, 2.45rem); margin-bottom: .65rem; }
 .record-section h3 { font: 750 1rem/1.23 system-ui, sans-serif; letter-spacing: -.015em; text-wrap: initial; }
 .record-timeline { grid-template-columns: minmax(0, 405px) auto minmax(0, 1fr); gap: .7rem; }
-.record-arrow { display: grid; place-items: center; width: 2.1rem; aspect-ratio: 1; border-radius: 50%; background: #e7edcf; color: var(--record-green); font-size: 1.5rem; }
-.record-organised { display: grid; grid-template-columns: minmax(0, 164px) minmax(0, 1fr); align-items: center; gap: .75rem; padding: .55rem; background: #f0e6ce; border-radius: .85rem; }
+.record-arrow { display: grid; place-items: center; width: 2.1rem; aspect-ratio: 1; border-radius: 50%; background: #cce2f0; color: var(--record-green); font-size: 1.5rem; }
+.record-organised { display: grid; grid-template-columns: minmax(0, 164px) minmax(0, 1fr); align-items: center; gap: .75rem; padding: .55rem; background: #cce3f2; border-radius: .85rem; }
 .record-organised ol, .record-labels, .record-choices { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem; list-style: none; padding: 0; margin: .45rem 0; }
-.record-organised ol li, .record-labels li { border-radius: .55rem; background: #e4ebcb; padding: .28rem .5rem; font-size: .85rem; font-weight: 700; }
+.record-organised ol li, .record-labels li { border-radius: .55rem; background: #c8dfee; padding: .28rem .5rem; font-size: .85rem; font-weight: 700; }
 .record-organised p, .record-split p, .record-sources p { font-size: .9rem; }
 .record-grid { display: grid; gap: .65rem; padding: 0; margin: 0; list-style: none; }
 .record-types { grid-template-columns: repeat(6, minmax(0, 1fr)); }
@@ -31,13 +31,13 @@
 .record-checklist { list-style: none; padding: 0; margin: 0 0 .35rem; display: grid; gap: .3rem; }
 .record-checklist li { display: flex; align-items: baseline; gap: .55rem; border-radius: .7rem; background: var(--record-sage); padding: .25rem .65rem; font-weight: 700; }
 .record-checklist li::before { content: "✓" / ""; flex: none; color: #226b35; }
-.record-sources, .record-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); align-items: center; gap: .75rem 1rem; padding: 1rem 1.2rem; border-radius: .9rem; background: #ebefd4; }
+.record-sources, .record-panel { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); align-items: center; gap: .75rem 1rem; padding: 1rem 1.2rem; border-radius: .9rem; background: #d2e5f1; }
 .record-sources h2, .record-panel h2 { margin: 0; color: inherit; }
 .record-panel { background: var(--record-green); color: #fff; }
 .record-choices { margin-top: 0; gap: .4rem .8rem; font-weight: 700; }
 .record-panel p { font-size: .9rem; }
 .record-enquiry { grid-template-columns: minmax(0, 1fr) auto; }
-.record-main .record-call { background: #faf7ef; color: #073d3a; }
+.record-main .record-call { background: #eef6fb; color: #073d3a; }
 
 @media (max-width: 940px) {
   .record-hero { grid-template-columns: minmax(0, 44fr) minmax(0, 56fr); }
