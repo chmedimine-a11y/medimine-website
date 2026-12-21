@@ -39,7 +39,7 @@
   font-style: normal;
   font-weight: 500; color:#000}
         </style>
-    <link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"></head>
+    <link rel="stylesheet" href="/assets/medimine-buttons-20261031.css?v=20261221deep"></head>
     <body>
         <!-- Top content -->
         <div class="top-content2">

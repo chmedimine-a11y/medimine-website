@@ -34,7 +34,7 @@
                 <span class="eyebrow">Appointment request</span>
                 <h1>Book your consultation</h1>
                 <p class="appointment-form-intro">Complete the form and our team will contact you to confirm the appointment time.</p>
-                <?php if(!empty($selected_package)): ?><aside style="padding:18px;background:#eaf6fa;border-left:4px solid #087488;margin:18px 0"><strong><?=html_escape($selected_package['name'])?> · ৳ <?=number_format($selected_package['price'])?></strong><p style="margin:8px 0 0">This package choice will be included with your appointment request. The team will confirm the arrangements.</p></aside><?php endif; ?>
+                <?php if(!empty($selected_package)): ?><aside style="padding:18px;background:#eaf6fa;border-left:4px solid #003c97;margin:18px 0"><strong><?=html_escape($selected_package['name'])?> · ৳ <?=number_format($selected_package['price'])?></strong><p style="margin:8px 0 0">This package choice will be included with your appointment request. The team will confirm the arrangements.</p></aside><?php endif; ?>
                 <form class="appointment-form appointment-form-full" method="post" action="<?php echo site_url('doctors/appointment/submit'); ?>">
                     <?php echo $this->customlib->getCSRF(); ?>
                     <input type="hidden" name="appointment_csrf" value="<?=html_escape($appointment_csrf)?>">

@@ -64,7 +64,7 @@
             a.forgot {padding-top:15px; color: #b0de37;}
             a:hover.forgot {color: #fff; text-decoration: underline;}
         </style>
-    <link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"></head>
+    <link rel="stylesheet" href="/assets/medimine-buttons-20261031.css?v=20261221deep"></head>
     <body>
         <!-- Top content -->
         <div class="top-content">

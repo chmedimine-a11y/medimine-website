@@ -94,7 +94,7 @@
                 background-color: rgba(16, 16, 16, 0.70);
             }
         </style>
-    <link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"></head>
+    <link rel="stylesheet" href="/assets/medimine-buttons-20261031.css?v=20261221deep"></head>
     <body>
         <!-- Top content -->
         <div class="top-content">

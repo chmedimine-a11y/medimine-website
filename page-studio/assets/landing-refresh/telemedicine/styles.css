@@ -1,10 +1,10 @@
-.telemedicine { --tele-green: #004940; --tele-sage: #d6e7f3; background: #eef6fb; }
+.telemedicine { --tele-green: #001f4d; --tele-sage: #d6e7f3; background: #eef6fb; }
 .tele-main { width: min(95%, 1024px); margin-inline: auto; padding-block: clamp(1.15rem, 2.6vw, 2rem); }
 .tele-main img { display: block; width: 100%; height: auto; border-radius: 1rem; }
 .tele-hero, .tele-conversation, .tele-process { display: grid; align-items: center; gap: 1.2rem; }
 .tele-hero { grid-template-columns: minmax(0, 43fr) minmax(0, 57fr); }
 .tele-hero > img { max-width: 564px; }
-.tele-hero h1 { color: #073d3a; font-size: clamp(2.25rem, 4.35vw, 3.65rem); }
+.tele-hero h1 { color: #001d47; font-size: clamp(2.25rem, 4.35vw, 3.65rem); }
 .tele-hero p:not(.eyebrow) { margin-top: .65rem; max-width: 45ch; }
 .tele-main .button { background: #002352; }
 .tele-main .button:hover { background: #001f46; }
@@ -18,12 +18,12 @@
 .tele-icon-list, .tele-questions, .tele-steps { padding: 0; margin: 0; list-style: none; }
 .tele-icon-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .tele-icon-list li { display: flex; align-items: center; gap: .6rem; font-weight: 750; line-height: 1.22; padding-inline: .75rem; }
-.tele-icon-list li + li { border-inline-start: 1px solid #a5bc8e; }
-.tele-icon { display: block; width: 2.1rem; height: 2.1rem; flex: 0 0 auto; color: #226b35; }
+.tele-icon-list li + li { border-inline-start: 1px solid #819ec9; }
+.tele-icon { display: block; width: 2.1rem; height: 2.1rem; flex: 0 0 auto; color: #17407d; }
 .tele-conversation { margin-top: .6rem; grid-template-columns: minmax(0, 47fr) minmax(0, 53fr); }
 .tele-conversation figure { max-width: 496px; }
 .tele-questions li { display: flex; align-items: center; gap: .65rem; padding: .7rem .25rem; font-weight: 650; }
-.tele-questions li + li { border-top: 1px solid #b6caa5; }
+.tele-questions li + li { border-top: 1px solid #9bb2d4; }
 .tele-questions .tele-icon { width: 1.8rem; height: 1.8rem; }
 .tele-process { margin-top: .6rem; grid-template-columns: minmax(0, 1fr) minmax(0, 292px); }
 .tele-process > img { max-width: 292px; }
@@ -32,18 +32,18 @@
 .tele-steps li:nth-child(even) { background: var(--tele-sage); }
 .tele-steps h3 { font-size: clamp(1.05rem, 2vw, 1.45rem); }
 .tele-steps p { font-size: .92rem; line-height: 1.4; }
-.tele-step-number { display: grid; place-items: center; width: 2rem; aspect-ratio: 1; border: 1px solid #9bbc8c; border-radius: 50%; color: #226b35; font-size: .75rem; font-weight: 800; }
+.tele-step-number { display: grid; place-items: center; width: 2rem; aspect-ratio: 1; border: 1px solid #7f9dc9; border-radius: 50%; color: #17407d; font-size: .75rem; font-weight: 800; }
 .tele-followup { margin-top: .7rem; }
 .tele-followup li:last-child .tele-icon, .tele-emergency .tele-icon { color: #a74c10; }
 .tele-panel { background: var(--tele-green); color: #fff; }
 .tele-panel .tele-icon { color: #f5d171; }
-.tele-panel li + li { border-color: #78a99e; }
-.tele-boundaries p { grid-column: 1 / -1; border-top: 1px solid #78a99e; max-width: none; text-align: center; padding-top: .45rem; }
+.tele-panel li + li { border-color: #6888b9; }
+.tele-boundaries p { grid-column: 1 / -1; border-top: 1px solid #6888b9; max-width: none; text-align: center; padding-top: .45rem; }
 .tele-emergency { display: flex; align-items: center; gap: .7rem; padding: .65rem .9rem; border-radius: .75rem; margin-top: .7rem; background: #d1e9f8; }
 .tele-emergency p { max-width: none; }
 .tele-enquiry { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; margin-top: .7rem; }
 .tele-enquiry p { margin-top: .3rem; }
-.tele-enquiry .button { background: #eef6fb; color: #073d3a; }
+.tele-enquiry .button { background: #eef6fb; color: #001d47; }
 .tele-enquiry .button:hover { background: #d6e6f1; }
 
 @media (max-width: 820px) {
@@ -59,6 +59,6 @@
   .tele-band { padding: .85rem; }
   .tele-icon-list { grid-template-columns: 1fr; gap: .45rem; }
   .tele-icon-list li, .tele-icon-list li:first-child { padding: .35rem 0; }
-  .tele-icon-list li + li { border-inline-start: none; border-top: 1px solid #a5bc8e; }
+  .tele-icon-list li + li { border-inline-start: none; border-top: 1px solid #819ec9; }
   .tele-boundaries p { text-align: left; }
 }

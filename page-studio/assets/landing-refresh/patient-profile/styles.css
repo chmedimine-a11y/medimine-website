@@ -1,5 +1,5 @@
 .patient-profile {
-  --profile-green: #004940;
+  --profile-green: #001f4d;
   --profile-card: #dbe9f3;
   color: #112830;
   background: #eef6fb;
@@ -17,7 +17,7 @@
   align-items: center;
   gap: 1.5rem;
 }
-.profile-hero h1 { color: #073d3a; font-size: clamp(2.25rem, 4vw, 3.8rem); }
+.profile-hero h1 { color: #001d47; font-size: clamp(2.25rem, 4vw, 3.8rem); }
 .profile-eyebrow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1rem; }
 .profile-eyebrow a { color: var(--profile-green); font-size: .85rem; }
 .profile-hero p:not(.eyebrow) { margin-top: .85rem; max-width: 48ch; }
@@ -52,7 +52,7 @@
   width: 1.75rem;
   height: 1.75rem;
   margin-bottom: .45rem;
-  border: 1px solid #76a781;
+  border: 1px solid #6686b7;
   border-radius: 100%;
   color: var(--profile-green);
   font-size: .75rem;
@@ -61,7 +61,7 @@
 .profile-pack p { font-size: .9rem; }
 .profile-checklist { display: grid; gap: .3rem; padding: 0; margin: 0 0 .55rem; list-style: none; }
 .profile-checklist li { display: flex; gap: .6rem; padding: .25rem .65rem; border-radius: 1rem; background: #d6e6f1; font-weight: 700; }
-.profile-checklist span { color: #226b35; }
+.profile-checklist span { color: #17407d; }
 
 .profile-panel {
   display: grid;
@@ -78,13 +78,13 @@
 .profile-scope h3 { font: 750 1rem/1.25 system-ui, sans-serif; }
 .profile-scope p,
 .profile-alert { font-size: .9rem; margin-top: .4rem; }
-.profile-alert { border: 1px solid #a4bfb5; border-radius: .65rem; margin-top: .75rem; padding: .35rem .6rem; }
+.profile-alert { border: 1px solid #99adca; border-radius: .65rem; margin-top: .75rem; padding: .35rem .6rem; }
 .profile-situations { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .profile-situations .profile-card { display: grid; grid-template-columns: 1fr 1fr; }
 .profile-situations img { height: 100%; aspect-ratio: auto; }
 .profile-enquiry { grid-template-columns: minmax(0, 1fr) auto; }
 .profile-enquiry p { margin-top: .45rem; }
-.profile-main .profile-call { background: #eef6fb; color: #073d3a; }
+.profile-main .profile-call { background: #eef6fb; color: #001d47; }
 
 @media (max-width: 850px) {
   .profile-contents, .profile-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }

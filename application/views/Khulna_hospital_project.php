@@ -73,7 +73,7 @@
             }
         };
     </script>
-<link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"></head>
+<link rel="stylesheet" href="/assets/medimine-buttons-20261031.css?v=20261221deep"></head>
 <body>
 
     <div class="header">

@@ -1,6 +1,6 @@
 .illustrated-service {
-  --detail-ink: #102c2a;
-  --detail-green: #075446;
+  --detail-ink: #0c1c33;
+  --detail-green: #002660;
   --detail-soft: #d6e7f2;
   color: var(--detail-ink);
   background: #ecf5fb;
@@ -89,7 +89,7 @@ aside.detail-band { text-align: center; }
   justify-content: center;
 }
 .detail-labels li { font-weight: 700; }
-.detail-labels li::before { content: "•"; color: #438637; margin-right: .45rem; }
+.detail-labels li::before { content: "•"; color: #2a589d; margin-right: .45rem; }
 .detail-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -135,7 +135,7 @@ aside.detail-band { text-align: center; }
 .detail-roadmap { margin-top: .8rem; }
 .detail-roadmap .detail-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .detail-note { font-style: italic; }
-.detail-dark { background: #06483f; color: white; text-align: center; }
+.detail-dark { background: #002152; color: white; text-align: center; }
 .detail-dark h2 { color: inherit; }
 .detail-dark .detail-labels { margin-top: .75rem; }
 .detail-dark .detail-labels li::before { color: #f6d478; }

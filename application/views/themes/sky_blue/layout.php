@@ -44,11 +44,12 @@
         ?>
         <?php echo $front_setting->google_analytics; ?>
         <?php if (trim($this->uri->uri_string(), '/') === 'page/about-us'): ?>
-        <link rel="stylesheet" href="/landing/assets/styles.css?v=20261019-logo-half">
+        <link rel="stylesheet" href="/landing/assets/styles.css?v=20261221deep">
         <link rel="stylesheet" href="/landing/assets/about-theme.css?v=20261022">
         <script src="/landing/assets/app.js?v=20261021-project-locations" defer></script>
         <?php endif; ?>
-    </head>
+    <link rel="stylesheet" href="/page-studio/assets/landing-refresh/buttons-3d.css?v=2"><script src="/page-studio/assets/landing-refresh/buttons-3d.js?v=1" defer></script>
+</head>
     <body>
         <?php if (trim($this->uri->uri_string(), '/') === 'page/about-us') {
             echo $header;

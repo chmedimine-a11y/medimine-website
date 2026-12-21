@@ -8,7 +8,7 @@
 .medimine-header .medimine-header-nav a:hover,.medimine-header .medimine-header-nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:.25em}
 .medimine-header .medimine-header-nav .medimine-header-contact{padding:0 16px;border-radius:999px;background:#1a4884;color:#fff}
 .medimine-header .medimine-header-nav .medimine-header-contact:hover{background:#123460}
-.medimine-header .medimine-header-toggle{display:none;align-items:center;gap:8.8px;min-height:44px;padding:6.4px 12.8px;border:1px solid #9bb29d;border-radius:8.8px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.medimine-header .medimine-header-toggle{display:none;align-items:center;gap:8.8px;min-height:44px;padding:6.4px 12.8px;border:1px solid #8fa2be;border-radius:8.8px;background:transparent;color:inherit;font:inherit;cursor:pointer}
 .medimine-header .medimine-header-icon{width:16.8px;height:12px;border-block:2px solid currentColor;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
 .medimine-header a:focus-visible,.medimine-header button:focus-visible{outline:2px solid #1a4884;outline-offset:3px}
 .medimine-footer{border-top:1px solid #d2dce3;background:#ecf4fa;color:#14263e;font:400 14px/1.5 system-ui,sans-serif}
@@ -18,7 +18,7 @@
 .medimine-footer .medimine-footer-brand img{display:block;width:100%;height:auto}
 .medimine-footer a{color:inherit;text-decoration:none}
 .medimine-footer a:hover{text-decoration:underline}
-.medimine-footer a:focus-visible{outline:2px solid #226b35;outline-offset:3px}
+.medimine-footer a:focus-visible{outline:2px solid #17407d;outline-offset:3px}
 .medimine-footer .medimine-footer-domain{font-weight:750}
 .medimine-footer .medimine-footer-row>.medimine-footer-nav{margin-inline-start:auto}
 .medimine-footer .medimine-footer-meta{border-top:1px solid #d2dce3;margin-top:9.6px;padding-top:9.6px;font-size:13px}

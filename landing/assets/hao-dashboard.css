@@ -1,18 +1,18 @@
-.hao-dashboard{--dash-ink:#152f39;--dash-muted:#49636b;--dash-border:#d7e5e7;--dash-accent:#08604f;display:grid;gap:1.25rem;color:var(--dash-ink);padding-bottom:1rem}
+.hao-dashboard{--dash-ink:#152f39;--dash-muted:#49636b;--dash-border:#d2dcec;--dash-accent:#002c6d;display:grid;gap:1.25rem;color:var(--dash-ink);padding-bottom:1rem}
 .hao-dashboard,.hao-dashboard *{box-sizing:border-box}
 .hao-dashboard section{margin:0}
-.hao-account{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;padding:clamp(1.4rem,4vw,2.6rem);border-radius:1rem;background:linear-gradient(120deg,#102e3d 10%,#0b5a51 100%);color:#fff;min-width:0}
+.hao-account{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;padding:clamp(1.4rem,4vw,2.6rem);border-radius:1rem;background:linear-gradient(120deg,#102e3d 10%,#012b69 100%);color:#fff;min-width:0}
 .hao-account h1{margin:.35rem 0 .65rem;color:#fff;font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.12;letter-spacing:-.025em;overflow-wrap:anywhere}
-.hao-account .hao-account-label{margin:0;color:#b2e8db;font-size:.76rem;font-weight:700;letter-spacing:.085em}
+.hao-account .hao-account-label{margin:0;color:#a9c6f1;font-size:.76rem;font-weight:700;letter-spacing:.085em}
 .hao-account .hao-account-name{margin:0 0 .25rem;color:#fff;font-size:1.12rem;font-weight:650;overflow-wrap:anywhere}
-.hao-account .hao-account-contact{display:flex;flex-wrap:wrap;gap:.2rem .9rem;list-style:none;margin:0;padding:0;color:#deefee;font-size:.92rem;overflow-wrap:anywhere}
+.hao-account .hao-account-contact{display:flex;flex-wrap:wrap;gap:.2rem .9rem;list-style:none;margin:0;padding:0;color:#dae4f3;font-size:.92rem;overflow-wrap:anywhere}
 .hao-account-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;flex-shrink:0}
 .hao-account-actions form{margin:0;padding:0}
 .hao-account .hao-dashboard-primary,.hao-account .hao-dashboard-signout{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.65rem .95rem;border-radius:.55rem;font:inherit;font-weight:700;line-height:1.3;text-decoration:none;white-space:normal;text-align:center}
-.hao-account .hao-dashboard-primary{color:#114439;background:#fff;border:1px solid #fff}
-.hao-account .hao-dashboard-primary:hover{color:#114439;background:#def4ed}
-.hao-account .hao-dashboard-signout{color:#fff;background:transparent;border:1px solid #8abbb7;cursor:pointer}
-.hao-account .hao-dashboard-signout:hover{background:#164d4d}
+.hao-account .hao-dashboard-primary{color:#0a264f;background:#fff;border:1px solid #fff}
+.hao-account .hao-dashboard-primary:hover{color:#0a264f;background:#dae6f8}
+.hao-account .hao-dashboard-signout{color:#fff;background:transparent;border:1px solid #7c9bc9;cursor:pointer}
+.hao-account .hao-dashboard-signout:hover{background:#0e2c5a}
 .hao-dashboard-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:0}
 .hao-dashboard-summary>div{display:flex;flex-direction:column;gap:.2rem;padding:1rem 1.15rem;border:1px solid var(--dash-border);border-radius:.75rem;background:#fff;min-width:0}
 .hao-dashboard-summary dt{color:var(--dash-muted);font-size:.9rem;font-weight:650;overflow-wrap:anywhere}
@@ -29,14 +29,14 @@
 .hao-application-identity small{color:var(--dash-muted);font-size:.83rem;font-variant-numeric:tabular-nums}
 .hao-application-state{justify-self:start;max-width:100%;padding:.3rem .65rem;border-radius:.4rem;background:#eaf1f5;color:#344c60;font-size:.83rem;font-weight:650;overflow-wrap:anywhere}
 .hao-application-state[data-state="changes_requested"],.hao-application-state[data-state="quoted"]{background:#d9edfa;color:#735108}
-.hao-application-state[data-state="issued"],.hao-application-state[data-state="payment_verified"]{background:#def3ea;color:#12543f}
+.hao-application-state[data-state="issued"],.hao-application-state[data-state="payment_verified"]{background:#dae6f7;color:#092d62}
 .hao-application-state[data-state="rejected"],.hao-application-state[data-state="revoked"]{background:#f8e7e7;color:#8b2930}
 .hao-application-open{color:var(--dash-accent);font-weight:700;font-size:.9rem}
 .hao-dashboard .hao-plan-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}
-.hao-dashboard .hao-plan-list a{display:flex;height:100%;align-items:center;justify-content:space-between;gap:.6rem;min-height:3.2rem;padding:.65rem .8rem;border:1px solid var(--dash-border);border-radius:.55rem;background:#f6faf9;color:#17483d;text-decoration:none;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
-.hao-dashboard .hao-plan-list a:hover{border-color:#488b78;background:#eaf6f2}
+.hao-dashboard .hao-plan-list a{display:flex;height:100%;align-items:center;justify-content:space-between;gap:.6rem;min-height:3.2rem;padding:.65rem .8rem;border:1px solid var(--dash-border);border-radius:.55rem;background:#f6faf9;color:#102b54;text-decoration:none;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
+.hao-dashboard .hao-plan-list a:hover{border-color:#3b64a3;background:#eaf6f2}
 .hao-dashboard a:focus-visible,.hao-dashboard button:focus-visible{outline:3px solid #0f468f;outline-offset:3px}
-.hao-account a:focus-visible,.hao-account button:focus-visible{outline-color:#b2e8db}
+.hao-account a:focus-visible,.hao-account button:focus-visible{outline-color:#a9c6f1}
 @media(max-width:760px){.hao-account{flex-direction:column;align-items:flex-start}.hao-account-actions{flex-shrink:1}.hao-dashboard .hao-plan-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.hao-dashboard{gap:.85rem}.hao-dashboard-summary{gap:.4rem}.hao-dashboard-summary>div{padding:.65rem .5rem}.hao-dashboard-summary dt{font-size:.77rem}.hao-dashboard-summary dd{font-size:1.4rem}.hao-dashboard a.hao-application-row{grid-template-columns:minmax(0,1fr) auto;gap:.45rem}.hao-application-identity{grid-column:1/-1}.hao-application-open{text-align:right}.hao-dashboard .hao-plan-list{grid-template-columns:1fr}}
 .hao-dashboard .hao-dashboard-google .panel{margin:0;padding:clamp(1rem,3vw,1.55rem);border:1px solid var(--dash-border);border-radius:.9rem;background:#fff;min-width:0}
@@ -49,18 +49,18 @@
 .hao-dashboard .hao-account>div:first-child{min-width:0}
 .hao-dashboard-identity{display:flex;align-items:center;gap:.65rem;margin-bottom:.3rem}
 .hao-dashboard-identity .hao-account-name{margin:0}
-.hao-profile-avatar{flex:none;width:80px;height:80px;border-radius:50%;object-fit:cover;border:2px solid #ccebe2}
+.hao-profile-avatar{flex:none;width:80px;height:80px;border-radius:50%;object-fit:cover;border:2px solid #c6d7f1}
 .hao-dashboard-identity .hao-profile-avatar{width:48px;height:48px}
-.hao-account a.hao-profile-back{color:#d1f4e9;font-size:.92rem;font-weight:650}
+.hao-account a.hao-profile-back{color:#ccdef9;font-size:.92rem;font-weight:650}
 .hao-profile-form{display:grid;gap:1rem;margin:0;min-width:0}
 .hao-profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:.7rem;min-width:0}
 .hao-profile-grid>div{min-width:0}
 .hao-profile-grid label{display:grid;gap:.35rem;font-weight:650;min-width:0;color:var(--dash-ink)}
-.hao-profile-form input:not([type=checkbox]){min-width:0;width:100%;margin:0;font:inherit;font-weight:400;border:1px solid #a9c0c4;border-radius:.55rem;padding:.65rem;color:#17323e;background:#fff;min-height:44px}
-.hao-profile-form input::file-selector-button{margin-right:.65rem;border:0;border-radius:.35rem;padding:.45rem .6rem;background:#e0f0eb;color:#123059;font:inherit;font-size:.9rem;font-weight:650;cursor:pointer}
+.hao-profile-form input:not([type=checkbox]){min-width:0;width:100%;margin:0;font:inherit;font-weight:400;border:1px solid #9fb2ce;border-radius:.55rem;padding:.65rem;color:#17323e;background:#fff;min-height:44px}
+.hao-profile-form input::file-selector-button{margin-right:.65rem;border:0;border-radius:.35rem;padding:.45rem .6rem;background:#dce6f4;color:#123059;font:inherit;font-size:.9rem;font-weight:650;cursor:pointer}
 .hao-profile-form .hao-profile-checkbox{display:flex;align-items:center;gap:.35rem;margin:.5rem 0 0;font-size:.9rem;font-weight:500}
-.hao-profile-form .hao-profile-checkbox input{width:auto;margin:0 .15rem 0 0;accent-color:#08604f}
-.hao-profile-download{display:inline-block;margin-top:.65rem;color:#08604f}
+.hao-profile-form .hao-profile-checkbox input{width:auto;margin:0 .15rem 0 0;accent-color:#002c6d}
+.hao-profile-download{display:inline-block;margin-top:.65rem;color:#002c6d}
 .hao-profile-save{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
 .hao-profile-save a{color:var(--dash-accent);font-weight:650}
 .hao-profile-save button{min-height:44px}

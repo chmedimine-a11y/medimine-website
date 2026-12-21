@@ -1,24 +1,24 @@
 /* Medimine phone presentation style: applies only on screens up to 820px. Desktop unchanged. */
 @media (max-width:820px){
-html body{background:#eff7fd;color:#1f332e}
+html body{background:#eff7fd;color:#1a283c}
 body main h1,body main h2,body main h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.01em}
-body main h1{font-weight:800;color:#0b4a33;font-size:2.15rem;line-height:1.08}
+body main h1{font-weight:800;color:#032456;font-size:2.15rem;line-height:1.08}
 body main h2{font-weight:800;font-size:1.65rem;line-height:1.15}
 body main h3{font-weight:800;font-size:1.2rem;line-height:1.2}
 body main section > h2::after,body main section > div > h2::after,body main .section-heading h2::after,body main section > header h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;background:#e8b31a;margin-top:.5rem}
 body main p{line-height:1.5;font-size:1rem}
-body main .hero-intro,body main .lead{font-size:1.06rem;color:#22332e}
+body main .hero-intro,body main .lead{font-size:1.06rem;color:#1d2a3c}
 body main .eyebrow,body main .sd-label{color:#a57a10;font-weight:800;letter-spacing:.08em;font-size:.78rem;text-transform:uppercase}
 body main > section:first-child,body main > div > section:first-child,body main .hero,body main [class$="-hero"]{background:linear-gradient(180deg,#eff7fd,#ddebf5)}
 body main img{border-radius:12px}
-body main .hero img,body main [class$="-hero"] img,body main figure img{border-radius:14px;box-shadow:0 6px 18px rgba(11,58,41,.12)}
+body main .hero img,body main [class$="-hero"] img,body main figure img{border-radius:14px;box-shadow:0 6px 18px rgba(5,30,68,.12)}
 body main .button,body main a.button,body main .hero-actions .button,body main .actions .button,body main .mm-doc-action{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;background:#033b84!important;color:#fff!important;border:0!important;border-radius:100vw!important;text-decoration:none!important;padding:.8rem 1.5rem;font-weight:800;font-size:1.02rem;text-decoration:none;box-shadow:0 4px 12px rgba(3,59,132,.25)}
 body main .button.secondary,body main .button.outline,body main .member-secondary,body main .button-outline-light{background:transparent!important;color:#042a5b!important;border:2px solid #033b84!important;box-shadow:none}
 body main .text-link{color:#042a5b;font-weight:800;border-radius:100vw!important;border-color:#033b84!important}
 body main .band-list{display:grid!important;grid-template-columns:1fr!important;gap:.45rem;list-style:none;margin:1rem 0;padding:.9rem 14px;background:#d0e3ef;border-radius:14px;font-weight:700}
 body main .band-list li{display:flex;gap:.6rem;align-items:center;text-align:left;border:0!important;padding:0!important}
 body main .band-list li::before{content:"";width:9px;height:9px;border-radius:50%;background:#c79a1c;flex:none}
-body main article,body main .card,body main .concept-card,body main .center-card,body main .member-tier,body main .profile-card,body main .sd-items > li,body main .center-region{background:#fff;border-radius:14px;box-shadow:0 3px 14px rgba(11,58,41,.08);border:1px solid #cedfea}
+body main article,body main .card,body main .concept-card,body main .center-card,body main .member-tier,body main .profile-card,body main .sd-items > li,body main .center-region{background:#fff;border-radius:14px;box-shadow:0 3px 14px rgba(5,30,68,.08);border:1px solid #cedfea}
 body main article,body main .concept-card,body main .sd-items > li,body main .center-region{padding:1rem}
 body main .card{overflow:hidden}
 body main .card img{border-radius:0}
@@ -29,13 +29,13 @@ body main .sv-pathway ol li,body main ol.sd-items > li,body main .steps > li{cou
 body main .sv-pathway ol li::before,body main ol.sd-items > li::before,body main .steps > li::before{content:counter(mp);position:absolute;left:.7rem;top:50%;transform:translateY(-50%);width:2rem;height:2rem;border-radius:50%;background:linear-gradient(180deg,#e2b236,#b8861a);color:#fff;font-family:Georgia,serif;font-weight:800;display:grid;place-items:center}
 body main .process-flow li,body main .mm-plan-steps li{display:flex;gap:.8rem;align-items:center;padding:.75rem .8rem;background:#ddeaf3;border-radius:12px}
 body main .process-flow li > span:first-child,body main .mm-plan-steps li > span:first-child{flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:linear-gradient(180deg,#e2b236,#b8861a);color:#fff;font-family:Georgia,serif;font-weight:800;display:grid;place-items:center;font-size:1rem}
-body main .sv-note,body main .sd-note,body main .note,body main .center-note,body main .member-note,body main .group-note,body main .record-note{font-family:Georgia,serif;font-style:italic;color:#1e2f2a}
-body main .sd-dark,body main .detail-dark,body main .notice{background:#034e3f!important;color:#fff;border-radius:14px}
+body main .sv-note,body main .sd-note,body main .note,body main .center-note,body main .member-note,body main .group-note,body main .record-note{font-family:Georgia,serif;font-style:italic;color:#1a2537}
+body main .sd-dark,body main .detail-dark,body main .notice{background:#002255!important;color:#fff;border-radius:14px}
 body main .sd-dark h2,body main .sd-dark h3,body main .detail-dark h2,body main .detail-dark h3,body main .notice h2,body main .notice h3{color:#fff}
 body main .sd-dark h2::after,body main .detail-dark h2::after{background:#e8b31a}
 body main .sd-dark .sd-items > li,body main .detail-dark article{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff;box-shadow:none}
 body main .sd-dark p,body main .detail-dark p,body main .notice p{color:#e4ecf2}
-body main .detail-context aside{background:#034e3f!important;border-radius:14px;color:#fff}
+body main .detail-context aside{background:#002255!important;border-radius:14px;color:#fff}
 body main .detail-context aside h3{color:#fff}body main .detail-context aside p{color:#e4ecf2!important;font-size:1rem}body main .detail-context aside .eyebrow{color:#f3d67a}
 body main .mm-plan{padding:1.1rem 12px!important}
 body main .mm-plan-steps{grid-template-columns:1fr!important}
@@ -51,9 +51,9 @@ body main .cta .eyebrow,body main .enquiry .eyebrow{color:#f3d67a}
 body main .cta .button,body main .enquiry .button,body main [class$="-enquiry"] .button,body main [class$="-enquiry"] a[href^="tel"],body main .mc-contact .button,body main .center-contact .button,body main .sv-contact .button{background:linear-gradient(180deg,#f6dc84,#e2b236)!important;color:#071d3a!important;border:0;margin-top:.9rem;font-family:Georgia,serif;font-size:1.1rem}
 body main .enquiry .button-outline-light{background:transparent!important;color:#fff!important;border:2px solid #f3d67a}
 body main details{background:#fff!important;border-radius:12px!important;padding:.8rem 1rem!important;margin:.5rem 0;border:1px solid #cedfea}
-body main summary{font-weight:800;color:#0b3a29}
+body main summary{font-weight:800;color:#051e44}
 body main .text-link{padding:.55rem 1rem!important}
-body main .section-heading p,body main .mm-doc-intro,body main .detail-points p,body main article p{font-size:1rem!important;line-height:1.5!important;color:#2b3b36}
+body main .section-heading p,body main .mm-doc-intro,body main .detail-points p,body main article p{font-size:1rem!important;line-height:1.5!important;color:#263245}
 body main .detail-dark article p{color:#e4ecf2!important}
 body main .point-symbol{width:2.4rem;height:2.4rem;border-radius:50%;background:#f3e6bd;color:#8a6410!important;display:grid!important;place-items:center;font-size:1.1rem}
 body main article.card{padding:0!important}
@@ -76,9 +76,9 @@ body main h2 br{display:inline!important}
 body main .detail-context p,body main .process-section .section-heading p{font-size:1rem!important;line-height:1.5!important}
 body main .journey .steps > li{padding:.9rem!important;text-align:center}
 body main .journey .steps > li::before{display:none!important}
-body main .ribbon{background:#034e3f!important}
+body main .ribbon{background:#002255!important}
 body main .journey{background:#ddeaf3!important}
-body main .ownership{background-color:#034e3f!important}
+body main .ownership{background-color:#002255!important}
 body main .ownership h2,body main .ownership p{color:#fff!important}
 body main .ownership .eyebrow{color:#f3d67a!important}
 body main .ownership .button.outline{color:#fff!important;border-color:#f3d67a!important}

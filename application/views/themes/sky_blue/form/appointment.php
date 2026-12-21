@@ -11,8 +11,8 @@
     line-height: 1.6;
 }
 .badge-success-soft {
-    background-color: rgba(0, 128, 0,.1);
-    color: #006622;
+    background-color: rgba(0,54,134,.1);
+    color: #002b6b;
 }
 
 .user-slot-container .slot-details {

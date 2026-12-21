@@ -48,7 +48,7 @@
   gap: .55rem;
   min-height: 44px;
   padding: .4rem .8rem;
-  border: 1px solid #9bb29d;
+  border: 1px solid #8fa2be;
   border-radius: .55rem;
   background: transparent;
   color: inherit;
@@ -97,7 +97,7 @@
 .medimine-footer .medimine-footer-brand img { display: block; width: 100%; height: auto; }
 .medimine-footer a { color: inherit; text-decoration: none; }
 .medimine-footer a:hover { text-decoration: underline; }
-.medimine-footer a:focus-visible { outline: 2px solid #226b35; outline-offset: 3px; }
+.medimine-footer a:focus-visible { outline: 2px solid #17407d; outline-offset: 3px; }
 .medimine-footer .medimine-footer-domain { font-weight: 750; }
 .medimine-footer .medimine-footer-row > .medimine-footer-nav { margin-inline-start: auto; }
 .medimine-footer .medimine-footer-meta { border-top: 1px solid #d2dce3; margin-top: .6rem; padding-top: .6rem; font-size: .8125rem; }

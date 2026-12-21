@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261221blue"><header class="medimine-header">
+<link rel="stylesheet" href="/assets/medimine-buttons-20261031.css?v=20261221deep"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261221deep"><header class="medimine-header">
   <div class="medimine-header-inner">
     <a class="medimine-header-brand" href="/" aria-label="Medimine home">
       <img src="/page-studio/assets/medimine-logo.png" width="294" height="220" alt="Medimine">

@@ -41,14 +41,14 @@ body.hao-register {
 }
 .hao-register .hao-register-story-name {
   margin: 0 0 .45rem;
-  color: #142c28;
+  color: #101e33;
   font: 700 clamp(1.35rem, 2.9vw, 2.15rem)/1.14 Georgia, serif;
 }
 .hao-register .hao-register-story-copy a {
   display: inline-block;
   min-height: 2.75rem;
   padding-block: .55rem;
-  color: #07513b;
+  color: #00255c;
   font-size: .92rem;
   font-weight: 700;
   text-decoration-thickness: .08em;
@@ -63,15 +63,15 @@ body.hao-register {
   border: 1px solid #c9dae6;
   border-radius: 1rem;
   background: #f8fcfe;
-  box-shadow: 0 .45rem 1.35rem rgba(20, 44, 40, .055);
+  box-shadow: 0 .45rem 1.35rem rgba(16,30,51, .055);
 }
 .hao-register .auth .eyebrow {
-  color: #07513b;
+  color: #00255c;
   letter-spacing: .1em;
 }
 .hao-register .auth h1 {
   margin: .55rem 0 .85rem;
-  color: #142c28;
+  color: #101e33;
   font: 700 clamp(1.95rem, 4vw, 3.1rem)/1.08 Georgia, serif;
   letter-spacing: -.025em;
   overflow-wrap: anywhere;
@@ -83,7 +83,7 @@ body.hao-register {
   padding: .55rem .75rem;
   border-radius: .5rem;
   background: #d8e5ed;
-  color: #193a30;
+  color: #132744;
   overflow-wrap: anywhere;
 }
 .hao-register .auth .google-box {
@@ -109,8 +109,8 @@ body.hao-register {
   color: #fff;
 }
 .hao-register .auth button.button:hover { background: #00214d; }
-.hao-register .auth input[type=checkbox] { accent-color: #07513b; }
-.hao-register :focus-visible { outline: 3px solid #0a654d; outline-offset: 3px; }
+.hao-register .auth input[type=checkbox] { accent-color: #00255c; }
+.hao-register :focus-visible { outline: 3px solid #002f75; outline-offset: 3px; }
 @media (max-width: 740px) {
   .hao-register .hao-register-layout { grid-template-columns: minmax(0, 1fr); }
   .hao-register .hao-register-story img { aspect-ratio: 3 / 1; }

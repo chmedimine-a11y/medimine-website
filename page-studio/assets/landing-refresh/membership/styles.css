@@ -1,4 +1,4 @@
-.membership { background: #ecf5fb; color: #132f28; }
+.membership { background: #ecf5fb; color: #0e1f37; }
 .membership-main {
   width: min(70rem, calc(100% - 2rem));
   margin-inline: auto;
@@ -41,11 +41,11 @@
   border-radius: 1rem;
   background: #e7f4fc;
 }
-.member-tier-heading { padding: .85rem 1rem; background: #084b42; color: #e9f4fc; }
+.member-tier-heading { padding: .85rem 1rem; background: #002357; color: #e9f4fc; }
 .member-tier-heading h3 { color: inherit; text-transform: uppercase; }
 .member-tier-heading p { margin-top: .25rem; font-style: italic; }
 .member-priority .member-tier-heading { background: #88612e; }
-.member-privilege .member-tier-heading { background: #426c4d; }
+.member-privilege .member-tier-heading { background: #38547f; }
 .member-tier ul { margin: .9rem .9rem .95rem; padding: 0; list-style: none; }
 .member-tier li { display: flex; align-items: flex-start; gap: .5rem; margin-bottom: .4rem; }
 .member-tier li::before { content: "✓"; color: #504016; background: #efdcaa; border-radius: 50%; min-width: 1.35rem; text-align: center; }
@@ -55,7 +55,7 @@
 .member-support-grid, .member-join-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .member-support-grid { padding: 0; list-style: none; }
 .member-support-grid li { border-radius: .75rem; padding: .7rem .85rem; background: #dae8f2; }
-.member-join { background: #08463c; color: #fff; padding: clamp(1rem, 3vw, 1.8rem); border-radius: 1rem; }
+.member-join { background: #002152; color: #fff; padding: clamp(1rem, 3vw, 1.8rem); border-radius: 1rem; }
 .member-join :is(h2, h3, a) { color: inherit; }
 .member-join h3 { text-wrap: balance; }
 .member-join a { display: inline-block; margin-top: .25rem; }

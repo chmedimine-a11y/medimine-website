@@ -19,7 +19,8 @@
         <script src="<?php echo $base_assets_url; ?>front/jquery.min.js"></script>
         <script src="<?php echo $base_assets_url; ?>front/bootstrap-datetimepicker.min.js"></script>
 
-    </head>
+    <link rel="stylesheet" href="/page-studio/assets/landing-refresh/buttons-3d.css?v=2"><script src="/page-studio/assets/landing-refresh/buttons-3d.js?v=1" defer></script>
+</head>
     <body>
 
         <div class="container spacet50 spaceb50">

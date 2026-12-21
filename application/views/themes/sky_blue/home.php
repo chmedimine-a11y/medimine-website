@@ -111,9 +111,9 @@ body { font-family: 'Inter', system-ui, -apple-system, sans-serif; color: var(--
 .family-hero .family-hero-image{display:block;left:24%;width:76%;height:100%;object-fit:cover;object-position:center;animation:none!important;transform:none!important}
 .family-hero .hero-overlay{background:linear-gradient(90deg,#f1f9fc 0%,#f1f9fc 25%,rgba(241,249,252,.91) 34%,rgba(241,249,252,.35) 46%,rgba(241,249,252,0) 60%)}
 .family-hero .hero-content{max-width:420px}
-.family-hero .hero-kicker{display:inline-flex;padding:6px 12px;margin-bottom:20px;border-radius:30px;font-size:12px;font-weight:600;letter-spacing:.3px;color:#087f8c;background:#e0f2f3;border:1px solid #c4e4e7}
+.family-hero .hero-kicker{display:inline-flex;padding:6px 12px;margin-bottom:20px;border-radius:30px;font-size:12px;font-weight:600;letter-spacing:.3px;color:#003e9b;background:#dce7f7;border:1px solid #bdd1ee}
 .family-hero h1{color:#123d52;font-size:clamp(34px,3.4vw,48px);line-height:1.14;letter-spacing:-1.3px}
-.family-hero h1 span{color:#087f8c}
+.family-hero h1 span{color:#003e9b}
 .family-hero .hero-content p{color:#385c70;font-size:15px;line-height:1.75;max-width:390px}
 .family-hero .hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.family-hero .hero-text-link{color:#123d52;border-color:#123d52}.family-hero .hero-content p{margin-bottom:24px}
 @media(max-width:1100px) and (min-width:761px){.family-hero .hero-content{max-width:350px}.family-hero h1{font-size:38px}.family-hero .hero-content p{font-size:14px}.family-hero .family-hero-image{left:20%;width:80%}}
@@ -136,9 +136,9 @@ body { font-family: 'Inter', system-ui, -apple-system, sans-serif; color: var(--
 .clinic-hero .clinic-hero-image{display:block;left:34%;right:0;width:66%;height:100%;object-fit:contain;object-position:right center;animation:none!important;transform:none!important}
 .clinic-hero .hero-overlay{background:none}
 .clinic-hero .hero-content{max-width:390px}
-.clinic-hero .hero-kicker{display:inline-flex;padding:6px 12px;margin-bottom:20px;border-radius:30px;font-size:12px;font-weight:600;letter-spacing:.3px;color:#087f8c;background:#e0f2f3;border:1px solid #c4e4e7}
+.clinic-hero .hero-kicker{display:inline-flex;padding:6px 12px;margin-bottom:20px;border-radius:30px;font-size:12px;font-weight:600;letter-spacing:.3px;color:#003e9b;background:#dce7f7;border:1px solid #bdd1ee}
 .clinic-hero h1{color:#123d52;font-size:clamp(34px,3.4vw,48px);line-height:1.14;letter-spacing:-1.3px}
-.clinic-hero h1 span{color:#087f8c}
+.clinic-hero h1 span{color:#003e9b}
 .clinic-hero .hero-content p{color:#385c70;font-size:15px;line-height:1.75;max-width:390px;margin-bottom:24px}
 .clinic-hero .hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .clinic-hero .hero-text-link{color:#123d52;border-color:#123d52}

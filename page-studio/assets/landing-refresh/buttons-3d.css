@@ -1,0 +1,16 @@
+/* Medimine 3D buttons (2026-12-21). Classes are added by buttons-3d.js. */
+html body .b3d.b3d{transition:transform .14s ease,box-shadow .14s ease,filter .14s ease!important;position:relative;will-change:transform;-webkit-tap-highlight-color:transparent}
+html body .b3d.b3d-fill{background:linear-gradient(180deg,#2f6fd8 0%,#0d47a8 50%,#0a3580 100%)!important;color:#fff!important;border:1px solid #06296a!important;text-shadow:0 1px 1px rgba(0,0,0,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 0 rgba(0,0,0,.2),0 4px 0 #051f52,0 9px 18px rgba(6,35,95,.35)!important}
+html body .b3d.b3d-gold{background-image:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 50%,rgba(0,0,0,.08))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 4px 0 #8a6312,0 9px 18px rgba(80,55,5,.3)!important}
+html body .b3d.b3d-ghost{background:linear-gradient(180deg,#ffffff,#e4edfa)!important;color:#0b3f98!important;border:1.5px solid #0d47a8!important;box-shadow:inset 0 1px 0 #fff,0 4px 0 #9db6dd,0 8px 14px rgba(13,71,168,.16)!important}
+html body .b3d.b3d-ghost-dark{background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.06))!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.75)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 0 rgba(0,0,0,.35),0 8px 16px rgba(0,0,0,.25)!important}
+@media (hover:hover){html body .b3d.b3d:hover{transform:translateY(-2px);filter:brightness(1.07)}
+html body .b3d.b3d-fill:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -2px 0 rgba(0,0,0,.2),0 6px 0 #051f52,0 14px 24px rgba(6,35,95,.4)!important}
+html body .b3d.b3d-ghost:hover{box-shadow:inset 0 1px 0 #fff,0 6px 0 #9db6dd,0 12px 20px rgba(13,71,168,.22)!important}
+html body .b3d.b3d-gold:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 6px 0 #8a6312,0 14px 22px rgba(80,55,5,.35)!important}}
+html body .b3d.b3d:active{transform:translateY(3px)!important;filter:brightness(.97)}
+html body .b3d.b3d-fill:active{box-shadow:inset 0 2px 4px rgba(0,0,0,.3),0 1px 0 #051f52,0 3px 6px rgba(6,35,95,.3)!important}
+html body .b3d.b3d-ghost:active{box-shadow:inset 0 2px 3px rgba(13,71,168,.15),0 1px 0 #9db6dd!important}
+html body .b3d.b3d-gold:active,html body .b3d.b3d-ghost-dark:active{box-shadow:inset 0 2px 4px rgba(0,0,0,.25),0 1px 0 rgba(0,0,0,.35)!important}
+html body .b3d.b3d:focus-visible{outline:3px solid #7fb2ff!important;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html body .b3d.b3d{transition:none!important}html body .b3d.b3d:hover,html body .b3d.b3d:active{transform:none!important}}

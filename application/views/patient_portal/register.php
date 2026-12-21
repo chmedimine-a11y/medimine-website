@@ -11,7 +11,7 @@
 a{color:#075477}header{background:white;border-bottom:1px solid #d6e8ee;padding:18px max(20px,calc((100% - 1050px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{text-decoration:none;font-size:24px;font-weight:750;color:#075477}.header-login{text-decoration:none;font-weight:600;font-size:14px}
 main{max-width:1050px;margin:48px auto;padding:0 20px;display:grid;grid-template-columns:0.85fr 1.15fr;gap:48px;align-items:start}
-.eyebrow{text-transform:uppercase;font-size:12px;letter-spacing:.12em;font-weight:700;color:#087f92}h1{font-size:clamp(30px,4vw,42px);line-height:1.18;margin:14px 0 20px;color:#075477}h2{font-size:24px;margin:0 0 8px}
+.eyebrow{text-transform:uppercase;font-size:12px;letter-spacing:.12em;font-weight:700;color:#0041a2}h1{font-size:clamp(30px,4vw,42px);line-height:1.18;margin:14px 0 20px;color:#075477}h2{font-size:24px;margin:0 0 8px}
 .intro p{color:#526b77}.intro ul{padding-left:20px;color:#526b77}.intro li{margin:15px 0}.help{margin-top:28px;padding-top:20px;border-top:1px solid #cce0e7;font-size:14px}
 .card{padding:32px;background:white;border:1px solid #d6e8ee;border-radius:18px;box-shadow:0 16px 45px #0754770d}
 .subtitle{margin:0 0 24px;color:#526b77;font-size:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field{min-width:0}.full{grid-column:1/-1}
@@ -19,12 +19,13 @@ label{display:block;font-size:14px;font-weight:650;margin-bottom:7px}input,selec
 input:focus,select:focus{outline:3px solid #0b9ac433;border-color:#0b9ac4}small{display:block;font-size:12px;color:#607782;margin-top:6px}
 .submit,.primary-link{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin-top:24px;padding:12px 20px;background:#089bc1;border:0;border-radius:8px;color:white;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}.submit:hover,.primary-link:hover{background:#087f9f}
 .privacy{font-size:12px;color:#607782;margin:16px 0 0}.error{padding:14px 16px;border-radius:8px;background:#fff1f1;border:1px solid #efc6c6;color:#922e2e;margin:20px 0}.error ul{margin:0;padding-left:18px}
-.honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.success-icon{font-size:30px;color:#078875}.id-box{padding:20px;background:#eef9f8;border:1px solid #b9e6df;border-radius:10px;margin:22px 0;text-align:center}.id-box small{margin:0 0 8px}.id-box strong{display:block;font-size:20px;letter-spacing:.035em;overflow-wrap:anywhere}.success-note{font-size:14px;color:#526b77}.secondary{text-align:center;margin-top:20px;font-size:14px}
+.honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.success-icon{font-size:30px;color:#003c96}.id-box{padding:20px;background:#eef9f8;border:1px solid #b1c9ee;border-radius:10px;margin:22px 0;text-align:center}.id-box small{margin:0 0 8px}.id-box strong{display:block;font-size:20px;letter-spacing:.035em;overflow-wrap:anywhere}.success-note{font-size:14px;color:#526b77}.secondary{text-align:center;margin-top:20px;font-size:14px}
 footer{text-align:center;padding:20px;color:#607782;font-size:12px}a:focus-visible,button:focus-visible{outline:3px solid #0b9ac4;outline-offset:3px}
 @media(max-width:760px){main{display:block;margin:28px auto}.intro{margin-bottom:26px}.intro ul{display:none}h1{margin-bottom:12px}.help{margin-top:16px;padding-top:12px}.card{padding:24px}.grid{gap:16px}}
 @media(max-width:420px){.grid{grid-template-columns:1fr}.full{grid-column:auto}.card{padding:20px}header{padding:16px 20px}.brand{font-size:21px}}
 </style>
-<link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261221blue"><script defer src="/page-studio/assets/landing-refresh/site-header.js?v=1"></script>
+<link rel="stylesheet" href="/assets/medimine-buttons-20261031.css?v=20261221deep"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261221deep"><script defer src="/page-studio/assets/landing-refresh/site-header.js?v=1"></script>
+<link rel="stylesheet" href="/page-studio/assets/landing-refresh/buttons-3d.css?v=2"><script src="/page-studio/assets/landing-refresh/buttons-3d.js?v=1" defer></script>
 </head>
 <body>
 <header class="medimine-header">
