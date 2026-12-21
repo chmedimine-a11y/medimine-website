@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "bd.com.medimine.tasks.app-debug-5:/layout_notification_task.xml.flat",
+        "source": "bd.com.medimine.tasks.app-main-7:/layout/notification_task.xml"
+    },
+    {
+        "merged": "F:\\rabiolawal\\daemon\\9.3.0\\bd.com.medimine.tasks.app-debug-5:\\drawable_medimine.png.flat",
+        "source": "F:\\rabiolawal\\daemon\\9.3.0\\bd.com.medimine.tasks.app-main-7:\\drawable\\medimine.png"
+    },
+    {
+        "merged": "F:\\rabiolawal\\daemon\\9.3.0\\bd.com.medimine.tasks.app-debug-5:\\layout_notification_task.xml.flat",
+        "source": "F:\\rabiolawal\\daemon\\9.3.0\\bd.com.medimine.tasks.app-main-7:\\layout\\notification_task.xml"
+    },
+    {
+        "merged": "F:\\rabiolawal\\daemon\\9.3.0\\bd.com.medimine.tasks.app-debug-5:\\drawable_notification_logo_circle.xml.flat",
+        "source": "F:\\rabiolawal\\daemon\\9.3.0\\bd.com.medimine.tasks.app-main-7:\\drawable\\notification_logo_circle.xml"
+    }
+]

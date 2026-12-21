@@ -1,0 +1,51 @@
+.mm-nav-wrap{gap:18px}.mm-nav{gap:18px}.mm-nav-cta[aria-hidden="true"]{display:none}.mm-dropdown{position:relative}.mm-dropdown summary{cursor:pointer;font-size:14px;color:var(--mm-muted);padding:36px 0;list-style:none}.mm-dropdown summary::after{content:none}.mm-dropdown summary::-webkit-details-marker{display:none}.mm-dropdown summary{display:flex;align-items:center;gap:6px}.mm-dropdown-arrow{flex-shrink:0}.mm-dropdown:not([open])>.mm-dropdown-panel{display:none}.mm-dropdown[open]>.mm-dropdown-panel{display:block}.mm-dropdown-panel{position:absolute;top:100%;left:0;width:330px;max-width:85vw;max-height:70vh;overflow:auto;padding:10px;background:var(--mm-paper);border:1px solid var(--mm-line);box-shadow:0 14px 35px #123e3320;z-index:100}.mm-dropdown-panel a{display:block;padding:11px 13px;font-size:13px;border-radius:4px}.mm-dropdown-panel a:hover{background:var(--mm-light)}.mm-invest-link{display:inline-block;margin-top:16px;color:var(--mm-teal)!important;text-decoration:underline!important}.partnership-page{--p-navy:var(--mm-deep);--p-teal:var(--mm-teal)}.partnership-page h1,.partnership-page h2,.partnership-page h3{font-family:inherit}.ma{--navy:var(--mm-deep);--teal:var(--mm-teal)}.cr{--navy:var(--mm-deep);--teal:var(--mm-teal)}@media(max-width:1100px) and (min-width:851px){.mm-nav{gap:12px}.mm-nav a,.mm-dropdown summary{font-size:12px}.mm-nav-wrap{width:94%}}@media(max-width:850px){.mm-dropdown{width:100%;border-bottom:1px solid var(--mm-line)}.mm-dropdown summary{padding:14px 0}.mm-dropdown-panel{position:static;width:100%;max-width:none;max-height:none;box-shadow:none;border:0;padding:0 0 12px 12px}.mm-dropdown-panel a{padding:10px!important}}
+.cr{--primary-blue:var(--mm-deep);--accent-blue:var(--mm-teal)}.ma-hero,.ma-close,.cr-hero{background:var(--mm-deep)}
+
+@media(min-width:851px){.mm-nav{margin-inline:auto}.mm-nav-wrap{justify-content:flex-start}.mm-dropdown{flex-shrink:0}.mm-nav>a{white-space:nowrap}}
+
+/* Investor form uses the reference fields and layout in the HAO palette. */
+.mm-site .partnership-page{--p-navy:var(--mm-deep);--p-blue:var(--mm-teal);--p-muted:var(--mm-muted);--p-line:var(--mm-line);background:var(--mm-paper)}
+.mm-site .partnership-page .p-hero{background:transparent;border-radius:0;color:var(--mm-ink)}
+.mm-site .partnership-page .p-hero h1{color:var(--mm-deep)}
+.mm-site .partnership-page .p-hero p{color:var(--mm-muted)}
+.mm-site .partnership-page .p-hero h1 span,.mm-site .partnership-page .p-eyebrow,.mm-site .partnership-page .p-side-kicker{color:var(--mm-teal)}
+.mm-site .partnership-page .p-investment-trigger{color:var(--mm-deep)}
+
+/* Location menus share the same hover, keyboard and tap behavior. */
+.mm-project-locations{width:230px;overflow:visible;max-height:none}
+.mm-project-location>summary{padding:11px 13px;justify-content:space-between;font-size:13px;border-radius:4px}
+.mm-project-location>summary:hover,.mm-project-location[open]>summary{background:var(--mm-light)}
+.mm-project-submenu{top:0;left:100%;width:330px;max-height:65vh}
+.mm-location-links{position:relative;z-index:2;overflow:visible;flex-wrap:wrap}
+.mm-location-links>.mm-project-location{min-width:180px;border:1px solid var(--mm-line);border-radius:4px;background:var(--mm-paper)}
+.mm-location-links>.mm-project-location>summary{padding:15px 18px;font-size:15px;gap:24px}
+.mm-location-links .mm-project-submenu{top:100%;left:0}
+.mm-location-links .mm-project-submenu a{margin:0;border:0;font-size:13px;line-height:1.5}
+@media(min-width:851px) and (max-width:1250px){.mm-project-menu .mm-project-submenu{left:auto;right:100%}}
+@media(max-width:850px){.mm-project-submenu{position:static;width:100%;max-height:none}.mm-project-location{border-bottom:0}.mm-project-location>summary{padding:12px 13px}.mm-project-locations{width:100%}.mm-location-links>.mm-project-location{width:100%}.mm-location-links .mm-project-submenu{max-width:100%;padding:0 10px 10px}.mm-project-menu .mm-project-submenu{padding-left:15px}}
+
+.mm-signin-menu>.mm-dropdown-panel{left:0;right:auto;width:200px}
+@media(min-width:851px) and (max-width:1250px){.mm-nav{gap:12px}.mm-nav>a,.mm-nav>.mm-dropdown>summary{font-size:12px}.mm-nav-wrap{width:94%}}
+@media(max-width:850px){.mm-signin-menu>.mm-dropdown-panel{width:100%}}
+
+/* Consistent animated underline for navigation links and menu triggers. */
+.mm-nav a,.mm-nav .mm-dropdown>summary,.mm-location-links .mm-dropdown>summary,.mm-location-links .mm-dropdown-panel a{position:relative;transition:color .2s ease}
+.mm-nav a::after,.mm-nav .mm-dropdown>summary::after,.mm-location-links .mm-dropdown>summary::after,.mm-location-links .mm-dropdown-panel a::after{content:'';display:block;position:absolute;left:0;right:0;bottom:25px;height:2px;background:var(--mm-teal);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;pointer-events:none}
+.mm-nav a:hover::after,.mm-nav a:focus-visible::after,.mm-nav a[aria-current]::after,.mm-nav .mm-dropdown>summary:hover::after,.mm-nav .mm-dropdown>summary:focus-visible::after,.mm-location-links .mm-dropdown>summary:hover::after,.mm-location-links .mm-dropdown>summary:focus-visible::after,.mm-location-links .mm-dropdown-panel a:hover::after,.mm-location-links .mm-dropdown-panel a:focus-visible::after{transform:scaleX(1)}
+.mm-nav .mm-dropdown-panel a::after,.mm-nav .mm-dropdown-panel .mm-dropdown>summary::after{left:13px;right:13px;bottom:6px}
+.mm-location-links .mm-dropdown>summary::after{left:18px;right:18px;bottom:8px}
+.mm-location-links .mm-dropdown-panel a::after{left:13px;right:13px;bottom:6px}
+.mm-nav .mm-dropdown>summary:hover,.mm-nav .mm-dropdown>summary:focus-visible{color:var(--mm-teal)}
+@media(max-width:850px){.mm-nav a::after,.mm-nav .mm-dropdown>summary::after{bottom:5px}.mm-nav .mm-dropdown-panel a::after{left:10px;right:10px}}
+@media(prefers-reduced-motion:reduce){.mm-nav a,.mm-nav .mm-dropdown>summary,.mm-location-links .mm-dropdown>summary,.mm-location-links .mm-dropdown-panel a,.mm-nav a::after,.mm-nav .mm-dropdown>summary::after,.mm-location-links .mm-dropdown>summary::after,.mm-location-links .mm-dropdown-panel a::after{transition:none}}
+
+/* Keep nested project links inside a single scrollable panel, including Safari. */
+.mm-nav .mm-dropdown-panel{box-sizing:border-box;isolation:isolate}
+.mm-nav .mm-dropdown-panel a{white-space:normal;line-height:1.5;pointer-events:auto}
+.mm-nav .mm-project-locations{width:340px;max-width:85vw;max-height:70vh;overflow-y:auto;overflow-x:hidden}
+.mm-nav .mm-project-location{position:relative;width:100%}
+.mm-nav .mm-project-location>summary{padding:11px 13px;white-space:normal}
+.mm-nav .mm-project-submenu{position:static;inset:auto;width:100%;max-width:100%;max-height:none;overflow:visible;box-shadow:none;border:0;padding:0 0 8px 12px}
+.mm-nav .mm-dropdown:not([open])>.mm-dropdown-panel{display:none!important}
+.mm-nav .mm-dropdown[open]>.mm-dropdown-panel{display:block}
+@media(max-width:850px){.mm-nav .mm-project-locations{width:100%;max-width:100%;max-height:none;overflow:visible}.mm-nav .mm-dropdown-panel{position:static;inset:auto;max-width:100%}}

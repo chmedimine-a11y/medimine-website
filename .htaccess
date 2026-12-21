@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://medimine.com.bd%{REQUEST_URI} [R=301,L]
+# Canonical landing page URLs, preserving query strings and browser fragments.
+RewriteRule ^landing/?$ / [R=301,L]
+RewriteRule ^landing/index(?:\.html)?/?$ / [R=301,L]
+RewriteRule ^landing/(solutions|services|programs|projects|workflow|research)(?:\.html)?/?$ /$1 [R=301,L]
+RewriteRule ^(solutions|services|programs|projects|workflow|research)\.html$ /$1 [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L,QSA]
+</IfModule>
+# Medimine public-site repairs, 15 October 2026.
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin" "expr=-z %{resp:Referrer-Policy}"
+    Header always set X-Frame-Options "SAMEORIGIN" "expr=-z %{resp:X-Frame-Options}"
+    Header always set Content-Security-Policy "frame-ancestors 'self'; base-uri 'self'"
+    Header always set Strict-Transport-Security "max-age=86400" "expr=%{HTTPS} == 'on'"
+</IfModule>

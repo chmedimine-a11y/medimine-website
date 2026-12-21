@@ -1,0 +1,3 @@
+document.querySelectorAll('form').forEach(form=>form.addEventListener('submit',()=>{if(form.checkValidity()){const button=form.querySelector('button[type="submit"]');if(button){button.setAttribute('aria-busy','true');setTimeout(()=>{button.disabled=true},0)}}}));
+const selected=new URL(location.href).searchParams.get('lang');if(['bn','en'].includes(selected))try{localStorage.setItem('medimine-language',selected)}catch{}
+document.querySelector('input[name="proof"]')?.addEventListener('change',event=>{const file=event.target.files[0];event.target.setCustomValidity(file&&file.size>2*1024*1024?(document.documentElement.lang==='bn'?'সর্বোচ্চ ২ এমবির ছবি দিন।':'Choose an image up to 2 MB.'):'')});

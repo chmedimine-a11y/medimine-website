@@ -1,0 +1,12 @@
+<?php defined('BASEPATH') OR exit('No direct script access allowed'); ?>
+<div class="content-wrapper"><section class="content"><div class="box box-primary">
+<div class="box-header with-border"><h3 class="box-title">Mediminer registration requests</h3><div class="box-tools"><a class="btn btn-default btn-sm" href="<?=site_url('admin/staff')?>">Staff directory</a></div></div>
+<div class="box-body"><p>Review the applicant's team membership, then create their account through the existing staff workflow. Marking a request reviewed does not create an account or grant access.</p>
+<p><a class="btn btn-primary" href="<?=site_url('admin/staff/create')?>">Add staff account</a></p>
+<?php if (!$requests): ?><div class="alert alert-info">No registration requests yet.</div><?php else: ?>
+<div class="table-responsive"><table class="table table-striped table-bordered"><thead><tr><th>Reference / received (UTC)</th><th>Name / position</th><th>Contact</th><th>Department</th><th>Status</th></tr></thead><tbody>
+<?php foreach($requests as $request): ?><tr><td><?=html_escape($request['reference'])?><br><small><?=html_escape($request['created_at'])?></small></td><td><?=html_escape($request['full_name'])?><br><small><?=html_escape($request['position'])?></small></td><td><?=html_escape($request['mobile'])?><br><?=html_escape($request['email'])?></td><td><?=html_escape($request['department'])?></td><td><?=html_escape($request['status'])?>
+<?php if($request['status']==='Pending'): ?><form method="post" action="<?=site_url('admin/mediminer_requests/review')?>"><input type="hidden" name="review_token" value="<?=html_escape($review_token)?>"><input type="hidden" name="request_id" value="<?=(int)$request['id']?>"><?php if($this->config->item('csrf_protection')): ?><input type="hidden" name="<?=$this->security->get_csrf_token_name()?>" value="<?=$this->security->get_csrf_hash()?>"><?php endif; ?><button type="submit" class="btn btn-default btn-sm" style="margin-top:8px">Mark reviewed</button></form><?php endif; ?></td></tr><?php endforeach; ?>
+</tbody></table></div><?php endif; ?>
+<nav aria-label="Request pages"><?php if($page>1): ?><a href="<?=site_url('admin/mediminer_requests').'?page='.($page-1)?>">Previous</a><?php endif; ?> <span>Page <?=(int)$page?></span> <?php if($page*50<$total): ?><a href="<?=site_url('admin/mediminer_requests').'?page='.($page+1)?>">Next</a><?php endif; ?></nav>
+</div></div></section></div>

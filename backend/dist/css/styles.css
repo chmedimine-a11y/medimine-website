@@ -1,0 +1,125 @@
+ .leave-detail-container { padding: 20px; }
+    .detail-card { background: #ffffff; border: 1px solid #e8e8e8; border-radius: 6px; margin-bottom: 20px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .detail-card .card-header { background: #f8f9fa; border-bottom: 1px solid #e8e8e8; padding: 12px 18px; font-weight: 600; font-size: 15px; color: #333; }
+    .detail-card .card-header i { margin-right: 8px; color: #4a6cf7; }
+    .detail-card .card-body { padding: 20px; }
+    .detail-row { display: flex; padding: 10px 0; border-bottom: 1px solid #f0f0f0; }
+    .detail-row:last-child { border-bottom: none; }
+    .detail-label { font-weight: 600; color: #555; width: 180px; flex-shrink: 0; font-size: 14px; }
+    .detail-value { color: #333; font-size: 14px; flex: 1; }
+    .status-badge { padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600; display: inline-block; }
+    .status-badge.Pending { background: #fff3e0; color: #e65100; }
+    .status-badge.Processing { background: #e3f2fd; color: #1565c0; }
+    .status-badge.Approved { background: #e8f5e9; color: #2e7d32; }
+    .status-badge.Cancelled { background: #ffebee; color: #c62828; }
+    .status-badge.Done { background: #e3f2fd; color: #1565c0; }
+    .document-item { display: inline-flex; align-items: center; background: #f0f2f5; padding: 8px 15px; border-radius: 4px; margin: 5px; transition: all 0.2s; }
+    .document-item:hover { background: #e8eaed; }
+    .document-item a { color: #4a6cf7; text-decoration: none; }
+    .btn-view-doc { background: #fff; border: 1px solid #ddd; color: #555; padding: 2px 6px; border-radius: 3px; margin-left: 8px; font-size: 12px; }
+    .btn-view-doc:hover { background: #4a6cf7; color: #fff !important; border-color: #4a6cf7; }
+    .additional-leave-item { background: #fafafa; padding: 12px 15px; border-radius: 4px; margin-bottom: 10px; border-left: 3px solid #fbbc04; }
+    .badge-days { background: #e8f0fe; color: #1a73e8; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+    .timeline-item { padding: 8px 0; border-bottom: 1px solid #f0f0f0; display: flex; justify-content: space-between; font-size: 13px; }
+    .timeline-item:last-child { border-bottom: none; }
+    .btn-back { background: #f0f0f0; color: #555; border: 1px solid #ddd; padding: 8px 20px; border-radius: 4px; text-decoration: none; display: inline-block; }
+    .btn-back:hover { background: #e8e8e8; color: #333; text-decoration: none; }
+    .btn-print { background: #4a6cf7; color: #fff; border: none; padding: 8px 20px; border-radius: 4px; margin-left: 10px; }
+    .btn-print:hover { background: #3a5cd9; color: #fff; }
+    .btn-add-additional { background: #fbbc04; color: #333; border: none; padding: 5px 12px; border-radius: 4px; font-weight: 600; font-size: 13px; float: right; cursor: pointer; }
+    .btn-add-additional:hover { background: #f5b100; }
+    .balance-item { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #f5f5f5; font-size: 13px; }
+    .balance-item:last-child { border-bottom: none; }
+    .modal-context-box { background: #f8f9fa; border: 1px solid #e3e6f0; border-radius: 4px; padding: 10px 15px; margin-bottom: 15px; }
+    .upload-preview { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .upload-preview .file-item { background: #f0f2f5; padding: 5px 10px; border-radius: 4px; font-size: 12px; display: flex; align-items: center; gap: 5px; }
+    .upload-preview .file-item i { color: #4a6cf7; }
+    .action-buttons { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 15px; }
+    .action-buttons .btn { border-radius: 4px; font-weight: 500; padding: 6px 16px; }
+    .hr-page-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 15px; }
+    .hr-page-title { font-size: 24px; font-weight: 600; margin: 0; color: #333; }
+    .hr-page-subtitle { font-size: 14px; color: #777; margin: 5px 0 0 0; }
+    .status-dropdown-btn { min-width: 150px; }
+    
+    /* Enhanced Audit Trail */
+    .audit-trail-container { padding: 5px 0; }
+    .audit-item { display: flex; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid #f0f0f0; position: relative; padding-left: 30px; }
+    .audit-item:last-child { border-bottom: none; }
+    .audit-item .audit-icon { position: absolute; left: 0; top: 12px; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #fff; }
+    .audit-item .audit-icon.created { background: #28a745; }
+    .audit-item .audit-icon.updated { background: #fbbc04; }
+    .audit-item .audit-icon.status { background: #4a6cf7; }
+    .audit-item .audit-icon.deleted { background: #dc3545; }
+    .audit-item .audit-icon.approved { background: #17a2b8; }
+    .audit-item .audit-icon.deduction { background: #6f42c1; }
+    .audit-item .audit-content { flex: 1; }
+    .audit-item .audit-content .audit-title { font-weight: 500; color: #333; font-size: 13px; }
+    .audit-item .audit-content .audit-detail { color: #666; font-size: 12px; margin-top: 2px; }
+    .audit-item .audit-content .audit-time { color: #999; font-size: 11px; margin-top: 2px; }
+    .audit-item .audit-badge { padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; margin-left: 5px; }
+    .audit-item .audit-badge.status-badge-small { background: #e8f0fe; color: #1a73e8; }
+    
+    /* Status History from staff_leave_status */
+    .status-history-item { display: flex; justify-content: space-between; padding: 8px 12px; background: #f8f9fa; border-radius: 4px; margin-bottom: 6px; border-left: 3px solid #4a6cf7; }
+    .status-history-item .old-status { color: #dc3545; text-decoration: line-through; }
+    .status-history-item .new-status { color: #28a745; font-weight: 600; }
+    .status-history-item .status-time { color: #999; font-size: 11px; white-space: nowrap; }
+    .status-history-item .status-actor { color: #666; font-size: 12px; }
+    
+    /* Deduction Table */
+    .deduction-table { width: 100%; border-collapse: collapse; }
+    .deduction-table th { background: #f8f9fa; padding: 8px 12px; text-align: left; font-weight: 600; color: #555; border-bottom: 2px solid #e8e8e8; }
+    .deduction-table td { padding: 8px 12px; border-bottom: 1px solid #f0f0f0; }
+    .deduction-table tr:last-child td { border-bottom: none; }
+    .deduction-table .total-row { background: #f8f9fa; font-weight: 600; }
+    .badge-primary { background: #4a6cf7; color: #fff; padding: 2px 10px; border-radius: 10px; font-size: 11px; }
+    .badge-alternative { background: #fbbc04; color: #333; padding: 2px 10px; border-radius: 10px; font-size: 11px; }
+    
+    /* Deduction Summary Box */
+    .deduction-summary-box { background: #f8f9fa; padding: 10px 15px; border-radius: 4px; border: 1px solid #e8e8e8; margin-bottom: 15px; }
+    .deduction-summary-item { display: inline-block; background: #fff; padding: 5px 12px; border-radius: 4px; border: 1px solid #e8e8e8; margin: 3px; }
+    .deduction-summary-item .leave-name { font-weight: 500; }
+    .deduction-summary-item .leave-days { float: right; font-weight: 600; color: #6f42c1; margin-left: 10px; }
+    
+    /* Deduction Rows */
+    #deduction_container { margin-top: 10px; }
+    .deduction-row { display: flex; gap: 10px; margin-bottom: 8px; align-items: center; background: #f8f9fa; padding: 8px 10px; border-radius: 4px; border: 1px solid #e8e8e8; }
+    .deduction-row .row-number { background: #4a6cf7; color: #fff; min-width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 12px; font-weight: 600; flex-shrink: 0; }
+    .deduction-row select { flex: 2; min-width: 150px; }
+    .deduction-row input[type="number"] { flex: 1; width: 80px; min-width: 60px; }
+    .deduction-row .btn-danger { flex-shrink: 0; }
+    
+    /* Leave Type Option with Balance */
+    #form_leave_type_id option .leave-balance-text { float: right; font-size: 11px; padding-left: 10px; }
+    #form_leave_type_id option .balance-available { color: #28a745; font-weight: 600; }
+    #form_leave_type_id option .balance-zero { color: #999; font-weight: 400; }
+    #form_leave_type_id option .balance-insufficient { color: #dc3545; font-weight: 600; }
+    
+    .balance-display-box { background: #f8f9fa; border-radius: 4px; padding: 10px 15px; margin-top: 5px; border: 1px solid #e8e8e8; }
+    .alternative-leave-option { border-left: 3px solid #dc3545; padding-left: 10px; }
+    
+    /* Days Required */
+    .days-required-box { background: #e8f0fe; border-radius: 4px; padding: 10px 15px; margin-bottom: 10px; border-left: 4px solid #1a73e8; display: none; }
+    .days-required-box .days-number { font-size: 24px; font-weight: 700; color: #1a73e8; }
+    .days-required-box .days-label { font-size: 14px; color: #555; }
+    .days-required-box .days-detail { font-size: 12px; color: #666; margin-top: 5px; }
+    
+    .total-days-summary { background: #f8f9fa; padding: 10px 15px; border-radius: 4px; border: 1px solid #e8e8e8; margin-top: 10px; display: none; }
+    .total-days-summary .total-label { font-weight: 600; color: #555; }
+    .total-days-summary .total-value { font-size: 20px; font-weight: 700; color: #4a6cf7; }
+    .total-days-summary .total-detail { font-size: 12px; color: #666; margin-top: 5px; }
+    
+    /* Activity Log Header */
+    .activity-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .activity-header h6 { font-weight: 600; color: #555; margin: 0; }
+    .activity-header .activity-count { background: #4a6cf7; color: #fff; padding: 2px 10px; border-radius: 10px; font-size: 12px; }
+    
+    /* Status Badge in Activities */
+    .status-badge-small { font-size: 10px; padding: 2px 8px; border-radius: 10px; }
+    
+    @media print { 
+        .btn-back, .btn-print, .btn-add-additional, .no-print, 
+        .main-footer, .box-header, .nav-tabs-custom, .action-buttons, 
+        .modal, .content-header .hr-page-head .no-print { display: none !important; } 
+        .content-wrapper { margin-left: 0 !important; }
+    }

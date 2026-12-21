@@ -1,0 +1,23 @@
+
+:root{--mm-muted:#63716e;--mm-paper:#f7f8f3;--mm-line:#dce3dc;--mm-light:#e5eee6;--mm-teal:#0b7273;--mm-deep:#0b4b4d}
+.mm-header{position:relative;z-index:50;background:var(--cream);border-bottom:1px solid var(--line)}
+.mm-nav-wrap{width:90%;max-width:1500px;margin:auto;display:flex;align-items:center;gap:24px;min-height:102px}
+.mm-brand{flex-shrink:0}.mm-brand img{width:112px;height:70px;object-fit:contain;mix-blend-mode:multiply}
+.mm-nav{display:flex;align-items:center;gap:24px;margin:auto}.mm-nav>a,.mm-dropdown summary{font-size:14px;white-space:nowrap;color:var(--mm-deep)}
+.mm-menu-toggle{display:none;background:transparent;border:1px solid var(--line);padding:10px 14px;border-radius:5px;align-items:center;gap:9px}
+.mm-header .language-switch{flex-shrink:0}.mm-header .mm-dropdown-panel a{white-space:normal}
+@media(max-width:1100px) and (min-width:851px){.mm-nav-wrap{gap:14px}.mm-nav{gap:14px}.mm-nav>a,.mm-dropdown summary{font-size:12px}}
+@media(max-width:850px){.mm-nav-wrap{flex-wrap:wrap;gap:16px;padding:12px 0;min-height:88px}.mm-menu-toggle{display:flex;margin-left:auto}.mm-nav{display:none;order:4;width:100%;margin:0;flex-direction:column;align-items:stretch;gap:0}.mm-nav.mm-open{display:flex}.mm-nav>a{padding:14px 0;border-bottom:1px solid var(--line)}.mm-brand img{width:90px;height:58px}.mm-header .language-switch{margin:0}.mm-dropdown summary{white-space:normal}}
+
+@media(min-width:851px){.mm-project-menu .mm-project-submenu{left:auto;right:100%}}
+
+/* Keep nested project links inside a single scrollable panel, including Safari. */
+.mm-nav .mm-dropdown-panel{box-sizing:border-box;isolation:isolate}
+.mm-nav .mm-dropdown-panel a{white-space:normal;line-height:1.5;pointer-events:auto}
+.mm-nav .mm-project-locations{width:340px;max-width:85vw;max-height:70vh;overflow-y:auto;overflow-x:hidden}
+.mm-nav .mm-project-location{position:relative;width:100%}
+.mm-nav .mm-project-location>summary{padding:11px 13px;white-space:normal}
+.mm-nav .mm-project-submenu{position:static;inset:auto;width:100%;max-width:100%;max-height:none;overflow:visible;box-shadow:none;border:0;padding:0 0 8px 12px}
+.mm-nav .mm-dropdown:not([open])>.mm-dropdown-panel{display:none!important}
+.mm-nav .mm-dropdown[open]>.mm-dropdown-panel{display:block}
+@media(max-width:850px){.mm-nav .mm-project-locations{width:100%;max-width:100%;max-height:none;overflow:visible}.mm-nav .mm-dropdown-panel{position:static;inset:auto;max-width:100%}}

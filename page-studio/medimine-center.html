@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medimine Center | Medimine</title><meta name="description" content="Explore Medimine Center, a neighbourhood GP center connecting doctor guidance, selected services and follow-up.">
+<link rel="canonical" href="https://medimine.com.bd/page-studio/medimine-center.html">
+<link rel="stylesheet" href="/page-studio/assets/landing-refresh/pages-sharp.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header.css?v=1"><script src="/page-studio/assets/landing-refresh/site-header.js?v=1" defer></script>
+<style>.sd-page { --sd-green: #0c5145; --sd-sage: #e4ead6; --sd-gold: #f3dc98; padding-block: clamp(1rem, 3vw, 2rem); }
+.sd-page img { width: 100%; height: auto; border-radius: .75rem; }
+.sd-hero, .sd-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2rem); align-items: center; }
+.sd-hero { grid-template-columns: minmax(0, 45fr) minmax(0, 55fr); }
+.sd-hero h1 { margin-block: .25rem .8rem; text-wrap: wrap; }
+.sd-hero img { max-width: 550px; justify-self: center; }
+.sd-label { color: var(--sd-green); font-weight: 800; }
+.sd-note { font-size: .88rem; font-style: italic; margin-top: .75rem; }
+.sd-page .button { border-radius: 100vw; background: var(--sd-green); }
+.sd-page .button.secondary { background: transparent; }
+.sd-audience, .sd-ribbon { background: var(--sd-sage); padding: .85rem; margin: 1.2rem 0 0; border-radius: .6rem; }
+.sd-ribbon { max-width: none; background: var(--sd-green); color: white; text-align: center; font: italic 700 clamp(1.1rem, 2.6vw, 1.6rem)/1.3 Georgia, serif; }
+.sd-panel { margin-top: clamp(1.15rem, 3vw, 2rem); border-top: 1px solid #dbdfd1; padding-top: .95rem; }
+.sd-panel h2 { margin-bottom: .85rem; }
+.sd-items { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; list-style: none; margin: 0; padding: 0; }
+.sd-three > .sd-items, .sd-photos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sd-items li { padding: .7rem .85rem; border-radius: .6rem; background: #f1efdf; }
+.sd-items h3 { font-size: clamp(1.08rem, 2vw, 1.27rem); text-wrap: wrap; }
+.sd-items p { margin-top: .35rem; font-size: .93rem; }
+.sd-items:is(ol) { counter-reset: step; }
+.sd-items:is(ol) li { counter-increment: step; }
+.sd-items:is(ol) li::before { content: counter(step, decimal-leading-zero); display: block; color: #735015; font-size: .82rem; font-weight: 800; margin-bottom: .2rem; }
+.sd-questions { margin: 0; padding-left: 1.15rem; }
+.sd-questions li + li { margin-top: .45rem; }
+.sd-dark, .sd-sage { padding: clamp(.9rem, 3vw, 1.55rem); border-radius: .8rem; }
+.sd-dark, .sd-enquiry { background: var(--sd-green); color: white; }
+.sd-dark :is(h2, h3), .sd-enquiry h2 { color: white; }
+.sd-dark .sd-items li { background: #ffffff10; }
+.sd-dark .sd-items:is(ol) li::before { color: var(--sd-gold); }
+.sd-sage { background: var(--sd-sage); }
+.sd-checks { padding-left: 1.2rem; margin: 0; }
+.sd-photo-stack, .sd-photos { display: grid; gap: .75rem; }
+.sd-photo-stack { max-width: 400px; width: 100%; justify-self: center; }
+.sd-page figure { overflow: hidden; border-radius: .7rem; background: #f2ead4; }
+.sd-page figure img { border-radius: 0; }
+.sd-page figcaption { font-size: .9rem; text-align: center; padding: .35rem; font-weight: 700; }
+.sd-answers { margin: 0; }
+.sd-answers div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: .7rem; border-bottom: 1px solid #dbdfd1; padding: .55rem 0; }
+.sd-answers dt { font-weight: 750; }
+.sd-answers dd { margin: 0; }
+.sd-enquiry .button { background: #fff6de; color: #102b31; }
+@media (max-width: 740px) { .sd-hero, .sd-split { grid-template-columns: 1fr; } }
+@media (max-width: 530px) {
+  .sd-items, .sd-three > .sd-items, .sd-photos, .sd-answers div { grid-template-columns: 1fr; }
+  .sd-answers div { gap: .15rem; }
+  .sd-photos figure { max-width: 340px; }
+}
+
+.mc-page .sd-hero figure { background: var(--sd-sage); }
+.mc-tagline { font: 700 clamp(1.25rem, 2.7vw, 2rem)/1.13 Georgia, serif; margin-bottom: .55rem; }
+.mc-gp li { text-align: center; font-weight: 750; background: var(--sd-sage); }
+.mc-services, .mc-rooms { display: grid; gap: .75rem; list-style: none; margin: 0; padding: 0; }
+.mc-services { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mc-services li { overflow: hidden; background: #f7f3e8; border: 1px solid #e5dece; border-radius: .65rem; }
+.mc-services div { padding: .7rem; }
+.mc-services img { border-radius: 0; }
+.mc-services h3 { font-size: clamp(1.04rem, 1.8vw, 1.3rem); }
+.mc-services p { margin-top: .35rem; font-size: .92rem; }
+.mc-layout { max-width: 1000px; margin-inline: auto; }
+.mc-rooms { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: .65rem; font-size: .9rem; text-align: center; }
+.mc-path { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.mc-contact img { max-width: 470px; justify-self: center; }
+@media (max-width: 750px) { .mc-services, .mc-path { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 530px) { .mc-rooms { grid-template-columns: repeat(2, minmax(0, 1fr)); text-align: left; } }
+</style><link rel="stylesheet" href="/page-studio/assets/landing-refresh/phone-pages.css?v=1"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="medimine-header">
+  <div class="medimine-header-inner">
+    <a class="medimine-header-brand" href="/" aria-label="Medimine home">
+      <img src="/page-studio/assets/medimine-logo.png" width="294" height="220" alt="Medimine">
+    </a>
+    <button class="medimine-header-toggle" type="button" aria-expanded="false" aria-controls="medimine-primary-nav" hidden>
+      <span class="medimine-header-icon" aria-hidden="true"></span>Menu
+    </button>
+    <nav class="medimine-header-nav" id="medimine-primary-nav" aria-label="Main navigation">
+      <a href="/#our-idea">Our idea</a>
+      <a href="/services">Services</a>
+      <a href="/solutions" aria-current="location">Solutions</a>
+      <a href="/programs">Programs</a>
+      <a href="/projects">Centers</a>
+      <a href="/solutions/health-asset-ownership-hao">HAO</a>
+      <a href="/page-studio/membership.html">Membership</a>
+      <a class="medimine-header-contact" href="/#get-involved">Get involved</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap sd-page mc-page">
+  <section class="sd-hero">
+    <div><h1>Medimine Center</h1><p class="mc-tagline">Closer care. Clear guidance. Continuing support.</p><p>A neighbourhood GP center connecting doctor guidance, selected services and follow-up in one local setting.</p><div class="actions"><a class="button" href="#center-services">Explore Medimine Center →</a></div></div>
+    <figure><img src="/page-studio/assets/landing-refresh/medimine-center/hero.jpg" width="532" height="273" alt="Illustration of a doctor welcoming two people outside a Medimine Center" fetchpriority="high" decoding="async"><figcaption>Concept illustration</figcaption></figure>
+  </section>
+  <section class="sd-panel sd-split"><div><h2>Your GP is the first connection.</h2><p>Start with a conversation about your concern. Your GP assesses, explains the options and helps coordinate the appropriate next step.</p></div>
+    <ul class="sd-items mc-gp"><li>Consultation</li><li>Selected services</li><li>Follow-up</li><li>Referral when needed</li></ul>
+  </section>
+  <section id="center-services" class="sd-panel"><h2>Eight services. One connected local center.</h2><ul class="mc-services"><li><img src="/page-studio/assets/landing-refresh/medimine-center/gp.jpg" width="192" height="89" alt="" loading="lazy" decoding="async"><div><h3>GP doctor treatment</h3><p>First-contact assessment, care planning and referral guidance.</p></div></li>
+<li><img src="/page-studio/assets/landing-refresh/medimine-center/samples.jpg" width="192" height="89" alt="" loading="lazy" decoding="async"><div><h3>Pathology sample collection</h3><p>Samples collected and sent to approved partner laboratories.</p></div></li>
+<li><img src="/page-studio/assets/landing-refresh/medimine-center/ecg.jpg" width="192" height="89" alt="" loading="lazy" decoding="async"><div><h3>ECG &amp; USG</h3><p>Selected investigations with qualified personnel and scheduling.</p></div></li>
+<li><img src="/page-studio/assets/landing-refresh/medimine-center/nursing.jpg" width="192" height="89" alt="" loading="lazy" decoding="async"><div><h3>Nursing services</h3><p>Monitoring, minor dressing and approved nursing care.</p></div></li>
+<li><img src="/page-studio/assets/landing-refresh/medimine-center/home.jpg" width="192" height="90" alt="" loading="lazy" decoding="async"><div><h3>Home services</h3><p>Selected doctor, nursing or sample collection support after suitability review.</p></div></li>
+<li><img src="/page-studio/assets/landing-refresh/medimine-center/telemedicine.jpg" width="192" height="90" alt="" loading="lazy" decoding="async"><div><h3>Telemedicine</h3><p>Remote consultation and follow-up where appropriate.</p></div></li>
+<li><img src="/page-studio/assets/landing-refresh/medimine-center/pharmacy.jpg" width="192" height="90" alt="" loading="lazy" decoding="async"><div><h3>Pharmacy service</h3><p>Licensed dispensing and appropriate medicine guidance.</p></div></li>
+<li><img src="/page-studio/assets/landing-refresh/medimine-center/store.jpg" width="192" height="90" alt="" loading="lazy" decoding="async"><div><h3>Departmental store</h3><p>Everyday essentials, separate from clinical decisions.</p></div></li></ul><p class="sd-note">Services may open in phases according to staffing, equipment and local readiness.</p></section>
+  <section class="sd-panel"><h2>A compact space, thoughtfully organised.</h2><figure class="mc-layout"><img src="/page-studio/assets/landing-refresh/medimine-center/layout.jpg" width="834" height="128" alt="Concept layout showing a reception, GP room, shared clinical bay, pharmacy and shop" loading="lazy" decoding="async"><figcaption>Illustrative layout. Space, privacy and service arrangements require site-level approval.</figcaption></figure><ul class="mc-rooms"><li>Reception</li><li>GP room</li><li>Shared clinical bay</li><li>Pharmacy</li><li>Everyday essentials</li></ul></section>
+  <section class="sd-panel sd-dark"><h2>Care continues beyond the consultation.</h2><ol class="sd-items mc-path"><li>Welcome &amp; initial check</li><li>GP assessment</li><li>Appropriate service or referral</li><li>Clear care instructions</li><li>Results &amp; follow-up</li></ol><p class="sd-note">Important results and referrals need review, clear responsibility and follow-through.</p></section>
+  <section class="sd-panel sd-three"><h2>Care guided by need. Choices made with clarity.</h2><ul class="sd-items"><li><h3>Clinical judgement first</h3><p>Tests, medicines and referrals should follow the patient’s needs.</p></li><li><h3>Clear information</h3><p>Understand recommendations, itemised charges and next steps.</p></li><li><h3>Respect &amp; continuity</h3><p>Privacy, informed choice and coordinated follow-up support your care.</p></li></ul></section>
+  <section class="sd-panel"><h2>Before you visit.</h2><dl class="sd-answers"><div><dt>What does my local center provide?</dt><dd>Confirm available services, professional coverage and opening hours with the team.</dd></div><div><dt>Is Medimine Center a full hospital?</dt><dd>No. This model does not include inpatient admission, major surgery or a full emergency department. Urgent and higher-risk needs require appropriate escalation.</dd></div></dl></section>
+  <section id="enquiry" class="sd-panel sd-sage sd-split mc-contact"><img src="/page-studio/assets/landing-refresh/medimine-center/community.jpg" width="397" height="116" alt="Three women in hijab talking together outdoors" loading="lazy" decoding="async"><div><h2>A clearer care journey can begin close to home.</h2><a class="button" href="tel:+8801984600800">Talk to Medimine →</a><p class="sd-note">Confirm current availability and the approved scope at your chosen center.</p></div></section>
+</main>
+<footer class="medimine-footer">
+  <div class="medimine-footer-inner">
+    <div class="medimine-footer-row">
+      <a class="medimine-footer-brand" href="/" aria-label="Medimine home">
+        <img src="/page-studio/assets/medimine-logo.png" width="294" height="220" alt="Medimine" loading="lazy">
+      </a>
+      <a class="medimine-footer-domain" href="/">Medimine.com.bd</a>
+      <nav class="medimine-footer-nav" aria-label="Footer navigation">
+        <a href="/#our-idea">Our idea</a>
+        <a href="/services">Services</a>
+        <a href="/solutions">Solutions</a>
+        <a href="/programs">Programs</a>
+        <a href="/projects">Centers</a>
+        <a href="/solutions/health-asset-ownership-hao">HAO</a>
+        <a href="/page-studio/membership.html">Membership</a>
+      </nav>
+    </div>
+    <div class="medimine-footer-row medimine-footer-meta">
+      <nav class="medimine-footer-nav" aria-label="Contact and sign-in">
+        <a href="tel:+8801984600800">+880 1984 600 800</a>
+        <a href="/page/patient-portal">Patient login</a>
+        <a href="/partner-login">Partner login</a>
+        <a href="/staff-login">Staff login</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body></html>

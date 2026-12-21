@@ -1,0 +1,6 @@
+Options -Indexes
+DirectoryIndex index.html
+AddType text/javascript .js .mjs
+<IfModule mod_headers.c>
+Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>

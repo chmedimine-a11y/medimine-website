@@ -1,0 +1,421 @@
+.hr-modern {
+    color: #1f2933;
+}
+
+.content-wrapper.hr-modern {
+    border-top: 0 !important;
+}
+
+.hr-modern .hr-page-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0 0 18px;
+}
+
+.hr-modern .hr-page-title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: #17202a;
+}
+
+.hr-modern .hr-page-subtitle {
+    margin: 6px 0 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.hr-modern .hr-panel {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    margin-bottom: 18px;
+}
+
+.hr-modern .hr-panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 18px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.hr-modern .hr-panel-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1f2933;
+}
+
+.hr-modern .hr-panel-body {
+    padding: 18px;
+}
+
+.hr-modern .hr-muted-line {
+    margin: 5px 0 0;
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.hr-modern .hr-self-profile .hr-panel-head {
+    padding: 18px 20px;
+}
+
+.hr-modern .hr-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.hr-modern .hr-profile-grid > div {
+    min-height: 72px;
+    padding: 14px 15px;
+    border: 1px solid #e6edf5;
+    border-radius: 8px;
+    background: #fbfdff;
+}
+
+.hr-modern .hr-profile-grid span {
+    display: block;
+    margin-bottom: 7px;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+.hr-modern .hr-profile-grid strong {
+    display: block;
+    color: #17202a;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.hr-modern .hr-filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 14px;
+}
+
+.hr-modern .hr-action-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.hr-modern .hr-field {
+    min-width: 180px;
+}
+
+.hr-modern .hr-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #4b5563;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.hr-modern .form-control {
+    border-color: #d8dee8;
+    border-radius: 6px;
+    box-shadow: none;
+    min-height: 36px;
+}
+
+.hr-modern .form-control:focus {
+    border-color: #2f80ed;
+    box-shadow: 0 0 0 3px rgba(47, 128, 237, 0.12);
+}
+
+.hr-modern .btn {
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.hr-modern .btn-primary {
+    background: #1f7a8c;
+    border-color: #1f7a8c;
+}
+
+.hr-modern .btn-primary:hover,
+.hr-modern .btn-primary:focus {
+    background: #176575;
+    border-color: #176575;
+}
+
+.hr-modern .hr-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.hr-modern .hr-metric {
+    min-height: 112px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hr-modern .hr-metric-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.hr-modern .hr-metric-label {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.hr-modern .hr-metric-value {
+    margin-top: 16px;
+    font-size: 26px;
+    line-height: 1;
+    font-weight: 800;
+    color: #111827;
+}
+
+.hr-modern .hr-metric-icon {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: #ffffff;
+    background: #1f7a8c;
+}
+
+.hr-modern .hr-metric-blue .hr-metric-icon { background: #2f80ed; }
+.hr-modern .hr-metric-green .hr-metric-icon { background: #219653; }
+.hr-modern .hr-metric-red .hr-metric-icon { background: #d64545; }
+.hr-modern .hr-metric-amber .hr-metric-icon { background: #b7791f; }
+.hr-modern .hr-metric-slate .hr-metric-icon { background: #475569; }
+.hr-modern .hr-metric-teal .hr-metric-icon { background: #1f7a8c; }
+
+.hr-modern .hr-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.hr-modern .hr-table-wrap {
+    overflow-x: auto;
+}
+
+.hr-modern .hr-data-table {
+    margin-bottom: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.hr-modern .hr-data-table > thead > tr > th {
+    background: #f8fafc;
+    border-bottom: 1px solid #dbe3ed;
+    color: #334155;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.hr-modern .hr-data-table > tbody > tr > td {
+    border-top: 1px solid #edf2f7;
+    vertical-align: middle;
+}
+
+.hr-modern .dataTables_filter input {
+    border: 1px solid #d8dee8;
+    border-radius: 6px;
+    min-height: 32px;
+    padding: 5px 10px;
+}
+
+.hr-modern .table {
+    margin-bottom: 0;
+}
+
+.hr-modern .table > thead > tr > th {
+    border-bottom: 1px solid #d8dee8;
+    background: #f8fafc;
+    color: #4b5563;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 11px 18px;
+}
+
+.hr-modern .table > tbody > tr > td {
+    vertical-align: middle;
+    color: #374151;
+    padding: 13px 18px;
+}
+
+.hr-modern .hr-empty {
+    color: #6b7280;
+    padding: 18px;
+}
+
+.hr-modern .hr-status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    background: #fff7ed;
+    color: #9a3412;
+}
+
+.hr-modern .hr-status-green {
+    background: #eaf7ef;
+    color: #1f7a3f;
+}
+
+.hr-modern .hr-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 22px;
+    margin-left: 8px;
+    padding: 0 7px;
+    border-radius: 999px;
+    background: #eef6f8;
+    color: #1f7a8c;
+    font-size: 12px;
+}
+
+.hr-modern .hr-segment-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.hr-modern .hr-segment-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.hr-modern .hr-segment-search {
+    width: 320px;
+    margin-left: auto;
+}
+
+.hr-modern .hr-employee-table > tbody > tr:hover {
+    background: #f4fafb;
+}
+
+.hr-modern .hr-form-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.hr-modern .hr-form-section {
+    padding: 16px 0 18px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.hr-modern .hr-form-section:first-of-type {
+    padding-top: 0;
+}
+
+.hr-modern .hr-form-section:last-of-type {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.hr-modern .hr-section-head {
+    margin-bottom: 12px;
+}
+
+.hr-modern .hr-section-head h4 {
+    margin: 0;
+    color: #1f2933;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.hr-modern .hr-checkline {
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+}
+
+.hr-modern .hr-checkline label {
+    margin: 0;
+    text-transform: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hr-modern .hr-form-grid .hr-field {
+    min-width: 0;
+}
+
+.hr-modern .span-2 { grid-column: span 2; }
+.hr-modern .span-3 { grid-column: span 3; }
+.hr-modern .span-4 { grid-column: span 4; }
+.hr-modern .span-5 { grid-column: span 5; }
+.hr-modern .span-6 { grid-column: span 6; }
+.hr-modern .span-12 { grid-column: span 12; }
+
+@media (max-width: 1199px) {
+    .hr-modern .hr-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hr-modern .hr-profile-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .hr-modern .hr-page-head {
+        display: block;
+    }
+
+    .hr-modern .hr-metrics,
+    .hr-modern .hr-grid-2,
+    .hr-modern .hr-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hr-modern .hr-field {
+        min-width: 100%;
+    }
+
+    .hr-modern .hr-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hr-modern .span-2,
+    .hr-modern .span-3,
+    .hr-modern .span-4,
+    .hr-modern .span-5,
+    .hr-modern .span-6,
+    .hr-modern .span-12 {
+        grid-column: span 1;
+    }
+}

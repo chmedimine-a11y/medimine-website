@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+drawable medimine
+drawable notification_logo_circle
+id notification_body
+id notification_logo
+id notification_role
+id notification_sender
+id notification_title
+layout notification_task
+string app_name
+string gcm_defaultSenderId
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
+string project_id
+style Theme.MedimineTasks

@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "\.(md|csv)$">
+Require all denied
+</FilesMatch>

@@ -1,0 +1,89 @@
+.investor-accounts{color:#203c3c}.investor-accounts .ia-heading,.investor-accounts .ia-toolbar,.investor-accounts .ia-panel-head{display:flex;justify-content:space-between;align-items:center;gap:15px}.investor-accounts .ia-heading{margin:5px 0 24px}.investor-accounts h1{font-size:25px;font-weight:650;letter-spacing:-.6px;margin:0 0 8px}.investor-accounts h2{font-size:16px;font-weight:650;margin:0 0 7px}.investor-accounts p{color:#72887e;font-size:12px;line-height:1.8;margin:0}.investor-accounts .ia-panel{background:#fff;border:1px solid #e0e9e3;border-radius:12px;padding:25px;margin-bottom:23px;box-shadow:0 4px 20px #16372a05}.investor-accounts .ia-panel-head{padding-bottom:18px;margin-bottom:21px;border-bottom:1px solid #edf2ef}.investor-accounts .ia-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}.investor-accounts .ia-wide{grid-column:1/-1}.investor-accounts label{font-size:12px;font-weight:600;color:#47675a;display:block;margin-bottom:8px}.investor-accounts .ia-required{color:#b74f4f}.investor-accounts .form-control{height:43px;border-color:#dce6df;border-radius:7px;box-shadow:none}.investor-accounts textarea.form-control{height:85px;resize:vertical}.investor-accounts .form-control:focus{border-color:#329b7d}.investor-accounts input[type=file]{padding:9px;height:auto;max-width:100%;font-size:11px}.investor-accounts .ia-hint{display:block;font-size:10px;color:#7d8f86;line-height:1.7;margin-top:8px}.investor-accounts .btn{font-size:12px;font-weight:600;padding:11px 16px;border-radius:7px}.investor-accounts .btn-success{background:#087f75;border-color:#087f75}.investor-accounts .btn-danger{background:#b94f55;border-color:#b94f55}.investor-accounts .ia-badge{display:inline-flex;border-radius:20px;padding:6px 11px;font-size:10px;font-weight:600;background:#e7f4ed;color:#287654;white-space:nowrap}.investor-accounts .ia-inactive{background:#fbe9eb;color:#ad4d54}.investor-accounts .ia-doc-upload{border:1px dashed #cfded4;border-radius:9px;background:#fafcfb;padding:17px}.investor-accounts .ia-footer{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:0 0 20px}.investor-accounts .ia-toolbar{flex-wrap:wrap}.investor-accounts .ia-search{display:flex;align-items:center;gap:10px;flex-wrap:wrap;flex:1;max-width:850px}.investor-accounts .ia-search input{flex:1;min-width:170px}.investor-accounts .ia-search select{width:150px}.investor-accounts .table{margin:0;min-width:780px}.investor-accounts .table>thead>tr>th{background:#153f3c!important;color:#fff!important;border:0;padding:15px 17px;font-size:10px;text-transform:uppercase;letter-spacing:.7px}.investor-accounts .table>tbody>tr>td{padding:15px 17px;border-color:#edf2ee;vertical-align:middle;font-size:12px}.investor-accounts .table tbody tr:nth-child(even){background:#f8fbf9}.investor-accounts .table small{display:block;color:#7c8f85;font-size:10px;margin-top:5px}.investor-accounts .ia-person{display:flex;align-items:center;gap:12px}.investor-accounts .ia-avatar{height:42px;width:42px;border-radius:12px;object-fit:cover;display:inline-flex;align-items:center;justify-content:center;background:#eaf3ee;color:#38846c;flex:none;font-weight:650}.investor-accounts .ia-actions{display:flex;gap:8px;align-items:center}.investor-accounts .ia-actions form{margin:0}.investor-accounts .ia-table-panel{padding:0;overflow:hidden}.investor-accounts .ia-pagination{display:flex;justify-content:space-between;gap:15px;align-items:center;padding:18px 23px;font-size:12px;color:#798d82}.investor-accounts .ia-profile-head{display:flex;align-items:center;gap:22px}.investor-accounts .ia-profile-head .ia-avatar{width:100px;height:100px;font-size:34px;border-radius:16px}.investor-accounts .ia-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px}.investor-accounts .ia-facts dt{font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:#84968d;font-weight:500;margin-bottom:7px}.investor-accounts .ia-facts dd{font-size:13px;overflow-wrap:anywhere;white-space:pre-line;margin:0;line-height:1.7}.investor-accounts .ia-doc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.investor-accounts .ia-document{border:1px solid #e1e9e3;border-radius:9px;padding:17px;display:flex;gap:14px;align-items:center;min-width:0}.investor-accounts .ia-document>div{min-width:0;flex:1}.investor-accounts .ia-document strong{font-size:12px}.investor-accounts .ia-document small{display:block;overflow-wrap:anywhere;color:#84958b;font-size:10px;margin-top:7px}.investor-accounts .ia-document>i{color:#147e6c;font-size:21px}.investor-accounts .ia-doc-empty{font-size:11px;color:#96a399}.investor-accounts .ia-file-names{font-size:10px;color:#647e6e;white-space:pre-line;overflow-wrap:anywhere;margin-top:8px}.investor-accounts .ia-empty{padding:35px!important;text-align:center;color:#87998f}.investor-accounts button:disabled{opacity:.65;cursor:wait}/* Dense, full-width directory rows keep the 25-record page easy to scan. */
+.ia-directory .ia-heading{margin-bottom:12px}
+.ia-directory .ia-toolbar{padding:12px 15px;margin-bottom:10px}
+.ia-directory .ia-search{gap:8px}
+.ia-directory .ia-search .form-control{height:36px}
+.ia-directory .ia-search .btn{padding:9px 13px}
+.ia-directory .ia-table-panel{margin-bottom:8px;border-radius:8px}
+.ia-directory .table{width:100%;min-width:0;table-layout:fixed;font-size:11px}
+.ia-directory .table .ia-col-number{width:5%}
+.ia-directory .table .ia-col-investor{width:21%}
+.ia-directory .table .ia-col-contact{width:19%}
+.ia-directory .table .ia-col-branch{width:13%}
+.ia-directory .table .ia-col-status{width:12%}
+.ia-directory .table .ia-col-actions{width:30%}
+.ia-directory .table>thead>tr>th{padding:8px 9px;font-size:9px;letter-spacing:.55px}
+.ia-directory .table>tbody>tr>td{padding:5px 9px;line-height:1.2;font-size:11px}
+.ia-directory .table>tbody>tr>td:first-child{color:#71857a;font-variant-numeric:tabular-nums}
+.ia-directory .ia-person{gap:8px;min-width:0}
+.ia-directory .ia-person-copy{display:block;min-width:0;overflow:hidden}
+.ia-directory .ia-person-copy strong,.ia-directory .ia-truncate{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ia-directory .ia-avatar{width:30px;height:30px;border-radius:8px;font-size:11px}
+.ia-directory .table small{margin-top:2px;font-size:9px;line-height:1.15}
+.ia-directory .ia-badge{padding:4px 8px;font-size:9px}
+.ia-directory .ia-actions{gap:4px;flex-wrap:nowrap}
+.ia-directory .ia-actions .btn{padding:6px 8px;font-size:10px;line-height:1.1;border-radius:5px;white-space:nowrap}
+.ia-directory .ia-pagination{padding:9px 15px;font-size:11px}
+.ia-directory .ia-page-size{color:#9aa99f}
+@media(max-height:900px) and (min-width:901px){
+    .ia-directory .ia-heading{margin-bottom:8px}
+    .ia-directory .ia-toolbar{padding:8px 12px;margin-bottom:7px}
+    .ia-directory .table>thead>tr>th{padding:6px 8px}
+    .ia-directory .table>tbody>tr>td{padding:3px 8px}
+    .ia-directory .ia-avatar{width:25px;height:25px}
+    .ia-directory .ia-pagination{padding:6px 12px}
+}
+@media(max-width:900px){.investor-accounts .ia-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.investor-accounts .ia-panel{padding:20px}.investor-accounts .ia-table-panel{padding:0}.investor-accounts .ia-doc-grid{grid-template-columns:1fr}}@media(max-width:600px){.investor-accounts .ia-heading{align-items:flex-start;flex-direction:column}.investor-accounts h1{font-size:22px}.investor-accounts .ia-grid{grid-template-columns:1fr}.investor-accounts .ia-facts{grid-template-columns:1fr 1fr;gap:20px 15px}.investor-accounts .ia-profile-head{align-items:flex-start;gap:16px}.investor-accounts .ia-profile-head .ia-avatar{height:75px;width:75px}.investor-accounts .ia-document{flex-wrap:wrap}.investor-accounts .ia-pagination{flex-wrap:wrap}.investor-accounts .ia-panel-head{align-items:flex-start;flex-wrap:wrap}}
+/* Investor setup wizard: quiet surfaces, thin borders and consistent controls. */
+.ia-wizard .content{max-width:1100px;margin:0 auto;padding:26px 30px 35px}.ia-wizard .ia-heading{margin:0 0 22px}.ia-wizard h1{font-size:23px;font-weight:600}.ia-wizard .ia-heading p{font-size:11px}.ia-wizard .ia-progress{border:1px solid #e2e9e5;border-radius:11px;background:#fff;padding:19px 23px;margin-bottom:19px;scroll-margin-top:65px}.ia-wizard .ia-progress-caption{display:flex;justify-content:space-between;color:#93a39a;font-size:10px;margin-bottom:10px}.ia-wizard #ia-step-count{color:#487764;font-weight:600}.ia-wizard .ia-progress-track{height:3px;border-radius:5px;background:#edf2ef;margin-bottom:20px;overflow:hidden}.ia-wizard #ia-progress-fill{display:block;width:25%;height:100%;background:#258a75;transition:width .2s ease}.ia-wizard .ia-stepper{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding:0;margin:0}.ia-wizard .ia-stepper button{display:flex;align-items:center;gap:10px;padding:0;border:0;background:transparent;text-align:left;width:100%;color:#8d9e95}.ia-wizard .ia-step-number{display:grid;place-items:center;width:31px;height:31px;flex:none;border-radius:9px;border:1px solid #e2e9e5;font-size:11px;background:#f9fbfa}.ia-wizard .ia-step-copy{display:flex;flex-direction:column;gap:4px;min-width:0}.ia-wizard .ia-step-copy strong{font-size:11px;font-weight:600;white-space:nowrap}.ia-wizard .ia-step-copy small{font-size:9px;font-weight:400;white-space:nowrap;color:#a0ada5}.ia-wizard .is-current .ia-step-number{background:#edf6f1;border-color:#b3d7c6;color:#14745e}.ia-wizard .is-current .ia-step-copy strong{color:#246750}.ia-wizard .is-complete .ia-step-number{background:#21836c;border-color:#21836c;color:#fff}.ia-wizard .ia-panel{box-shadow:none;border:1px solid #e2e9e5;border-radius:11px;padding:25px 27px;margin-bottom:18px}.ia-wizard .ia-panel-head{border-bottom:1px solid #edf2ee;padding-bottom:16px;margin-bottom:23px}.ia-wizard h2{font-size:15px;font-weight:600;outline:none}.ia-wizard .ia-panel-head p{font-size:11px}.ia-wizard .ia-grid{gap:19px 25px}.ia-wizard label{font-size:11px;font-weight:550;color:#5b7165;margin-bottom:8px}.ia-wizard .form-control{height:41px;border:1px solid #dfe7e1;background:#fdfefd;border-radius:7px;font-size:12px;padding:10px 12px;box-shadow:none}.ia-wizard .form-control:focus{border-color:#7cbaa0;box-shadow:0 0 0 2px #1f8a6b09;background:#fff}.ia-wizard textarea.form-control{height:70px}.ia-wizard input[type=file]{height:auto;font-size:10px;padding:9px}.ia-wizard input[type=file]::file-selector-button{border:1px solid #dce6df;background:#f2f7f4;color:#4f7562;padding:6px 10px;border-radius:5px;margin-right:10px;font-size:10px;cursor:pointer}.ia-wizard .ia-doc-upload{background:#fcfefd;border:1px solid #e2eae4;border-radius:8px;padding:17px}.ia-wizard .ia-doc-upload label{margin-bottom:11px;font-weight:600}.ia-wizard .ia-doc-upload input{background:#fff}.ia-wizard .ia-hint{font-size:10px;color:#93a299}.ia-wizard .ia-badge{font-size:9px;padding:5px 9px;font-weight:500;background:#f0f7f3;color:#63917b}.ia-wizard .ia-wizard-footer{padding:0 0 10px;justify-content:space-between}.ia-wizard .ia-step-actions{display:flex;align-items:center;gap:10px}.ia-wizard .ia-cancel{font-size:11px;color:#8b9d91;padding:10px 0}.ia-wizard .btn{font-size:11px;padding:10px 17px;border-radius:7px}.ia-wizard .btn-default{border:1px solid #dfe7e2;background:#fff;color:#647f6d}.ia-wizard [hidden]{display:none!important}.ia-wizard .ia-stepper button:focus-visible{outline:2px solid #74b79c;outline-offset:5px;border-radius:5px}
+@media(max-width:800px){.ia-wizard .content{padding:22px 18px}.ia-wizard .ia-progress{padding:16px}.ia-wizard .ia-stepper{gap:8px}.ia-wizard .ia-step-copy small{display:none}.ia-wizard .ia-step-copy strong{font-size:10px}.ia-wizard .ia-stepper button{gap:7px}.ia-wizard .ia-step-number{width:27px;height:27px}.ia-wizard .ia-panel{padding:21px}.ia-wizard .ia-grid{gap:18px}}
+@media(max-width:500px){.ia-wizard .ia-stepper{grid-template-columns:repeat(5,minmax(0,1fr))}.ia-wizard .ia-stepper button{flex-direction:column;align-items:center;text-align:center;gap:7px}.ia-wizard .ia-step-copy strong{font-size:8px;white-space:normal;line-height:1.4}.ia-wizard .ia-progress-caption{font-size:9px}.ia-wizard .ia-grid{grid-template-columns:1fr}.ia-wizard .ia-step-actions{gap:7px;flex-wrap:wrap;justify-content:flex-end}.ia-wizard .btn{padding:10px 13px}.ia-wizard .ia-panel-head{align-items:flex-start}.ia-wizard .ia-heading h1{font-size:22px}.ia-wizard .ia-panel{padding:19px}}
+@media(prefers-reduced-motion:reduce){.ia-wizard #ia-progress-fill{transition:none}}
+
+/* Use the full admin workspace and keep field outlines clearly visible. */
+.investor-accounts.ia-wizard>.content{max-width:none;width:100%;margin:0;padding:24px 28px 32px;min-height:calc(100vh - 110px)}
+.ia-wizard .ia-progress,.ia-wizard .ia-panel{border:1px solid #b8cbbf;background:#fff}
+.ia-wizard .ia-panel-head{border-bottom:1px solid #c8d7cd}
+.ia-wizard .form-control{border:1px solid #adC3b6;background:#fff;box-shadow:0 1px 2px #183e2c04}
+.ia-wizard .form-control:hover{border-color:#8eae9b}
+.ia-wizard .form-control:focus{border-color:#368a66;box-shadow:0 0 0 2px #368a6614}
+.ia-wizard .ia-doc-upload{border:1px solid #b7cdbf;background:#fafdFB}
+.ia-wizard .ia-step-number{border-color:#b8ccbf;background:#f8fbf9}
+.ia-wizard .is-visited .ia-step-number{border-color:#88b59b;background:#f0f7f3;color:#4f8164}
+.ia-wizard input[type=file]{display:block!important;visibility:visible!important;opacity:1!important;position:static!important;width:100%;max-width:100%}
+@media(max-width:800px){.investor-accounts.ia-wizard>.content{padding:20px 16px 28px}}
+
+.investor-accounts .ia-delete-button{border:1px solid #dfbabe;background:#fff;color:#af4750}.investor-accounts .ia-delete-button:hover{background:#fff2f3;border-color:#c98d94}
+
+.ia-wizard .ia-branch-picker{border:1px solid #b8cbbf;border-radius:8px;padding:15px 18px;margin:0}.ia-wizard .ia-branch-picker legend{font-size:11px;width:auto;border:0;padding:0 7px;margin:0;color:#5b7165;font-weight:550}.ia-wizard .ia-branch-options{display:flex;flex-wrap:wrap;gap:10px 22px}.ia-wizard .ia-branch-choice{display:flex;align-items:center;gap:8px;margin:0;cursor:pointer;min-height:30px}.ia-wizard .ia-branch-choice input{margin:0;accent-color:#087f75}.ia-directory .ia-search{max-width:none}.ia-directory #directory-branch{max-width:180px}.ia-directory .ia-search-state{font-size:10px;color:#6a8475}.ia-directory #investor-directory-results[aria-busy=true]{opacity:.65}.ia-directory .ia-search-error{color:#b64e55}@media(max-width:500px){.ia-wizard .ia-step-copy strong{font-size:8px}.ia-wizard .ia-stepper{gap:5px}.ia-wizard .ia-step-number{height:25px;width:25px}.ia-directory #directory-branch{max-width:100%}}
+
+/* Bootstrap 3 / AdminLTE 2 investor forms and profile panels. */
+.investor-accounts .ia-panel{border-radius:3px;border-top:3px solid #3c8dbc;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.investor-accounts .form-control,.investor-accounts .btn{border-radius:0}
+.investor-accounts .btn-success{background:#00a65a;border-color:#008d4c}
+.investor-accounts .ia-document-heading{font-size:16px;margin:0 0 15px}
+.investor-accounts .col-sm-6 .ia-document{margin-bottom:12px}
+
+/* AdminLTE 2 directory: standard boxes, controls and striped table. */
+.investor-accounts.ia-directory{color:#333}
+.ia-directory .ia-heading h1{font-size:24px;font-weight:400;letter-spacing:0}
+.ia-directory .ia-heading p,.ia-directory .table small{color:#777}
+.ia-directory .ia-panel{border:0;border-top:3px solid #3c8dbc;border-radius:3px;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.ia-directory .ia-search .form-control{height:34px;border:1px solid #aab7c4;border-radius:0}
+.ia-directory .ia-search .form-control:focus{border-color:#3c8dbc}
+.ia-directory .btn{border-radius:3px;padding:6px 12px;font-size:12px;font-weight:400}
+.ia-directory .ia-search .btn{padding:6px 12px}
+.ia-directory .btn-success{background:#00a65a;border-color:#008d4c}
+.ia-directory .btn-danger{background:#dd4b39;border-color:#d73925}
+.investor-accounts.ia-directory .table>thead>tr>th{background:#f5f5f5!important;color:#444!important;border-bottom:2px solid #ddd;padding:12px;font-size:12px;text-transform:none;letter-spacing:0}
+.ia-directory .table>tbody>tr>td{border-color:#eee;padding:12px;font-size:12px}
+.ia-directory .table tbody tr:nth-child(even){background:#f9f9f9}
+.ia-directory .table tbody tr:hover{background:#f5f5f5}
+.ia-directory .ia-person strong{color:#3c8dbc}
+.ia-directory .ia-avatar{border-radius:50%;background:#d9edf7;color:#31708f}
+.ia-directory .ia-badge{border-radius:3px;background:#00a65a;color:#fff;padding:4px 7px;font-size:11px}
+.ia-directory .ia-inactive{background:#dd4b39;color:#fff}
+.ia-directory #directory-total{background:#3c8dbc}
+.ia-directory .ia-pagination{padding:12px 15px;border-top:1px solid #eee;color:#666}
+.ia-directory .ia-search-state{font-size:12px;color:#666}
+.ia-directory .ia-search-error{color:#dd4b39}

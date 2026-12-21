@@ -1,0 +1,27 @@
+/* Match the homepage palette while preserving the original About content. */
+#medimine-about-theme {
+  --skyblue-light: var(--mm-light, #eef5f2);
+  --skyblue-medium: var(--mm-teal, #0a7371);
+  --skyblue-dark: var(--mm-deep, #0b4d50);
+  --skyblue-accent: var(--mm-teal, #0a7371);
+  --text-dark: var(--mm-ink, #173b43);
+  --text-light: var(--mm-muted, #5d7074);
+  --gray-light: var(--mm-paper, #fbfcfa);
+  background-color: var(--gray-light);
+  color: var(--text-dark);
+}
+#medimine-about-theme .about-header {
+  background: linear-gradient(135deg, var(--mm-deep), var(--mm-teal));
+}
+#medimine-about-theme .section-title::after {
+  background-color: var(--mm-lime, #ddebaf);
+}
+#medimine-about-theme .vision-mission-container,
+#medimine-about-theme .value-card:hover {
+  box-shadow: 0 10px 30px rgba(11, 77, 80, .1);
+}
+#medimine-about-theme .vision-box:hover,
+#medimine-about-theme .mission-box:hover,
+#medimine-about-theme .team-card:hover {
+  box-shadow: 0 15px 30px rgba(11, 77, 80, .15);
+}

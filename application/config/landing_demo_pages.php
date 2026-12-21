@@ -1,0 +1,23 @@
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+// Edit individual demo content here without changing database content.
+$config['landing_demo_pages'] = array(
+    'medimine-gp-treatment-based-diagnostic-centre' => array('title' => 'Medimine GP Treatment Based Diagnostic Centre', 'group' => 'Solutions', 'intro' => 'Learn more about Medimine GP Treatment Based Diagnostic Centre.', 'content' => 'Detailed information will be published here soon.'),
+    'medimine-gp-health-point' => array('title' => 'Medimine GP Health Point', 'group' => 'Solutions', 'intro' => 'Learn more about Medimine GP Health Point.', 'content' => 'Detailed information will be published here soon.'),
+    'medimine-mini-hospital' => array('title' => 'Medimine Mini Hospital', 'group' => 'Solutions', 'intro' => 'Learn more about Medimine Mini Hospital.', 'content' => 'Detailed information will be published here soon.'),
+    'medimine-emergency-specialized-hospital' => array('title' => 'Medimine Emergency Specialized Hospital', 'group' => 'Solutions', 'intro' => 'Learn more about Medimine Emergency Specialized Hospital.', 'content' => 'Detailed information will be published here soon.'),
+    'medimine-health-system-mhs' => array('title' => 'Medimine Health System (MHS)', 'group' => 'Solutions', 'intro' => 'Learn more about Medimine Health System (MHS).', 'content' => 'Detailed information will be published here soon.'),
+    'health-asset-ownership-hao' => array('title' => 'Health Asset Ownership (HAO)', 'group' => 'Solutions', 'intro' => 'Learn more about Health Asset Ownership (HAO).', 'content' => 'Detailed information will be published here soon.'),
+    'patient-profile-consultancy' => array('title' => 'Patient Profile Consultancy', 'group' => 'Services', 'intro' => 'Learn more about Patient Profile Consultancy.', 'content' => 'Detailed information will be published here soon.'),
+    'telemedicine' => array('title' => 'Telemedicine', 'group' => 'Services', 'intro' => 'Learn more about Telemedicine.', 'content' => 'Detailed information will be published here soon.'),
+    'health-system-development' => array('title' => 'Health System Development', 'group' => 'Services', 'intro' => 'Learn more about Health System Development.', 'content' => 'Detailed information will be published here soon.'),
+    'health-business-consultancy' => array('title' => 'Health Business Consultancy', 'group' => 'Services', 'intro' => 'Learn more about Health Business Consultancy.', 'content' => 'Detailed information will be published here soon.'),
+    'applied-professional-training-hidp' => array('title' => 'Applied Professional Training - HIDP', 'group' => 'Services', 'intro' => 'Learn more about Applied Professional Training - HIDP.', 'content' => 'Detailed information will be published here soon.'),
+    'advance-health-deposit-program' => array('title' => 'Advance Health Deposit Program', 'group' => 'Programs', 'intro' => 'Learn more about Advance Health Deposit Program.', 'content' => 'Detailed information will be published here soon.'),
+    'monthly-dps-program' => array('title' => 'Monthly DPS Program', 'group' => 'Programs', 'intro' => 'Learn more about Monthly DPS Program.', 'content' => 'Detailed information will be published here soon.'),
+    'social-responsibility-payment-program' => array('title' => 'Social Responsibility Payment Program', 'group' => 'Programs', 'intro' => 'Learn more about Social Responsibility Payment Program.', 'content' => 'Detailed information will be published here soon.'),
+    'short-term-investment-program' => array('title' => 'Short Term Investment Program', 'group' => 'Programs', 'intro' => 'Learn more about Short Term Investment Program.', 'content' => 'Detailed information will be published here soon.'),
+    'school-healthcare-incentive-program-ship' => array('title' => 'School Healthcare Incentive Program (SHIP)', 'group' => 'Programs', 'intro' => 'Learn more about School Healthcare Incentive Program (SHIP).', 'content' => 'Detailed information will be published here soon.'),
+    'six-month-health-check-up-package-management-program' => array('title' => 'Six Month Health Check-up Package Management Program', 'group' => 'Programs', 'intro' => 'Learn more about Six Month Health Check-up Package Management Program.', 'content' => 'Detailed information will be published here soon.'),
+    'one-year-health-check-up-package-management-program' => array('title' => 'One Year Health Check-up Package Management Program', 'group' => 'Programs', 'intro' => 'Learn more about One Year Health Check-up Package Management Program.', 'content' => 'Detailed information will be published here soon.'),
+);

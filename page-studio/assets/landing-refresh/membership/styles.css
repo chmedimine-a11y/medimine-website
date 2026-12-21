@@ -1,0 +1,77 @@
+.membership { background: #faf6ed; color: #132f28; }
+.membership-main {
+  width: min(70rem, calc(100% - 2rem));
+  margin-inline: auto;
+  padding-block: clamp(1rem, 3vw, 2rem);
+}
+.membership-main :is(h1, h2, h3) { margin: 0; line-height: 1.1; }
+.membership-main h1 { font-size: clamp(2.3rem, 5.4vw, 4.4rem); }
+.membership-main h2 { font-size: clamp(1.55rem, 3.3vw, 2.65rem); text-wrap: balance; }
+.membership-main h3 { font-size: clamp(1.15rem, 2vw, 1.5rem); }
+.membership-main p { margin: .5rem 0 0; }
+.membership-main img { display: block; max-width: 100%; height: auto; border-radius: 1rem; }
+.membership-main .button {
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+  min-height: 44px;
+  border-radius: 999px;
+  background: #0c593c;
+  color: #fff;
+}
+.member-hero, .member-support { display: grid; align-items: center; gap: clamp(1rem, 3vw, 2rem); }
+.member-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 544px); }
+.member-hero h2 { margin-top: .65rem; }
+.member-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
+.membership-main .member-secondary { background: #faf6ed; color: #0c593c; border: 1px solid; }
+.membership-main .member-note { margin-top: .7rem; font-size: .92rem; font-style: italic; }
+.member-section { margin-top: clamp(1.35rem, 3vw, 2.4rem); scroll-margin-top: 1rem; }
+#membership-tiers > h2, .member-join > h2, .member-process > h2 { text-align: center; }
+.member-tier-grid, .member-join-grid, .member-support-grid {
+  display: grid;
+  gap: .85rem;
+  margin-top: .85rem;
+}
+.member-tier-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.member-tier {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e4d9c2;
+  border-radius: 1rem;
+  background: #fbf5e8;
+}
+.member-tier-heading { padding: .85rem 1rem; background: #084b42; color: #fff7e6; }
+.member-tier-heading h3 { color: inherit; text-transform: uppercase; }
+.member-tier-heading p { margin-top: .25rem; font-style: italic; }
+.member-priority .member-tier-heading { background: #88612e; }
+.member-privilege .member-tier-heading { background: #426c4d; }
+.member-tier ul { margin: .9rem .9rem .95rem; padding: 0; list-style: none; }
+.member-tier li { display: flex; align-items: flex-start; gap: .5rem; margin-bottom: .4rem; }
+.member-tier li::before { content: "✓"; color: #504016; background: #efdcaa; border-radius: 50%; min-width: 1.35rem; text-align: center; }
+.member-tier-link { display: block; border: 1px solid #446e56; border-radius: 999px; text-align: center; margin: auto .9rem .9rem; padding: .5rem; font-weight: 750; }
+.member-validity { padding: .5rem 1rem; text-align: center; background: #f2e6cd; border-radius: 1rem; font-style: italic; }
+.member-support { grid-template-columns: minmax(0, 327px) minmax(0, 1fr); }
+.member-support-grid, .member-join-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.member-support-grid { padding: 0; list-style: none; }
+.member-support-grid li { border-radius: .75rem; padding: .7rem .85rem; background: #edf0dc; }
+.member-join { background: #08463c; color: #fff; padding: clamp(1rem, 3vw, 1.8rem); border-radius: 1rem; }
+.member-join :is(h2, h3, a) { color: inherit; }
+.member-join h3 { text-wrap: balance; }
+.member-join a { display: inline-block; margin-top: .25rem; }
+.member-process { text-align: center; }
+.member-process ol { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 2.25rem; padding-inline: 1.5rem; }
+.member-process li::marker { color: #89652a; font-weight: 800; }
+.member-care { background: #e7ecd6; padding: 1rem; border-radius: 1rem; }
+.member-enquiry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr); align-items: center; gap: 1rem; }
+@media (max-width: 850px) {
+  .member-hero { grid-template-columns: minmax(0, 1fr); }
+  .member-hero img { justify-self: center; }
+}
+@media (max-width: 650px) {
+  .member-tier-grid, .member-join-grid, .member-support, .member-enquiry { grid-template-columns: minmax(0, 1fr); }
+  .member-support img { justify-self: center; }
+}
+@media (max-width: 370px) {
+  .member-support-grid { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,72 @@
+# Local environment and secrets
+application/config/database.php
+application/config/license.php
+application/config/mailsms.php
+application/config/memcached.php
+
+# Runtime files
+application/cache/*
+!application/cache/index.html
+application/logs/*
+!application/logs/index.html
+temp/*
+backup/*
+
+# User uploads and generated assets
+uploads/*
+students/*
+
+# Large/source archives and backups
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.sql
+*.bak
+*.backup
+!database/
+!database/migrations/
+!database/migrations/*.sql
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependency/runtime noise
+node_modules/
+composer.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Added for GitHub deploy (Dec 2026)
+staging_hr/
+application/third_party/
+*.log
+*.mp4
+*.mov
+*.psd
+
+# Files that contain the database password (kept off GitHub)
+/application/views/admin/abill/index.php
+/application/views/admin/abill/paid_amount.php
+/application/views/admin/dashboard.php
+/application/views/admin/report/feedback.php
+/application/views/ship/dashboard.php
+/application/views/ship/edit_patient.php
+/application/views/ship/generate_idcard.php
+/application/views/ship/view_patient.php
+/migrate_billing_schema.php
+
+# Service keys and files with API keys (kept off GitHub)
+application/config/*firebase-adminsdk*.json
+*.pem
+*.key
+/application/libraries/Langconvert.php
+/application/config/medimine-task-management-alert-firebase-adminsdk-fbsvc-c1089b70e1.json

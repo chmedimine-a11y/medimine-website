@@ -1,0 +1,123 @@
+.medimine-header {
+  background: #f9f6ed;
+  color: #14263e;
+  border-block: 1px solid #deddd7;
+  font: 700 .875rem/1.4 system-ui, sans-serif;
+}
+
+.medimine-header .medimine-header-inner {
+  box-sizing: border-box;
+  width: min(1080px, 93%);
+  margin-inline: max(3.5%, calc((100% - 1190px) / 2)) auto;
+  min-height: 126px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.medimine-header .medimine-header-brand { display: block; width: 124px; flex: none; }
+.medimine-header .medimine-header-brand img { display: block; width: 100%; height: auto; }
+.medimine-header .medimine-header-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(.75rem, 2vw, 1.55rem);
+  flex-wrap: wrap;
+}
+.medimine-header .medimine-header-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.medimine-header .medimine-header-nav a:hover,
+.medimine-header .medimine-header-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: .25em; }
+.medimine-header .medimine-header-nav .medimine-header-contact {
+  padding: 0 1rem;
+  border-radius: 999px;
+  background: #226b35;
+  color: #fff;
+}
+.medimine-header .medimine-header-nav .medimine-header-contact:hover { background: #184e27; }
+.medimine-header .medimine-header-toggle {
+  display: none;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  padding: .4rem .8rem;
+  border: 1px solid #9bb29d;
+  border-radius: .55rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.medimine-header .medimine-header-icon {
+  width: 1.05rem;
+  height: .75rem;
+  border-block: 2px solid currentColor;
+  background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+}
+.medimine-header a:focus-visible,
+.medimine-header button:focus-visible { outline: 2px solid #226b35; outline-offset: 3px; }
+.medimine-header-utilities {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .75rem 1rem;
+  padding: .35rem 3.5%;
+}
+.medimine-header-utilities details { position: relative; }
+.medimine-header-utilities summary { cursor: pointer; padding: .35rem; }
+.medimine-header-utilities .mm-dropdown-panel {
+  position: absolute;
+  z-index: 5;
+  inset-inline: auto 0;
+  min-width: 10rem;
+  padding: .5rem;
+  background: #f9f6ed;
+  border: 1px solid #deddd7;
+}
+.medimine-header-utilities .mm-dropdown-panel a { display: block; padding: .35rem; }
+
+.medimine-footer {
+  border-top: 1px solid #deddd7;
+  background: #f9f6ed;
+  color: #14263e;
+  font: 400 .875rem/1.5 system-ui, sans-serif;
+}
+.medimine-footer .medimine-footer-inner { width: min(1080px, 93%); margin-inline: auto; padding-block: .8rem 1rem; }
+.medimine-footer .medimine-footer-row,
+.medimine-footer .medimine-footer-nav { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1.25rem; }
+.medimine-footer .medimine-footer-brand { width: 74px; flex: none; }
+.medimine-footer .medimine-footer-brand img { display: block; width: 100%; height: auto; }
+.medimine-footer a { color: inherit; text-decoration: none; }
+.medimine-footer a:hover { text-decoration: underline; }
+.medimine-footer a:focus-visible { outline: 2px solid #226b35; outline-offset: 3px; }
+.medimine-footer .medimine-footer-domain { font-weight: 750; }
+.medimine-footer .medimine-footer-row > .medimine-footer-nav { margin-inline-start: auto; }
+.medimine-footer .medimine-footer-meta { border-top: 1px solid #deddd7; margin-top: .6rem; padding-top: .6rem; font-size: .8125rem; }
+.medimine-footer .medimine-footer-meta p { margin: 0; flex: 1 1 18rem; }
+
+@media (max-width: 820px) {
+  .medimine-header .medimine-header-inner { flex-wrap: wrap; min-height: 0; padding-block: .45rem; gap: .35rem 1rem; }
+  .medimine-header .medimine-header-brand { width: 92px; }
+  .medimine-header .medimine-header-toggle:not([hidden]) { display: inline-flex; }
+  .medimine-header .medimine-header-nav {
+    flex: 0 0 100%;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    border-top: 1px solid #deddd7;
+    padding-block: .25rem .5rem;
+  }
+  .medimine-header .medimine-header-toggle[aria-expanded="false"]:not([hidden]) + .medimine-header-nav { display: none; }
+  .medimine-header .medimine-header-nav a { padding-inline: .65rem; }
+  .medimine-header .medimine-header-nav .medimine-header-contact { align-self: flex-start; margin-top: .25rem; }
+  .medimine-footer .medimine-footer-row > .medimine-footer-nav { width: 100%; margin-inline-start: 0; }
+  .medimine-footer .medimine-footer-nav a { display: inline-flex; align-items: center; min-height: 36px; }
+}

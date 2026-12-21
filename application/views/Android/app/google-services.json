@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778180707612",
+    "project_id": "medimine-task-management-alert",
+    "storage_bucket": "medimine-task-management-alert.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778180707612:android:b1c5f363e501ac1cc4e6d9",
+        "android_client_info": {
+          "package_name": "bd.com.medimine.tasks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbGpQk3LnJDhVDllvtKEbqIrXdioA37V4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
