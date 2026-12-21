@@ -59,10 +59,10 @@
   text-align: left;
   justify-content: center;
   margin-top: .85rem;
-  background: var(--detail-green);
+  background: #002c66;
   color: white;
 }
-.detail-main .button:hover { background: #003d32; }
+.detail-main .button:hover { background: #001e44; }
 .detail-main .detail-pill {
   width: fit-content;
   background: var(--detail-soft);

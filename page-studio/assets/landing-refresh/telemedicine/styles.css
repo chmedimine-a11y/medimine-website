@@ -6,8 +6,8 @@
 .tele-hero > img { max-width: 564px; }
 .tele-hero h1 { color: #073d3a; font-size: clamp(2.25rem, 4.35vw, 3.65rem); }
 .tele-hero p:not(.eyebrow) { margin-top: .65rem; max-width: 45ch; }
-.tele-main .button { background: var(--tele-green); }
-.tele-main .button:hover { background: #063932; }
+.tele-main .button { background: #002352; }
+.tele-main .button:hover { background: #001f46; }
 .tele-caption, .tele-main figcaption { font-size: .9rem; font-style: italic; }
 .tele-main figcaption { margin-top: .35rem; text-align: center; }
 .tele-section { margin-top: clamp(1.25rem, 2.4vw, 1.85rem); }

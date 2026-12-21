@@ -24,8 +24,8 @@
 .profile-main img { width: 100%; height: auto; display: block; }
 .profile-hero > img,
 .profile-pack > img { border-radius: 1rem; }
-.profile-main .button { background: var(--profile-green); color: #fff; white-space: normal; }
-.profile-main .button.secondary { background: transparent; color: var(--profile-green); }
+.profile-main .button { background: #002352; color: #fff; white-space: normal; }
+.profile-main .button.secondary { background: transparent; color: #002352; }
 .profile-main .button:focus-visible { outline: 3px solid #b5801b; outline-offset: 3px; }
 
 .profile-section { margin-top: clamp(1.4rem, 3vw, 2.5rem); }

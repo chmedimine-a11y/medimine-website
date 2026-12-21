@@ -104,11 +104,11 @@ body.hao-register {
 }
 .hao-register .auth button.button {
   min-height: 2.9rem;
-  background: #07513b;
-  border-color: #07513b;
+  background: #002b63;
+  border-color: #002b63;
   color: #fff;
 }
-.hao-register .auth button.button:hover { background: #063f31; }
+.hao-register .auth button.button:hover { background: #00214d; }
 .hao-register .auth input[type=checkbox] { accent-color: #07513b; }
 .hao-register :focus-visible { outline: 3px solid #0a654d; outline-offset: 3px; }
 @media (max-width: 740px) {
