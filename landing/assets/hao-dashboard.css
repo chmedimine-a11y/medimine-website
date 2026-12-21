@@ -35,7 +35,7 @@
 .hao-dashboard .hao-plan-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}
 .hao-dashboard .hao-plan-list a{display:flex;height:100%;align-items:center;justify-content:space-between;gap:.6rem;min-height:3.2rem;padding:.65rem .8rem;border:1px solid var(--dash-border);border-radius:.55rem;background:#f6faf9;color:#17483d;text-decoration:none;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
 .hao-dashboard .hao-plan-list a:hover{border-color:#488b78;background:#eaf6f2}
-.hao-dashboard a:focus-visible,.hao-dashboard button:focus-visible{outline:3px solid #197461;outline-offset:3px}
+.hao-dashboard a:focus-visible,.hao-dashboard button:focus-visible{outline:3px solid #0f468f;outline-offset:3px}
 .hao-account a:focus-visible,.hao-account button:focus-visible{outline-color:#b2e8db}
 @media(max-width:760px){.hao-account{flex-direction:column;align-items:flex-start}.hao-account-actions{flex-shrink:1}.hao-dashboard .hao-plan-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.hao-dashboard{gap:.85rem}.hao-dashboard-summary{gap:.4rem}.hao-dashboard-summary>div{padding:.65rem .5rem}.hao-dashboard-summary dt{font-size:.77rem}.hao-dashboard-summary dd{font-size:1.4rem}.hao-dashboard a.hao-application-row{grid-template-columns:minmax(0,1fr) auto;gap:.45rem}.hao-application-identity{grid-column:1/-1}.hao-application-open{text-align:right}.hao-dashboard .hao-plan-list{grid-template-columns:1fr}}
@@ -57,7 +57,7 @@
 .hao-profile-grid>div{min-width:0}
 .hao-profile-grid label{display:grid;gap:.35rem;font-weight:650;min-width:0;color:var(--dash-ink)}
 .hao-profile-form input:not([type=checkbox]){min-width:0;width:100%;margin:0;font:inherit;font-weight:400;border:1px solid #a9c0c4;border-radius:.55rem;padding:.65rem;color:#17323e;background:#fff;min-height:44px}
-.hao-profile-form input::file-selector-button{margin-right:.65rem;border:0;border-radius:.35rem;padding:.45rem .6rem;background:#e0f0eb;color:#17483d;font:inherit;font-size:.9rem;font-weight:650;cursor:pointer}
+.hao-profile-form input::file-selector-button{margin-right:.65rem;border:0;border-radius:.35rem;padding:.45rem .6rem;background:#e0f0eb;color:#123059;font:inherit;font-size:.9rem;font-weight:650;cursor:pointer}
 .hao-profile-form .hao-profile-checkbox{display:flex;align-items:center;gap:.35rem;margin:.5rem 0 0;font-size:.9rem;font-weight:500}
 .hao-profile-form .hao-profile-checkbox input{width:auto;margin:0 .15rem 0 0;accent-color:#08604f}
 .hao-profile-download{display:inline-block;margin-top:.65rem;color:#08604f}

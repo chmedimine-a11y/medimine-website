@@ -16,14 +16,14 @@
   align-items: center;
   min-height: 44px;
   border-radius: 999px;
-  background: #0c593c;
+  background: #03316e;
   color: #fff;
 }
 .member-hero, .member-support { display: grid; align-items: center; gap: clamp(1rem, 3vw, 2rem); }
 .member-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 544px); }
 .member-hero h2 { margin-top: .65rem; }
 .member-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
-.membership-main .member-secondary { background: #ecf5fb; color: #0c593c; border: 1px solid; }
+.membership-main .member-secondary { background: #ecf5fb; color: #03316e; border: 1px solid; }
 .membership-main .member-note { margin-top: .7rem; font-size: .92rem; font-style: italic; }
 .member-section { margin-top: clamp(1.35rem, 3vw, 2.4rem); scroll-margin-top: 1rem; }
 #membership-tiers > h2, .member-join > h2, .member-process > h2 { text-align: center; }
@@ -49,7 +49,7 @@
 .member-tier ul { margin: .9rem .9rem .95rem; padding: 0; list-style: none; }
 .member-tier li { display: flex; align-items: flex-start; gap: .5rem; margin-bottom: .4rem; }
 .member-tier li::before { content: "✓"; color: #504016; background: #efdcaa; border-radius: 50%; min-width: 1.35rem; text-align: center; }
-.member-tier-link { display: block; border: 1px solid #446e56; border-radius: 999px; text-align: center; margin: auto .9rem .9rem; padding: .5rem; font-weight: 750; }
+.member-tier-link { display: block; border: 1px solid #405f88; border-radius: 999px; text-align: center; margin: auto .9rem .9rem; padding: .5rem; font-weight: 750; }
 .member-validity { padding: .5rem 1rem; text-align: center; background: #cbe4f4; border-radius: 1rem; font-style: italic; }
 .member-support { grid-template-columns: minmax(0, 327px) minmax(0, 1fr); }
 .member-support-grid, .member-join-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

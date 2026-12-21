@@ -20,7 +20,7 @@ $login_logo=!empty($logoresult['image'])?'uploads/hospital_content/logo/'.$logor
 .mm-site .login-error{color:#7b1c1c}
 .mm-site .login-footer{border-top:1px solid var(--mm-line);color:var(--mm-muted)}
 @media(max-width:760px){.mm-site .login-main{margin-top:25px;margin-bottom:35px}}
-</style><link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261206c"></head><body class="mm-site"><a class="mm-skip" href="#main">Skip to content</a>
+</style><link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261221blue"></head><body class="mm-site"><a class="mm-skip" href="#main">Skip to content</a>
 <header class="medimine-header">
   <div class="medimine-header-inner">
     <a class="medimine-header-brand" href="/" aria-label="Medimine home">

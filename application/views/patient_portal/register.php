@@ -24,7 +24,7 @@ footer{text-align:center;padding:20px;color:#607782;font-size:12px}a:focus-visib
 @media(max-width:760px){main{display:block;margin:28px auto}.intro{margin-bottom:26px}.intro ul{display:none}h1{margin-bottom:12px}.help{margin-top:16px;padding-top:12px}.card{padding:24px}.grid{gap:16px}}
 @media(max-width:420px){.grid{grid-template-columns:1fr}.full{grid-column:auto}.card{padding:20px}header{padding:16px 20px}.brand{font-size:21px}}
 </style>
-<link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261206c"><script defer src="/page-studio/assets/landing-refresh/site-header.js?v=1"></script>
+<link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261221blue"><script defer src="/page-studio/assets/landing-refresh/site-header.js?v=1"></script>
 </head>
 <body>
 <header class="medimine-header">

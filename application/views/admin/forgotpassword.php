@@ -74,7 +74,7 @@
             .text-danger {font-size: 13px;}
             .text-danger p {margin-bottom: 0;margin-top: 10px;}
         </style>
-    <link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261206c"><script defer src="/page-studio/assets/landing-refresh/site-header.js?v=1"></script>
+    <link rel="stylesheet" href="/assets/medimine-buttons-20261031.css"><link rel="stylesheet" href="/page-studio/assets/landing-refresh/site-header-legacy.css?v=20261221blue"><script defer src="/page-studio/assets/landing-refresh/site-header.js?v=1"></script>
 </head>
     <body>
 <header class="medimine-header">

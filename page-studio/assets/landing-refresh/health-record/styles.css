@@ -5,7 +5,7 @@
 .record-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 553px); }
 .record-hero h1 { color: #073d3a; font-size: clamp(2.2rem, 4.1vw, 3.55rem); }
 .record-hero p:not(.eyebrow) { margin-top: .65rem; max-width: 45ch; }
-.record-main .button { background: var(--record-green); }
+.record-main .button { background: #002352; }
 .record-section { margin-top: clamp(1.25rem, 2.6vw, 2rem); }
 .record-section h2 { font-size: clamp(1.65rem, 3vw, 2.45rem); margin-bottom: .65rem; }
 .record-section h3 { font: 750 1rem/1.23 system-ui, sans-serif; letter-spacing: -.015em; text-wrap: initial; }
