@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.MedimineAdmin" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/deep</item>
+        <item name="colorPrimaryDark">@color/deep</item>
+        <item name="colorAccent">@color/blue</item>
+        <item name="android:windowBackground">@color/sky</item>
+        <item name="android:statusBarColor">@color/deep</item>
+        <item name="android:navigationBarColor">@color/deep</item>
+    </style>
+</resources>
