@@ -39,6 +39,9 @@
                                                             <?php }
                                                             ?>
                                                 </select>
+                                                <?php if (!empty($extra_roles)) { ?>
+                                                    <small class="text-muted">Also: <?php echo html_escape(implode(', ', $extra_roles)); ?> (kept when you save)</small>
+                                                <?php } ?>
                                                 <span class="text-danger"><?php echo form_error('role'); ?></span>
                                             </div>
                                         </div>

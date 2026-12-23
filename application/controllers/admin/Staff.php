@@ -748,6 +748,7 @@ class Staff extends Admin_Controller
         $data['title']             = $this->lang->line('edit_staff');
         $staff                     = $this->staff_model->get($id);
         $data['staff']             = $staff;
+        $data['extra_roles']       = array_slice(array_column($this->staffroles_model->getStaffRoles($id), 'name'), 1);
         $data['hr_profile']        = $this->getHrProfile($id);
         $data['hr_categories']     = $this->hrCategoryOptions();
         $specialist_list           = explode(",", $staff['specialist']);
