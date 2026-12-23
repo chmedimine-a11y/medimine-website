@@ -14,7 +14,7 @@
     for(const [name,value]of Object.entries({credential:response.credential,google_nonce:box.dataset.nonce,hao_csrf:box.dataset.csrf,link_password:password?.value||''})){const input=document.createElement('input');input.type='hidden';input.name=name;input.value=value;form.appendChild(input)}
     document.body.appendChild(form);form.submit();
    }});
-   target.replaceChildren();google.accounts.id.renderButton(target,{type:'standard',theme:'outline',size:'large',text:box.dataset.intent==='signup'?'signup_with':'signin_with',shape:'rectangular',width:Math.min(240,Math.max(200,box.clientWidth)),locale:box.dataset.lang});status.textContent='';
+   target.replaceChildren();google.accounts.id.renderButton(target,{type:'standard',theme:'outline',size:'large',text:box.dataset.intent==='signup'?'signup_with':'signin_with',shape:'rectangular',width:document.body.classList.contains('hao-login')?Math.min(360,Math.max(200,target.clientWidth-24)):Math.min(240,Math.max(200,box.clientWidth)),locale:box.dataset.lang});status.textContent='';
   }catch{script.onerror()}
  };
  document.head.appendChild(script);
