@@ -73,14 +73,14 @@ html body.hao-login .hl-more .hl-key.hl-key{min-height:52px;padding:10px!importa
 .plinth-l{fill:#8fb0dd}.plinth-r{fill:#6d93c8}.frame{fill:#0d47a8}
 .win{fill:#7fabe6;transition:fill .5s}.win-r{fill:#5c8bcd}.door{fill:#a9c9f2;transition:fill .5s}
 .gold-t{fill:#ffe08a}.gold-l{fill:#f1c34a}.gold-r{fill:#c9961c}
-.cross{fill:#2f74dc;transition:fill .5s}.cross-side{fill:#082a66}
-.van-t{fill:#fff}.van-l{fill:#f3f7fc}.van-r{fill:#cbdbee}.van-stripe,.van-cross{fill:#1557c0}.glass{fill:#1b3f7c}.lamp-t,.lamp-l{fill:#ffe08a}.lamp-r{fill:#f1c34a}.tyre{fill:#0f2346}.hub{fill:#c3d3e8}
+.sign{fill:#2f74dc;transition:fill .5s}.sign-side{fill:#082a66}
+.van-t{fill:#fff}.van-l{fill:#f3f7fc}.van-r{fill:#cbdbee}.van-stripe,.van-sign{fill:#1557c0}.glass{fill:#1b3f7c}.lamp-t,.lamp-l{fill:#ffe08a}.lamp-r{fill:#f1c34a}.tyre{fill:#0f2346}.hub{fill:#c3d3e8}
 .trunk{stroke:#0a3580;stroke-width:5;stroke-linecap:round}.leaf{fill:#3f82ea}.leaf-hi{fill:#7db0f7}
 .paper{fill:#fff}.paper-edge{fill:#9db9de}.paper-head{fill:#1557c0}.ink{fill:#b4c9e6}.tick{fill:none;stroke:#1557c0;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
 .paper-rule{fill:none;stroke:#d6a736;stroke-width:2}.cert-title{fill:#0d47a8}.seal{fill:#e2ad31}.seal-in{fill:#ffe08a}.ribbon{fill:#1557c0}
 /* the building lights up as the form is filled in */
 .hl-lit1 .w1{fill:#ffd766}.hl-lit1 .win-r.w1{fill:#f1b93a}
-.hl-lit2 .w2{fill:#ffd766}.hl-lit2 .win-r.w2{fill:#f1b93a}.hl-lit2 .cross{fill:#f1c34a}
+.hl-lit2 .w2{fill:#ffd766}.hl-lit2 .win-r.w2{fill:#f1b93a}.hl-lit2 .sign{fill:#f1c34a}
 
 @media(prefers-reduced-motion:no-preference){
 .s-base{animation:hl-rise .6s cubic-bezier(.2,.8,.3,1) both}
@@ -88,7 +88,7 @@ html body.hao-login .hl-more .hl-key.hl-key{min-height:52px;padding:10px!importa
 .s-f1{animation:hl-drop .5s cubic-bezier(.3,1.3,.5,1) .35s both}
 .s-f2{animation:hl-drop .5s cubic-bezier(.3,1.3,.5,1) .6s both}
 .s-f3{animation:hl-drop .5s cubic-bezier(.3,1.3,.5,1) .85s both}
-.s-cross{animation:hl-drop .55s cubic-bezier(.3,1.5,.5,1) 1.1s both}
+.s-sign{animation:hl-drop .55s cubic-bezier(.3,1.5,.5,1) 1.1s both}
 .s-van{animation:hl-drive 1.5s cubic-bezier(.2,.7,.2,1) 1.3s both}
 .s-slip{animation:hl-in .5s ease 1.6s both,hl-float 6s ease-in-out 2.1s infinite}
 .s-cert{animation:hl-in .5s ease 1.8s both,hl-float 6s ease-in-out -.9s infinite}
