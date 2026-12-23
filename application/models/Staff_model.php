@@ -18,6 +18,7 @@ class Staff_model extends MY_Model
 
         if ($id != null) {
             $this->db->where('staff.id', $id);
+            $this->db->order_by('staff_roles.id'); // main role first
         } else {
             $this->db->where('staff.is_active', 1);
             $this->db->order_by('staff.id');
@@ -827,8 +828,19 @@ class Staff_model extends MY_Model
     }
 
     public function update_role($role_data)
-    {        
-        $this->db->where("staff_id", $role_data["staff_id"])->update("staff_roles", $role_data);        
+    {
+        // The first row is the main role (used at sign-in); later rows are extra roles, which must be kept.
+        $rows = $this->db->select('id, role_id')->where('staff_id', $role_data['staff_id'])->order_by('id')->get('staff_roles')->result_array();
+        if (empty($rows)) {
+            return;
+        }
+        $main = $rows[0];
+        if ($main['role_id'] == $role_data['role_id']) {
+            return;
+        }
+        // If the chosen role was an extra one, it becomes the main role instead of being held twice.
+        $this->db->where('staff_id', $role_data['staff_id'])->where('role_id', $role_data['role_id'])->delete('staff_roles');
+        $this->db->where('id', $main['id'])->update('staff_roles', array('role_id' => $role_data['role_id']));
     }
 
     public function import_check_data_exists($name, $id)

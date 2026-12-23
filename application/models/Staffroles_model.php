@@ -18,6 +18,7 @@ class Staffroles_model extends CI_Model
         $this->db->from('staff_roles');
         $this->db->join('roles', 'roles.id=staff_roles.role_id', 'inner');
         $this->db->where('staff_roles.staff_id', $staffid);
+        $this->db->order_by('staff_roles.id'); // main role first
         $query = $this->db->get();
         return $query->result();
     }
