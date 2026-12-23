@@ -180,13 +180,35 @@ class HaoEngine {
     public function application($ref,$member=null){$sql='SELECT * FROM '.$this->t('applications').' WHERE ref=?';$args=[$ref];if($member!==null){$sql.=' AND member_id=?';$args[]=$member;}$a=$this->q($sql,$args)->fetch();if(!$a)throw new RuntimeException('Application not found.');return $a;}
     public function payments($app){$rows=$this->q('SELECT * FROM '.$this->t('payments').' WHERE application_id=? ORDER BY id DESC',[$app])->fetchAll();foreach($rows as &$row)$row['proof_count']=count($this->proofFiles($row['proof_file']));return $rows;}
     public function events($app){return $this->q('SELECT actor_type,action,detail,created_at FROM '.$this->t('events').' WHERE application_id=? ORDER BY id DESC LIMIT 100',[$app])->fetchAll();}
-    public function quote($ref,$actor,$cents,$terms,$revision,$note,$contactVerified){
+    private function installTermsFiles(){
+        $this->q('CREATE TABLE IF NOT EXISTS '.$this->t('terms_files').' (id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,application_id BIGINT UNSIGNED NOT NULL,original_name VARCHAR(190) NOT NULL,size_bytes INT UNSIGNED NOT NULL,sha256 CHAR(64) NOT NULL,content MEDIUMBLOB NOT NULL,uploaded_by BIGINT UNSIGNED NOT NULL,created_at DATETIME NOT NULL,removed_at DATETIME NULL,INDEX application_lookup(application_id)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4');
+    }
+    /** The PDF currently attached to an application's terms, without its content. Replaced files stay on record. */
+    public function termsFile($app){
+        try{return $this->q('SELECT id,original_name,size_bytes,sha256,created_at FROM '.$this->t('terms_files').' WHERE application_id=? AND removed_at IS NULL ORDER BY id DESC LIMIT 1',[(int)$app])->fetch()?:null;}
+        catch(PDOException $e){if($e->getCode()==='42S02')return null;throw $e;}
+    }
+    /** Applicants can open the PDF only once the terms have been sent to them. */
+    public function termsFileContent($ref,$member=null){
+        $a=$this->application($ref,$member);
+        if($member!==null&&(empty($a['bank_snapshot'])||in_array($a['status'],['submitted','changes_requested'],true)))throw new RuntimeException('File not found.');
+        $file=$this->termsFile($a['id']);if(!$file)throw new RuntimeException('File not found.');
+        return $this->q('SELECT content FROM '.$this->t('terms_files').' WHERE id=?',[$file['id']])->fetchColumn();
+    }
+    /** $pdf is null or ['name'=>original file name,'content'=>checked PDF bytes]; $removePdf drops the attached one. */
+    public function quote($ref,$actor,$cents,$terms,$revision,$note,$contactVerified,$pdf=null,$removePdf=false){
         if(!$this->isAdmin($actor))throw new RuntimeException('Not authorised.');
         $terms=trim($terms);$revision=trim($revision);
         if(!$contactVerified||!is_int($cents)||$cents<0||$cents>999999999999||($terms!==''&&mb_strlen($terms)<40)||mb_strlen($terms)>30000||mb_strlen($revision)>80)throw new RuntimeException('Confirm the contact and check the amount and terms provided.');
-        $ready=$cents>0&&$terms!=='';
+        if($pdf)$this->installTermsFiles(); // Creating a table ends a transaction, so do it first.
+        $hasPdf=$pdf||(!$removePdf&&$this->termsFile($this->application($ref)['id']));
+        $ready=$cents>0&&($terms!==''||$hasPdf);
         $s=$this->settings();if($ready&&!$s['payment_enabled'])throw new RuntimeException('An administrator must configure the approved policy and official bank details before offering payment.');
-        $this->mutate($ref,$actor,function($a)use($cents,$terms,$revision,$note,$s,$ready){if($a['category']===self::REVIEW_ONLY_CATEGORY)throw new RuntimeException('One Person Center currently accepts applications for review only.');if(!in_array($a['status'],['submitted','changes_requested','quoted'],true))throw new RuntimeException('This application cannot receive revised terms in its current state.');return ['status'=>$ready?'quoted':($a['status']==='changes_requested'?'changes_requested':'submitted'),'amount_cents'=>$cents,'terms'=>$terms,'terms_version'=>$ready&&$revision===''?'HAO-'.($a['version']+1):$revision,'accepted_at'=>null,'bank_snapshot'=>$ready?json_encode(array_intersect_key($s,array_flip(['legal_name','bank_name','account_name','account_number','bank_branch','routing','swift','routing_note'])),JSON_UNESCAPED_UNICODE):null,'review_note'=>mb_substr(trim($note),0,2000)];},$ready?'terms_approved':'terms_draft_saved');
+        $this->mutate($ref,$actor,function($a)use($actor,$cents,$terms,$revision,$note,$s,$ready,$pdf,$removePdf){if($a['category']===self::REVIEW_ONLY_CATEGORY)throw new RuntimeException('One Person Center currently accepts applications for review only.');if(!in_array($a['status'],['submitted','changes_requested','quoted'],true))throw new RuntimeException('This application cannot receive revised terms in its current state.');
+            if(($pdf||$removePdf)&&($old=$this->termsFile($a['id']))){$this->q('UPDATE '.$this->t('terms_files').' SET removed_at=UTC_TIMESTAMP() WHERE application_id=? AND removed_at IS NULL',[$a['id']]);if(!$pdf)$this->event($a['id'],'staff',$actor,'terms_pdf_removed',json_encode(['sha256'=>$old['sha256']]));}
+            if($pdf){$hash=hash('sha256',$pdf['content']);$this->q('INSERT INTO '.$this->t('terms_files').' (application_id,original_name,size_bytes,sha256,content,uploaded_by,created_at) VALUES (?,?,?,?,?,?,UTC_TIMESTAMP())',[$a['id'],mb_substr($pdf['name'],0,190),strlen($pdf['content']),$hash,$pdf['content'],$actor]);$this->event($a['id'],'staff',$actor,'terms_pdf_attached',json_encode(['sha256'=>$hash]));}
+            if($ready&&$terms===''&&!$this->termsFile($a['id']))throw new RuntimeException('The terms PDF has changed. Reload and try again.');
+            return ['status'=>$ready?'quoted':($a['status']==='changes_requested'?'changes_requested':'submitted'),'amount_cents'=>$cents,'terms'=>$terms,'terms_version'=>$ready&&$revision===''?'HAO-'.($a['version']+1):$revision,'accepted_at'=>null,'bank_snapshot'=>$ready?json_encode(array_intersect_key($s,array_flip(['legal_name','bank_name','account_name','account_number','bank_branch','routing','swift','routing_note'])),JSON_UNESCAPED_UNICODE):null,'review_note'=>mb_substr(trim($note),0,2000)];},$ready?'terms_approved':'terms_draft_saved');
         return $ready;
     }
     public function accept($ref,$member,$version){$this->mutate($ref,$member,function($a)use($member,$version){if((int)$a['member_id']!==$member||$a['status']!=='quoted'||(int)$a['version']!==$version)throw new RuntimeException('Terms have changed or are unavailable. Reload and review the current terms.');return ['status'=>'accepted','accepted_at'=>gmdate('Y-m-d H:i:s')];},'terms_accepted','member');}
@@ -231,7 +253,7 @@ class HaoEngine {
   if(!$this->isAdmin($actor)||!$confirmed||!trim($instrument)||strlen($instrument)>190)throw new RuntimeException('Confirm the application, bank payment and legal documentation before approval.');
   $s=$this->settings();$staff=$this->staff($actor);if(!$staff||empty($s['issuance_enabled'])||empty($s['legal_name'])||empty($s['policy_reference']))throw new RuntimeException('Certificate issuance is unavailable or issuer details are incomplete.');
   $this->mutate($ref,$actor,function($a)use($actor,$instrument,$note,$s,$staff){if($a['category']===self::REVIEW_ONLY_CATEGORY)throw new RuntimeException('One Person Center currently accepts applications for review only.');
-   if(!in_array($a['status'],['payment_submitted','payment_verified','awaiting_signatures'],true)||!$a['accepted_at']||!$a['terms'])throw new RuntimeException('Accepted terms and payment documents are required before approval.');
+   if(!in_array($a['status'],['payment_submitted','payment_verified','awaiting_signatures'],true)||!$a['accepted_at']||(!$a['terms']&&!$this->termsFile($a['id'])))throw new RuntimeException('Accepted terms and payment documents are required before approval.');
    $p=$this->q("SELECT * FROM ".$this->t('payments')." WHERE application_id=? AND status IN ('submitted','verified') ORDER BY id DESC LIMIT 1 FOR UPDATE",[$a['id']])->fetch();
    if(!$p||(int)$p['amount_cents']!==(int)$a['amount_cents'])throw new RuntimeException('Payment evidence and the approved amount must match.');
    foreach($this->proofFiles($p['proof_file']) as $file)if(!is_file($this->dir.'/proofs/'.$file))throw new RuntimeException('A payment document is missing.');
