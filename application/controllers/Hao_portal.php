@@ -24,7 +24,9 @@ class Hao_portal extends CI_Controller {
   $contexts=array_filter($contexts,static function($entry){return time()-($entry['issued']??0)<=600;});
   $contexts[$context['nonce']]=$context;
   $this->session->set_userdata('hao_google_contexts',array_slice($contexts,-8,null,true));
-  $data['google_nonce']=$context['nonce'];$this->output->set_header("Content-Security-Policy: default-src 'self'; img-src 'self' data: https://*.googleusercontent.com; style-src 'self' https://accounts.google.com/gsi/style; script-src 'self' https://accounts.google.com/gsi/client; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; font-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'")->set_header('Cross-Origin-Opener-Policy: same-origin-allow-popups');}
+  $data['google_nonce']=$context['nonce'];$this->output->set_header("Content-Security-Policy: default-src 'self'; img-src 'self' data: https://*.googleusercontent.com; style-src 'self' https://accounts.google.com/gsi/style; script-src 'self' https://accounts.google.com/gsi/client; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; font-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'")->set_header('Cross-Origin-Opener-Policy: same-origin-allow-popups');
+  /* Google only draws its real button when it can see which site asks (domain only, never the page address). */
+  if($screen==='login')$this->output->set_header('Referrer-Policy: strict-origin-when-cross-origin');}
   $this->load->view('hao_portal',$data);}
  private function category($c){
   if(in_array($c,['company-shareholder','branch-shareholder'],true)){

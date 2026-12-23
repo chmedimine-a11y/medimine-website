@@ -1,0 +1,129 @@
+/* HAO sign-in page (2026-12-23). Only loaded on /hao-portal/login. Scene markup: application/views/hao_login_scene.php */
+body.hao-login{--deep:#082a66;--blue:#0d47a8;--ink:#0f2346;--gold:#f1c34a;--line:#c3d3e8;background:#e7eff4;color:var(--ink)}
+.hao-login main{max-width:none;margin:0;padding:clamp(28px,4.5vw,64px) 5vw clamp(48px,6vw,84px);background:radial-gradient(90% 80% at 28% 38%,#2563c4 0,#0d47a8 42%,#082a66 100%);overflow:hidden}
+.hl-wrap{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,460px);gap:clamp(24px,4vw,64px);align-items:center}
+.hl-stage{min-width:0;text-align:center}
+.hl-scene{display:block;width:100%;max-width:640px;height:auto;margin:auto;overflow:visible}
+.hl-stage p{margin:8px auto 0;max-width:24em;color:#fff;font:600 clamp(19px,1.8vw,24px)/1.4 Georgia,serif;text-wrap:balance}
+html:lang(bn) .hl-stage p{font-family:NotoBengali,sans-serif;line-height:1.6}
+
+/* form: a white key standing on the blue */
+.hao-login .hl-form{margin:0;padding:clamp(22px,2.6vw,36px);background:linear-gradient(180deg,#fff,#f3f8fd);border-radius:24px;box-shadow:inset 0 2px 0 #fff,0 10px 0 #9db9de,0 34px 50px rgba(3,18,52,.45)}
+.hl-form h1{margin:0 0 8px;font-size:clamp(30px,3vw,38px);line-height:1.2;color:var(--deep);font-weight:700}
+.hl-form p{margin:0;font-size:14px;line-height:1.6}
+html:lang(bn) .hl-form p{font-size:15px}
+.hl-form .notice{margin:16px 0 0;padding:12px 16px;font-size:14px;line-height:1.6}
+.hl-form .notice.error{color:#7a1f14}
+.hl-form .google-box{margin:20px 0 0;padding:0;border:0;background:none}
+.hl-form .google-box p a{font-size:13px}
+.hl-form .google-box .google-status:empty{display:none}
+.hl-form .google-target{max-width:none;min-height:54px;margin-bottom:16px;padding:6px 10px;display:grid;place-items:center;overflow:hidden;border:1.5px solid #b9cbe6;border-radius:14px;background:#fff;box-shadow:inset 0 1px 0 #fff,0 5px 0 #a9c0e0,0 12px 18px rgba(13,71,168,.16);transition:transform .14s ease,box-shadow .14s ease}
+.hl-form .google-target [role=button]{border:0;background:#fff}
+.hl-form .google-placeholder{border:0!important;box-shadow:none!important;background:none!important}
+.hl-form .auth-separator{margin:18px 0 14px;font-size:13px;color:#4c5d78}
+.hl-field{margin:0 0 16px}
+.hl-field label{display:block;margin-bottom:6px;font-size:14px;font-weight:700}
+.hl-in{position:relative}
+.hl-in input{display:block;width:100%;height:52px;padding:0 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);box-shadow:inset 0 3px 5px rgba(13,50,110,.12);transition:border-color .15s,box-shadow .15s}
+.hl-in input:hover{border-color:#8fabd2}
+.hao-login .hl-in input:focus{outline:0;border-color:var(--blue);box-shadow:inset 0 2px 4px rgba(13,50,110,.08),0 0 0 4px rgba(37,99,196,.24)}
+.hl-in input[name=password]{padding-right:92px}
+html body.hao-login .hl-in button.hl-show{position:absolute;right:6px;top:6px;min-height:40px;height:40px;padding:0 14px;border:0;border-radius:8px!important;background:#e6effa;color:var(--blue);font-size:13px;box-shadow:none;transform:none}
+html body.hao-login .hl-in button.hl-show:hover{background:#d5e4f7}
+
+/* 3D keys */
+html body.hao-login .hl-key.hl-key{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;padding:12px 18px!important;overflow:hidden;border-radius:14px!important;font-size:16px!important;font-weight:700!important;line-height:1.3!important;text-align:center;text-decoration:none!important;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease!important;-webkit-tap-highlight-color:transparent}
+html body.hao-login .hl-key.hl-blue{margin-top:22px;color:#fff!important;border:1px solid #06296a!important;background:linear-gradient(180deg,#3f82ea 0,#1557c0 48%,#0b3d92 100%)!important;text-shadow:0 1px 1px rgba(0,0,0,.35);box-shadow:inset 0 2px 0 rgba(255,255,255,.45),0 7px 0 #051f52,0 16px 24px rgba(6,35,95,.35)!important}
+html body.hao-login .hl-key.hl-gold{color:#14254a!important;border:1px solid #b88a1c!important;background:linear-gradient(180deg,#ffe08a 0,#f1c34a 50%,#dfa92b 100%)!important;box-shadow:inset 0 2px 0 rgba(255,255,255,.7),0 6px 0 #966c10,0 14px 20px rgba(90,62,5,.25)!important}
+html body.hao-login .hl-key.hl-white{color:var(--blue)!important;border:1.5px solid #b9cbe6!important;background:linear-gradient(180deg,#fff,#e6effa)!important;box-shadow:inset 0 2px 0 #fff,0 6px 0 #a9c0e0,0 14px 18px rgba(13,71,168,.16)!important}
+html body.hao-login .hl-key svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+html body.hao-login .hl-key.hl-key:active,html body.hao-login .hl-key[aria-busy=true]{transform:translateY(5px)!important}
+html body.hao-login .hl-blue:active,html body.hao-login .hl-blue[aria-busy=true]{box-shadow:inset 0 3px 6px rgba(0,0,0,.3),0 2px 0 #051f52,0 4px 8px rgba(6,35,95,.35)!important}
+html body.hao-login .hl-gold:active{box-shadow:inset 0 3px 6px rgba(90,62,5,.3),0 1px 0 #966c10!important}
+html body.hao-login .hl-white:active{box-shadow:inset 0 3px 6px rgba(13,71,168,.15),0 1px 0 #a9c0e0!important}
+html body.hao-login .hl-key[aria-busy=true]{opacity:1!important}
+@media(hover:hover){
+html body.hao-login .hl-key.hl-key:not(:active):not([aria-busy=true]):hover{transform:translateY(-3px)!important}
+html body.hao-login .hl-blue:not(:active):not([aria-busy=true]):hover{box-shadow:inset 0 2px 0 rgba(255,255,255,.5),0 10px 0 #051f52,0 22px 30px rgba(6,35,95,.4)!important}
+html body.hao-login .hl-gold:not(:active):hover{box-shadow:inset 0 2px 0 rgba(255,255,255,.7),0 9px 0 #966c10,0 20px 26px rgba(90,62,5,.3)!important}
+html body.hao-login .hl-white:not(:active):hover{box-shadow:inset 0 2px 0 #fff,0 9px 0 #a9c0e0,0 20px 24px rgba(13,71,168,.2)!important}
+.hl-form .google-target:hover{transform:translateY(-3px);box-shadow:inset 0 1px 0 #fff,0 8px 0 #a9c0e0,0 18px 24px rgba(13,71,168,.2)}
+}
+.hl-blue::after{content:'';position:absolute;top:-20%;bottom:-20%;left:-40%;width:28%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);opacity:0}
+.hl-lit2 .hl-blue::after{animation:hl-sheen .9s ease .15s both}
+.hl-blue .hl-spin{display:none;width:18px;height:18px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%}
+.hl-blue[aria-busy=true] .hl-spin{display:block;animation:hl-spin .8s linear infinite}
+.hl-more{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;padding-top:20px;border-top:1px solid #d6e4f2}
+.hl-more>div{display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.hl-more p{color:#4c5d78}
+html body.hao-login .hl-more .hl-key.hl-key{min-height:52px;padding:10px!important;font-size:15px!important}
+
+/* language switch in the header */
+.hao-login .language{gap:0;padding:3px;border-radius:12px;background:#dbe6f3;box-shadow:inset 0 2px 4px rgba(13,50,110,.2)}
+.hao-login .language a{min-width:44px;padding:5px 10px;border-radius:9px;text-align:center;font-weight:700}
+.hao-login .language a[aria-current]{color:#fff;background:linear-gradient(180deg,#3f82ea,#0b3d92);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 3px 0 #051f52}
+
+/* scene materials */
+.hl-scene .ground{fill:#041a45;opacity:.42}.hl-scene .shade{fill:#0a2f6b;opacity:.2}
+.pf-t{fill:#f4f9fe}.pf-l{fill:#0a3580}.pf-r{fill:#07285f}.pf-in{fill:#d9e8f8}
+.road{fill:#8fabd2}.dash{fill:#fff}.path{fill:#fff}
+.beat-bg,.beat{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.beat-bg{stroke:#2f6fd8;stroke-width:3}.beat{stroke:#f1c34a;stroke-width:4.5;stroke-dasharray:16 84;stroke-dashoffset:-30}
+.w-t{fill:#fff}.w-l{fill:#f5f9fe}.w-r{fill:#c5d8ef}.slab-t{fill:#fff}.slab-l{fill:#2563c4}.slab-r{fill:#0d47a8}.roof{fill:#dfebf8}
+.plinth-l{fill:#8fb0dd}.plinth-r{fill:#6d93c8}.frame{fill:#0d47a8}
+.win{fill:#7fabe6;transition:fill .5s}.win-r{fill:#5c8bcd}.door{fill:#a9c9f2;transition:fill .5s}
+.gold-t{fill:#ffe08a}.gold-l{fill:#f1c34a}.gold-r{fill:#c9961c}
+.cross{fill:#2f74dc;transition:fill .5s}.cross-side{fill:#082a66}
+.van-t{fill:#fff}.van-l{fill:#f3f7fc}.van-r{fill:#cbdbee}.van-stripe,.van-cross{fill:#1557c0}.glass{fill:#1b3f7c}.lamp-t,.lamp-l{fill:#ffe08a}.lamp-r{fill:#f1c34a}.tyre{fill:#0f2346}.hub{fill:#c3d3e8}
+.trunk{stroke:#0a3580;stroke-width:5;stroke-linecap:round}.leaf{fill:#3f82ea}.leaf-hi{fill:#7db0f7}
+.paper{fill:#fff}.paper-edge{fill:#9db9de}.paper-head{fill:#1557c0}.ink{fill:#b4c9e6}.tick{fill:none;stroke:#1557c0;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.paper-rule{fill:none;stroke:#d6a736;stroke-width:2}.cert-title{fill:#0d47a8}.seal{fill:#e2ad31}.seal-in{fill:#ffe08a}.ribbon{fill:#1557c0}
+/* the building lights up as the form is filled in */
+.hl-lit1 .w1{fill:#ffd766}.hl-lit1 .win-r.w1{fill:#f1b93a}
+.hl-lit2 .w2{fill:#ffd766}.hl-lit2 .win-r.w2{fill:#f1b93a}.hl-lit2 .cross{fill:#f1c34a}
+
+@media(prefers-reduced-motion:no-preference){
+.s-base{animation:hl-rise .6s cubic-bezier(.2,.8,.3,1) both}
+.s-tree{animation:hl-in .4s ease 1.25s both}
+.s-f1{animation:hl-drop .5s cubic-bezier(.3,1.3,.5,1) .35s both}
+.s-f2{animation:hl-drop .5s cubic-bezier(.3,1.3,.5,1) .6s both}
+.s-f3{animation:hl-drop .5s cubic-bezier(.3,1.3,.5,1) .85s both}
+.s-cross{animation:hl-drop .55s cubic-bezier(.3,1.5,.5,1) 1.1s both}
+.s-van{animation:hl-drive 1.5s cubic-bezier(.2,.7,.2,1) 1.3s both}
+.s-slip{animation:hl-in .5s ease 1.6s both,hl-float 6s ease-in-out 2.1s infinite}
+.s-cert{animation:hl-in .5s ease 1.8s both,hl-float 6s ease-in-out -.9s infinite}
+.tick{stroke-dasharray:100;animation:hl-draw .5s ease 2.2s both}
+.beat{animation:hl-beat 4.5s linear infinite}
+.hl-lit2 .lamp-t,.hl-lit2 .lamp-l{animation:hl-blink 1s steps(2,jump-none) infinite}
+}
+@media(prefers-reduced-motion:reduce){html body.hao-login .hl-key.hl-key,.hl-form .google-target{transition:none!important}html body.hao-login .hl-key.hl-key:not(:active):hover,.hl-form .google-target:hover{transform:none!important}.hl-lit2 .hl-blue::after{animation:none}}
+@keyframes hl-rise{from{opacity:0;transform:translateY(60px)}}
+@keyframes hl-drop{from{opacity:0;transform:translateY(-120px)}40%{opacity:1}}
+@keyframes hl-in{from{opacity:0}}
+@keyframes hl-drive{from{opacity:0;transform:translate(-161px,-93px)}20%{opacity:1}}
+@keyframes hl-float{50%{transform:translateY(-10px)}}
+@keyframes hl-draw{from{stroke-dashoffset:100}}
+@keyframes hl-beat{from{stroke-dashoffset:16}to{stroke-dashoffset:-100}}
+@keyframes hl-blink{50%{fill:#fff}}
+@keyframes hl-sheen{0%{left:-40%;opacity:1}100%{left:115%;opacity:1}}
+@keyframes hl-spin{to{transform:rotate(1turn)}}
+
+@media(max-width:900px){
+.hao-login main{padding:14px 5vw 48px;background:radial-gradient(130% 46% at 50% 16%,#2563c4 0,#0d47a8 55%,#082a66 100%)}
+.hl-wrap{grid-template-columns:minmax(0,520px);justify-content:center;gap:16px}
+.hl-stage{display:flex;flex-direction:column-reverse}
+.hl-scene{width:min(76%,340px)}
+.hl-stage p{margin:4px auto 2px;font-size:19px}
+}
+@media(max-width:760px){
+.hao-login>header{align-items:center;padding-block:10px}
+.hao-login>header nav{gap:6px 14px}.hao-login>header nav a{font-size:13px}
+.hl-in input{font-size:16px}
+}
+@media(max-width:480px){html body.hao-login .hl-more .hl-key.hl-key{gap:7px;padding:10px 4px!important;font-size:14px!important}html body.hao-login .hl-more .hl-key svg{width:17px;height:17px}}
+@media(max-width:380px){.hl-more{grid-template-columns:1fr}.hao-login>header nav a{font-size:12px}}
+html:lang(bn) .hl-form h1{font-size:clamp(25px,2.4vw,32px);line-height:1.4}
+/* buttons-3d.js tags the hidden skip link as a button, which would leave an empty strip above the header */
+html body.hao-login .skip.skip{position:absolute}
+/* trim Google's own hairline so the 3D key is the only outline */
+.hl-form .google-target iframe{clip-path:inset(5px 14px)}
