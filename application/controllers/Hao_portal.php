@@ -84,7 +84,7 @@ class Hao_portal extends CI_Controller {
   }
   $this->view('apply',$data);
  }
- public function detail($ref=''){$id=$this->memberRequired();try{$a=$this->engine->application($ref,$id);$this->view('detail',['app'=>$a,'payments'=>$this->engine->payments($a['id']),'events'=>$this->engine->events($a['id']),'settings'=>$this->engine->settings()]);}catch(Throwable $e){show_404();}}
+ public function detail($ref=''){$id=$this->memberRequired();try{$a=$this->engine->application($ref,$id);$this->view('detail',['app'=>$a,'terms_file'=>$this->engine->termsFile($a['id']),'payments'=>$this->engine->payments($a['id']),'events'=>$this->engine->events($a['id']),'settings'=>$this->engine->settings()]);}catch(Throwable $e){show_404();}}
  public function accept($ref=''){
   $this->postOnly();$id=$this->memberRequired();try{if(!$this->input->post('accepted'))throw new RuntimeException('Read and explicitly accept the current written terms.');$this->engine->accept($ref,$id,(int)$this->input->post('version'));$this->session->set_flashdata('hao_success','Acceptance recorded. Use only the official instructions for this application.');}catch(Throwable $e){$this->session->set_flashdata('hao_success',$this->fail($e));}$this->go('detail/'.$ref);
  }
@@ -103,6 +103,27 @@ class Hao_portal extends CI_Controller {
   if(count($saved)===1)return $saved[0];$name=bin2hex(random_bytes(24)).'.json';if(file_put_contents($this->storage.'/proofs/'.$name,json_encode($saved),LOCK_EX)===false)throw new RuntimeException('Unable to store payment documents.');chmod($this->storage.'/proofs/'.$name,0600);return $name;
   }catch(Throwable $e){foreach($saved as $name)@unlink($this->storage.'/proofs/'.$name);throw $e;}
  }
+ /** Largest terms PDF this server accepts: 10 MB, or less if PHP's own upload limits are lower. */
+ private function termsPdfLimit(){
+  $bytes=static function($v){$v=trim((string)$v);$n=(int)$v;$unit=strtolower(substr($v,-1));return $n*(['k'=>1024,'m'=>1048576,'g'=>1073741824][$unit]??1);};
+  $limits=[10*1048576];$file=$bytes(ini_get('upload_max_filesize'));if($file>0)$limits[]=$file;$post=$bytes(ini_get('post_max_size'));if($post>0)$limits[]=max(1048576,$post-1048576);
+  return min($limits);
+ }
+ private function uploadedTermsPdf(){
+  $f=$_FILES['terms_pdf']??null;if(!$f||is_array($f['error'])||$f['error']===UPLOAD_ERR_NO_FILE)return null;
+  $limit=$this->termsPdfLimit();
+  if(in_array($f['error'],[UPLOAD_ERR_INI_SIZE,UPLOAD_ERR_FORM_SIZE],true)||$f['size']>$limit)throw new RuntimeException('The terms PDF is too large. The limit is '.floor($limit/1048576).' MB. Nothing was saved or sent.');
+  if($f['error']!==UPLOAD_ERR_OK||$f['size']<1||!is_uploaded_file($f['tmp_name']))throw new RuntimeException('The terms PDF did not upload. Please try again. Nothing was saved or sent.');
+  $content=file_get_contents($f['tmp_name']);
+  if((new finfo(FILEINFO_MIME_TYPE))->file($f['tmp_name'])!=='application/pdf'||substr($content,0,5)!=='%PDF-')throw new RuntimeException('Attach the terms as a PDF file. Nothing was saved or sent.');
+  $name=trim(preg_replace('/[\x00-\x1F\x7F]/','',mb_scrub(basename((string)$f['name']),'UTF-8')));
+  return ['name'=>$name!==''?$name:'terms.pdf','content'=>$content];
+ }
+ public function terms($ref=''){
+  $staff=$this->staffId();$admin=$staff&&$this->engine->isAdmin($staff);$id=$admin?null:$this->memberRequired();
+  try{$content=$this->engine->termsFileContent($ref,$id);}catch(Throwable $e){show_404();return;}
+  $this->output->set_content_type('application/pdf')->set_header('Content-Disposition: attachment; filename="medimine-hao-terms-'.preg_replace('/[^A-Za-z0-9-]/','',$ref).'.pdf"')->set_output($content);
+ }
  private function removeFailedProof($name){
   if(!preg_match('/^[a-f0-9]{48}\.(jpg|png|pdf|json)$/D',$name))return;$path=$this->storage.'/proofs/'.$name;
   if(substr($name,-5)==='.json'&&is_file($path)){foreach((array)json_decode(file_get_contents($path),true) as $f)if(is_string($f)&&preg_match('/^[a-f0-9]{48}\.(jpg|png|pdf)$/D',$f))@unlink($this->storage.'/proofs/'.$f);}
@@ -116,7 +137,7 @@ class Hao_portal extends CI_Controller {
   $id=$this->adminRequired(true);$admin=$this->engine->isAdmin($id);try{
    if(!$ref){$apps=$this->engine->applications();if(!$admin)$apps=array_values(array_filter($apps,function($a)use($id){$s=json_decode($a['document_snapshot']?:'{}',true);return $a['status']==='awaiting_signatures'&&in_array($id,[(int)($s['chairman_id']??0),(int)($s['md_id']??0)],true);}));$this->view('admin',['applications'=>$apps,'is_admin'=>$admin,'staff_id'=>$id]);return;}
    $a=$this->engine->application($ref);if(!$admin){$s=json_decode($a['document_snapshot']?:'{}',true);if(!in_array($id,[(int)($s['chairman_id']??0),(int)($s['md_id']??0)],true))show_404();}
-   $this->view('admin-detail',['app'=>$a,'applicant'=>$admin?$this->engine->member($a['member_id']):null,'payments'=>$admin?$this->engine->payments($a['id']):[],'events'=>$admin?$this->engine->events($a['id']):[],'is_admin'=>$admin,'staff_id'=>$id,'settings'=>$this->engine->settings()]);
+   $this->view('admin-detail',['app'=>$a,'terms_file'=>$admin?$this->engine->termsFile($a['id']):null,'terms_pdf_limit'=>$this->termsPdfLimit(),'applicant'=>$admin?$this->engine->member($a['member_id']):null,'payments'=>$admin?$this->engine->payments($a['id']):[],'events'=>$admin?$this->engine->events($a['id']):[],'is_admin'=>$admin,'staff_id'=>$id,'settings'=>$this->engine->settings()]);
   }catch(Throwable $e){show_404();}
  }
  public function settings(){
@@ -126,7 +147,7 @@ class Hao_portal extends CI_Controller {
   $this->postOnly();$id=$this->adminRequired();try{$action=(string)$this->input->post('action');
    if($action==='approve-issue')$this->engine->approveAndIssue($ref,$id,(string)$this->input->post('instrument_ref'),(string)$this->input->post('note'),(bool)$this->input->post('confirmed'));
   elseif($action==='approve-issue')$this->engine->approveAndIssue($ref,$id,(string)$this->input->post('instrument_ref'),(string)$this->input->post('note'),(bool)$this->input->post('confirmed'));
-  elseif($action==='quote'){$amount=trim((string)$this->input->post('amount'));if($amount!==''&&!preg_match('/^[0-9]{1,9}(\.[0-9]{1,2})?$/D',$amount))throw new RuntimeException('Enter an exact BDT amount with at most two decimal places.');$parts=explode('.',$amount);$cents=(int)$parts[0]*100+(int)str_pad($parts[1]??'',2,'0');$offered=$this->engine->quote($ref,$id,$cents,(string)$this->input->post('terms'),(string)$this->input->post('terms_version'),(string)$this->input->post('note'),(bool)$this->input->post('confirmed'));}
+  elseif($action==='quote'){$amount=trim((string)$this->input->post('amount'));if($amount!==''&&!preg_match('/^[0-9]{1,9}(\.[0-9]{1,2})?$/D',$amount))throw new RuntimeException('Enter an exact BDT amount with at most two decimal places.');$parts=explode('.',$amount);$cents=(int)$parts[0]*100+(int)str_pad($parts[1]??'',2,'0');$offered=$this->engine->quote($ref,$id,$cents,(string)$this->input->post('terms'),(string)$this->input->post('terms_version'),(string)$this->input->post('note'),(bool)$this->input->post('confirmed'),$this->uploadedTermsPdf(),(bool)$this->input->post('remove_terms_pdf'));}
    elseif($action==='verify'||$action==='document')throw new RuntimeException('Use the combined application and payment approval.');
   elseif($action==='reject-payment')$this->engine->reviewPayment($ref,$id,$action==='verify',(string)$this->input->post('note'),(bool)$this->input->post('confirmed'));
    elseif($action==='document')$this->engine->prepareDocument($ref,$id,(string)$this->input->post('instrument_ref'),(bool)$this->input->post('confirmed'));

@@ -199,6 +199,7 @@ $haoPortalRoutes = array(
 'hao-portal/start/(:any)'=>'Hao_portal/start/$1',
 'hao-portal/apply/(:any)'=>'Hao_portal/apply/$1',
 'hao-portal/detail/(:any)'=>'Hao_portal/detail/$1',
+'hao-portal/terms/(:any)'=>'Hao_portal/terms/$1',
 'hao-portal/accept/(:any)'=>'Hao_portal/accept/$1',
 'hao-portal/payment/(:any)'=>'Hao_portal/payment/$1',
 'hao-portal/admin/(:any)'=>'Hao_portal/admin/$1',
