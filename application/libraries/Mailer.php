@@ -73,6 +73,7 @@ class Mailer
         if ($mail->Send()) {
             return true;
         } else {
+            log_message('error', 'Email could not be sent: ' . $mail->ErrorInfo);
             return false;
         }
     }
