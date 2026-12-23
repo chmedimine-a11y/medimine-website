@@ -139,3 +139,7 @@ html body.hao-login .skip.skip{position:absolute}
 @media(max-width:340px){html:lang(bn) .hao-register .google-target iframe{transform:scale(.76)}}
 .hl-form .google-target{display:flex;align-items:center;justify-content:center}
 .hl-form .google-target>div{flex:none;max-width:none}
+/* family photo, framed like the form */
+.hl-photo{display:block;width:100%;max-width:600px;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:center top;margin:26px auto 0;border:6px solid #fff;border-radius:22px;box-shadow:0 8px 0 #9db9de,0 26px 40px rgba(3,18,52,.4)}
+@media(max-width:900px){.hl-photo{max-width:520px;aspect-ratio:2.5/1;margin:6px auto 20px;border-width:4px;border-radius:18px;box-shadow:0 6px 0 #9db9de,0 16px 24px rgba(3,18,52,.35)}}
+@media(prefers-reduced-motion:no-preference){.hl-photo{animation:hl-in .6s ease .3s both}}
