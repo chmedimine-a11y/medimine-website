@@ -231,11 +231,13 @@ class Site extends Public_Controller
                 $sender_details = array('id' => $result->id, 'email' => $email);
                 $body           = $this->forgotPasswordBody($usertype, $sender_details, $resetPassLink, $chk_mail_sms['template']);
 
-                if ($chk_mail_sms['mail']) {
-                    $result_new = $this->mailer->send_mail($result->email, $chk_mail_sms['subject'], $body);
+                if ($chk_mail_sms['mail'] && $this->mailer->send_mail($result->email, $chk_mail_sms['subject'], $body)) {
+                    $this->session->set_flashdata('message', $this->lang->line('recover_message'));
+                    redirect('site/login', 'refresh');
                 }
-                $this->session->set_flashdata('message', $this->lang->line('recover_message'));
-                redirect('site/login', 'refresh');
+                $data = array(
+                    'error_message' => 'The reset email could not be sent. Please ask a Medimine administrator to set a new password for you.',
+                );
             } else {
                 $data = array(
                     'error_message' => $this->lang->line('invalid_email'),
