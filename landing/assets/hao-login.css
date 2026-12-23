@@ -1,4 +1,4 @@
-/* HAO sign-in page (2026-12-23). Only loaded on /hao-portal/login. Scene markup: application/views/hao_login_scene.php */
+/* HAO sign-in and create-account pages (2026-12-23). Only loaded on /hao-portal/login and /register. Scene markup: application/views/hao_login_scene.php */
 body.hao-login{--deep:#082a66;--blue:#0d47a8;--ink:#0f2346;--gold:#f1c34a;--line:#c3d3e8;background:#e7eff4;color:var(--ink)}
 .hao-login main{max-width:none;margin:0;padding:clamp(28px,4.5vw,64px) 5vw clamp(48px,6vw,84px);background:radial-gradient(90% 80% at 28% 38%,#2563c4 0,#0d47a8 42%,#082a66 100%);overflow:hidden}
 .hl-wrap{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,460px);gap:clamp(24px,4vw,64px);align-items:center}
@@ -127,3 +127,15 @@ html:lang(bn) .hl-form h1{font-size:clamp(25px,2.4vw,32px);line-height:1.4}
 html body.hao-login .skip.skip{position:absolute}
 /* trim Google's own hairline so the 3D key is the only outline */
 .hl-form .google-target iframe{clip-path:inset(5px 14px)}
+
+/* create account */
+.hl-form .hl-plan{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 14px;padding:10px 14px;border-radius:12px;background:#e3eefa;color:var(--ink)}
+.hl-field small{display:block;margin-top:6px;color:#4c5d78;font-size:13px;line-height:1.5}
+.hl-form .check{margin:18px 0 0;font-size:13.5px;line-height:1.6;color:#33456a}
+.hl-form .check input{width:22px;height:22px;margin-top:1px;accent-color:var(--blue)}
+@media(min-width:901px){.hao-register main{overflow:clip}.hao-register .hl-wrap{align-items:start}.hao-register .hl-stage{position:sticky;top:24px}}
+/* Google's Bangla sign-up wording is wider than a small phone */
+@media(max-width:380px){html:lang(bn) .hao-register .google-target iframe{transform:scale(.86)}}
+@media(max-width:340px){html:lang(bn) .hao-register .google-target iframe{transform:scale(.76)}}
+.hl-form .google-target{display:flex;align-items:center;justify-content:center}
+.hl-form .google-target>div{flex:none;max-width:none}
