@@ -1,5 +1,12 @@
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# One address for visitors: www goes to medimine.com.bd (Google sign-in only accepts that name).
+# Page views only, so a form or service that posts to www is not interrupted.
+RewriteCond %{HTTP_HOST} ^www\.medimine\.com\.bd(?::\d+)?$ [NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule ^ https://medimine.com.bd%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://medimine.com.bd%{REQUEST_URI} [R=301,L]
 # Canonical landing page URLs, preserving query strings and browser fragments.
