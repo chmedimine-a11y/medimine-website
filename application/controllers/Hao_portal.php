@@ -50,8 +50,52 @@ class Hao_portal extends CI_Controller {
   if($this->input->method(true)==='POST')try{$id=$this->engine->login((string)$this->input->post('email'),(string)$this->input->post('password'),$this->input->ip_address());$this->session->sess_regenerate(true);$this->session->set_userdata('hao_member_id',$id);$this->session->set_userdata('hao_csrf',bin2hex(random_bytes(32)));$this->go();return;}catch(Throwable $e){$this->view('login',['error'=>$this->fail($e)]);return;}
   $this->view('login');
  }
- public function logout(){$this->postOnly();$this->session->unset_userdata('hao_member_id');$this->session->set_userdata('hao_csrf',bin2hex(random_bytes(32)));$this->go('login');}
- public function dashboard(){$id=$this->memberRequired();$this->view('dashboard',['applications'=>$this->engine->applications($id),'investment'=>$this->engine->investmentSummary($id)]);}
+ /**
+  * Opens the HAO account of someone who is signed in to MHS (mhs.medimine.com.bd).
+  * The browser only carries a random state and a code that works once. This server asks MHS over HTTPS whose code it is.
+  */
+ private function mhsUrl(){return defined('MEDIMINE_MHS_URL')?MEDIMINE_MHS_URL:'https://mhs.medimine.com.bd';}
+ private function askMhs($path,$body){
+  $c=curl_init($this->mhsUrl().'/wp-json/mhs/v1/'.$path);
+  curl_setopt_array($c,[CURLOPT_POST=>true,CURLOPT_POSTFIELDS=>json_encode($body),CURLOPT_HTTPHEADER=>['Content-Type: application/json'],CURLOPT_RETURNTRANSFER=>true,CURLOPT_FOLLOWLOCATION=>false,CURLOPT_CONNECTTIMEOUT=>5,CURLOPT_TIMEOUT=>10]);
+  $raw=curl_exec($c);$status=(int)curl_getinfo($c,CURLINFO_HTTP_CODE);curl_close($c);$data=is_string($raw)?json_decode($raw,true):null;
+  if($status!==200||!is_array($data)){log_message('error','HAO could not confirm an MHS sign-in: HTTP '.$status);return null;}
+  return $data;
+ }
+ private function pendingMhs(){$p=$this->session->userdata('hao_mhs_pending');return is_array($p)&&time()-(int)($p['at']??0)<=900?$p:null;}
+ private function mhsFailed(){$this->session->set_flashdata('hao_success',$this->haoLang==='bn'?'এমএইচএস থেকে সাইন ইন করা যায়নি। আবার চেষ্টা করুন অথবা এখানে সাইন ইন করুন।':'We could not sign you in from MHS. Try again from MHS, or sign in here.');$this->go('login');}
+ private function signInMember($id){$this->session->sess_regenerate(true);$this->session->set_userdata('hao_member_id',(int)$id);$this->session->set_userdata('hao_csrf',bin2hex(random_bytes(32)));}
+ public function mhs(){
+  $state=$this->input->get('state');$code=$this->input->get('code');
+  if($code===null&&$state===null){
+   $state=bin2hex(random_bytes(32));$this->session->set_userdata('hao_mhs_state',['value'=>$state,'at'=>time()]);
+   redirect($this->mhsUrl().'/partner-connect/?state='.$state,'location',303);return;
+  }
+  $saved=$this->session->userdata('hao_mhs_state');$this->session->unset_userdata('hao_mhs_state');
+  if(!is_string($state)||!is_string($code)||!is_array($saved)||time()-(int)$saved['at']>900||!hash_equals((string)$saved['value'],$state)){$this->mhsFailed();return;}
+  $who=$this->askMhs('partner-ticket',['code'=>$code,'state'=>$state]);
+  if(!$who||(int)($who['account']??0)<1){$this->mhsFailed();return;}
+  $member=$this->engine->mhsMember($who['account']);
+  if($member){
+   $this->session->unset_userdata('hao_mhs_pending');$this->signInMember($member);$this->askMhs('partner-linked',['link_token'=>(string)$who['link_token']]);$this->go();return;
+  }
+  $this->session->set_userdata('hao_mhs_pending',['account'=>(int)$who['account'],'username'=>(string)$who['username'],'link_token'=>(string)$who['link_token'],'at'=>time()]);
+  if($this->memberId()){$this->go('mhs-link');return;}
+  $this->session->set_flashdata('hao_success',$this->haoLang==='bn'?'আপনার এইচএও হিসাব এমএইচএসের সঙ্গে যুক্ত করতে এখানে একবার সাইন ইন করুন।':'Sign in to your HAO account once to connect it with your MHS login.');$this->go('login');
+ }
+ /** The HAO owner confirms the connection. MHS email addresses are not verified, so they are never used to match accounts. */
+ public function mhsLink(){
+  $id=$this->memberRequired();$pending=$this->pendingMhs();if(!$pending){$this->go();return;}
+  if($this->input->method(true)!=='POST'){$this->view('mhs-link',['mhs_username'=>$pending['username']]);return;}
+  $this->session->unset_userdata('hao_mhs_pending');
+  if($this->input->post('choice')==='connect')try{
+   $this->engine->linkMhs($pending['account'],$id);$this->askMhs('partner-linked',['link_token'=>$pending['link_token']]);
+   $this->session->set_flashdata('hao_success',$this->haoLang==='bn'?'যুক্ত হয়েছে। এখন থেকে আপনার এমএইচএস লগইন দিয়েই এই হিসাব খুলবে।':'Connected. From now on your MHS login opens this account too.');
+  }catch(Throwable $e){$this->session->set_flashdata('hao_success',$this->fail($e));}
+  $this->go();
+ }
+ public function logout(){$this->postOnly();$this->session->unset_userdata('hao_mhs_pending');$this->session->unset_userdata('hao_member_id');$this->session->set_userdata('hao_csrf',bin2hex(random_bytes(32)));$this->go('login');}
+ public function dashboard(){$id=$this->memberRequired();if($this->pendingMhs()){$this->go('mhs-link');return;}$this->view('dashboard',['applications'=>$this->engine->applications($id),'investment'=>$this->engine->investmentSummary($id)]);}
  private const INVESTOR_CENTERS=[
   'Dhaka'=>['Medimine Arshinagar','Medimine Basila','Medimine Atibazar','Medimine TellTale','Medimine TellTale 24x7'],
   'Rajshahi'=>['Medimine Court','Medimine TellTale','Medimine TellTale 24x7'],
