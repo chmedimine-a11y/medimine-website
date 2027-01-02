@@ -317,6 +317,24 @@ class HaoEngine {
 
 
     public function limitGoogleAttempt($ip){$this->takeLimit('google-token:'.$ip,25,900);}
+    private function installMhsAccounts(){
+        $this->q('CREATE TABLE IF NOT EXISTS '.$this->t('mhs_accounts').' (mhs_account BIGINT UNSIGNED PRIMARY KEY,member_id BIGINT UNSIGNED NOT NULL UNIQUE,linked_at DATETIME NOT NULL) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4');
+    }
+    /** The HAO member that an MHS account was connected to, or 0. */
+    public function mhsMember($account){
+        try{return (int)$this->q('SELECT m.id FROM '.$this->t('mhs_accounts').' a JOIN '.$this->t('members').' m ON m.id=a.member_id WHERE a.mhs_account=?',[(int)$account])->fetchColumn();}
+        catch(PDOException $e){if($e->getCode()==='42S02')return 0;throw $e;}
+    }
+    /** One MHS account opens one HAO profile. Connecting again replaces the earlier connection of either one. */
+    public function linkMhs($account,$member){
+        if((int)$account<1||!$this->member($member))throw new RuntimeException('This MHS account could not be connected.');
+        $this->installMhsAccounts(); // Before the transaction: creating a table would end it.
+        $this->db->beginTransaction();try{
+            $this->q('DELETE FROM '.$this->t('mhs_accounts').' WHERE mhs_account=? OR member_id=?',[(int)$account,(int)$member]);
+            $this->q('INSERT INTO '.$this->t('mhs_accounts').' (mhs_account,member_id,linked_at) VALUES (?,?,UTC_TIMESTAMP())',[(int)$account,(int)$member]);
+            $this->event(null,'member',(int)$member,'mhs_account_linked','MHS account '.(int)$account);$this->db->commit();
+        }catch(Throwable $e){if($this->db->inTransaction())$this->db->rollBack();throw $e;}
+    }
     public function googleLinked($member){return (bool)$this->q('SELECT sub FROM '.$this->t('google_accounts').' WHERE member_id=?',[(int)$member])->fetchColumn();}
     public function googleAuthenticate(array $claims,$intent,$member,$linkPassword,$ip){
         $this->takeLimit('google:'.$ip,20,900);
